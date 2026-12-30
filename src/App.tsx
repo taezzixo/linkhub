@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DetailView } from './components/DetailView';
-import { LogoMark, SearchIcon, ShieldCheckIcon } from './components/Icons';
+import { ExternalIcon, LogoMark, SearchIcon, ShieldCheckIcon } from './components/Icons';
 import { LinkCard } from './components/LinkCard';
 import { RecipeView } from './components/RecipeView';
 import { SavedView } from './components/SavedView';
 import { SITE_META, ZONES } from './config/taxonomy';
-import { applyOverrides, filterItems } from './lib/catalog';
+import { applyOverrides, filterItems, type SortMode } from './lib/catalog';
 import { parseRoute, routeToPath, type Route } from './lib/router';
 import {
   loadLastZone,
@@ -15,6 +15,7 @@ import {
 } from './lib/storage';
 import type {
   CatalogFile,
+  ExtendedCatalogFile,
   LinkItem,
   LinkKind,
   OverridesFile,
@@ -24,11 +25,18 @@ import type {
   ZoneId,
 } from './types';
 
+const PAGE_SIZE = 48;
+
 export function App() {
   const [route, setRoute] = useState<Route>(() =>
     parseRoute(window.location.pathname, window.location.search, loadLastZone())
   );
-  const [items, setItems] = useState<LinkItem[]>([]);
+  const [curatedItems, setCuratedItems] = useState<LinkItem[]>([]);
+  const [extendedItems, setExtendedItems] = useState<LinkItem[]>([]);
+  const [extendedLoaded, setExtendedLoaded] = useState(false);
+  const [extendedLoading, setExtendedLoading] = useState(false);
+  const [includeExtended, setIncludeExtended] = useState(false);
+  const [overrides, setOverrides] = useState<OverridesFile | null>(null);
   const [recipes, setRecipes] = useState<Recipe[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -41,15 +49,50 @@ export function App() {
   const [pricing, setPricing] = useState<PricingTier | 'all'>('all');
   const [noSignupOnly, setNoSignupOnly] = useState(false);
   const [commercialOnly, setCommercialOnly] = useState(false);
+  const [sortBy, setSortBy] = useState<SortMode>('recommended');
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
 
-  // 내 작업대(localStorage) & 보안 원칙 모달
+  // 북마크(localStorage) & 보안 원칙 모달
   const [savedList, setSavedList] = useState<string[]>(() => loadSavedIds());
   const [showSecurityModal, setShowSecurityModal] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
+  const items = useMemo(() => {
+    const base = includeExtended ? [...curatedItems, ...extendedItems] : curatedItems;
+    return applyOverrides(base, overrides);
+  }, [curatedItems, extendedItems, includeExtended, overrides]);
+
+  const allKnownItems = useMemo(() => {
+    const base = extendedLoaded ? [...curatedItems, ...extendedItems] : curatedItems;
+    return applyOverrides(base, overrides);
+  }, [curatedItems, extendedItems, extendedLoaded, overrides]);
+
   const savedSet = useMemo(() => new Set(savedList), [savedList]);
-  const itemMap = useMemo(() => new Map(items.map((it) => [it.id, it])), [items]);
+  const itemMap = useMemo(() => new Map(allKnownItems.map((it) => [it.id, it])), [allKnownItems]);
   const recipeMap = useMemo(() => new Map(recipes.map((r) => [r.id, r])), [recipes]);
+
+  const loadExtendedApis = async () => {
+    if (extendedLoaded || extendedLoading) return;
+    setExtendedLoading(true);
+    try {
+      const res = await fetch('/data/extended-apis.json');
+      if (res.ok) {
+        const data = (await res.json()) as ExtendedCatalogFile;
+        setExtendedItems(data.items ?? []);
+        setExtendedLoaded(true);
+      }
+    } finally {
+      setExtendedLoading(false);
+    }
+  };
+
+  const toggleIncludeExtended = async () => {
+    if (!includeExtended && !extendedLoaded) {
+      await loadExtendedApis();
+    }
+    setIncludeExtended((v) => !v);
+    setVisibleLimit(PAGE_SIZE);
+  };
 
   const navigate = (next: Route) => {
     const path = routeToPath(next);
@@ -61,6 +104,7 @@ export function App() {
       setCategory('all');
       setKind('all');
       setSearchAllZones(false);
+      setVisibleLimit(PAGE_SIZE);
     }
     setRoute(next);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -73,6 +117,18 @@ export function App() {
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
+
+  // 상세 페이지나 북마크에 ext-* ID가 있으면 확장 카탈로그 자동 지연 로드
+  useEffect(() => {
+    const needsExtForRoute = route.view === 'item' && route.id.startsWith('ext-');
+    const needsExtForSaved =
+      route.view === 'saved' &&
+      (savedList.some((id) => id.startsWith('ext-')) ||
+        Boolean(route.sharedKitParam?.includes('ext-')));
+    if ((needsExtForRoute || needsExtForSaved) && !extendedLoaded && !extendedLoading) {
+      void loadExtendedApis();
+    }
+  }, [route, savedList, extendedLoaded, extendedLoading]);
 
   // '/' 단축키로 검색창 즉시 포커스
   useEffect(() => {
@@ -113,10 +169,10 @@ export function App() {
           builderRes.json(),
           recipeRes.json(),
         ])) as [CatalogFile, CatalogFile, RecipesFile];
-        const overrides = ovRes && ovRes.ok ? ((await ovRes.json()) as OverridesFile) : null;
+        const ovData = ovRes && ovRes.ok ? ((await ovRes.json()) as OverridesFile) : null;
         if (!active) return;
-        const merged = applyOverrides([...lifeData.items, ...builderData.items], overrides);
-        setItems(merged);
+        setCuratedItems([...lifeData.items, ...builderData.items]);
+        setOverrides(ovData);
         setRecipes(recipeData.recipes);
       } catch (err) {
         if (!active) return;
@@ -136,7 +192,7 @@ export function App() {
     if (route.view === 'zone') {
       document.title = `${ZONES[route.zone].label} · ${SITE_META.name}`;
     } else if (route.view === 'saved') {
-      document.title = `내 작업대 · ${SITE_META.name}`;
+      document.title = `북마크 · ${SITE_META.name}`;
     } else if (route.view === 'item') {
       const it = itemMap.get(route.id);
       document.title = it ? `${it.name} · ${SITE_META.name}` : SITE_META.name;
@@ -163,7 +219,7 @@ export function App() {
   };
 
   const clearSaved = () => {
-    if (!window.confirm('내 작업대에 저장된 링크를 모두 비울까요?')) return;
+    if (!window.confirm('저장된 북마크를 모두 비울까요?')) return;
     setSavedList([]);
     persistSavedIds([]);
   };
@@ -179,6 +235,16 @@ export function App() {
     [items]
   );
 
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    if (route.view !== 'zone') return counts;
+    for (const it of items) {
+      if (it.zone !== route.zone && !it.crossZone) continue;
+      counts[it.category] = (counts[it.category] ?? 0) + 1;
+    }
+    return counts;
+  }, [items, route]);
+
   const filteredItems = useMemo(() => {
     if (route.view !== 'zone') return [];
     return filterItems(items, {
@@ -190,6 +256,7 @@ export function App() {
       pricing,
       noSignupOnly,
       commercialOnly,
+      sortBy,
     });
   }, [
     items,
@@ -201,7 +268,13 @@ export function App() {
     pricing,
     noSignupOnly,
     commercialOnly,
+    sortBy,
   ]);
+
+  const visibleItems = useMemo(
+    () => filteredItems.slice(0, visibleLimit),
+    [filteredItems, visibleLimit]
+  );
 
   const zoneRecipes = useMemo(() => {
     if (route.view !== 'zone') return [];
@@ -224,6 +297,8 @@ export function App() {
     setNoSignupOnly(false);
     setCommercialOnly(false);
     setSearchAllZones(false);
+    setSortBy('recommended');
+    setVisibleLimit(PAGE_SIZE);
   };
 
   return (
@@ -269,7 +344,7 @@ export function App() {
               data-zone="saved"
               onClick={() => navigate({ view: 'saved', sharedKitParam: null })}
             >
-              <span>내 작업대</span>
+              <span>북마크</span>
               <span className="tab-count">{savedList.length}</span>
             </button>
           </nav>
@@ -322,7 +397,7 @@ export function App() {
                     <div className={`hero-eyebrow ${route.zone}`}>
                       <ShieldCheckIcon />
                       <span>
-                        {zoneMeta.label} 구역 · 공식 도메인 검증 링크만 수록
+                        {zoneMeta.label} 구역 · 공식 도메인 검증 링크 수록
                       </span>
                     </div>
                     <h1 className="hero-title">{zoneMeta.headline}</h1>
@@ -356,7 +431,10 @@ export function App() {
                         type="search"
                         className="search-input"
                         value={query}
-                        onChange={(e) => setQuery(e.target.value)}
+                        onChange={(e) => {
+                          setQuery(e.target.value);
+                          setVisibleLimit(PAGE_SIZE);
+                        }}
                         placeholder={`${zoneMeta.searchPlaceholder} (단축키 /, 초성 검색 지원)`}
                         aria-label="링크 검색"
                       />
@@ -378,10 +456,29 @@ export function App() {
                       onClick={() => {
                         setSearchAllZones((v) => !v);
                         setCategory('all');
+                        setVisibleLimit(PAGE_SIZE);
                       }}
                     >
                       <span>{searchAllZones ? '전체 구역 검색 중' : `${zoneMeta.label}만 검색`}</span>
                     </button>
+
+                    {route.zone === 'builder' && (
+                      <button
+                        type="button"
+                        className="scope-toggle"
+                        aria-pressed={includeExtended}
+                        disabled={extendedLoading}
+                        onClick={() => void toggleIncludeExtended()}
+                      >
+                        <span>
+                          {extendedLoading
+                            ? '확장 API 불러오는 중...'
+                            : includeExtended
+                              ? `해외 확장 API 포함됨 (+${extendedItems.length})`
+                              : '해외 확장 API (+740) 포함'}
+                        </span>
+                      </button>
+                    )}
                   </div>
 
                   <div className="filter-strip">
@@ -389,9 +486,12 @@ export function App() {
                       <button
                         type="button"
                         className={`pill ${category === 'all' ? `active ${route.zone}` : ''}`}
-                        onClick={() => setCategory('all')}
+                        onClick={() => {
+                          setCategory('all');
+                          setVisibleLimit(PAGE_SIZE);
+                        }}
                       >
-                        전체
+                        전체 ({zoneCounts[route.zone]})
                       </button>
                       {!searchAllZones &&
                         zoneMeta.categories.map((cat) => (
@@ -399,9 +499,12 @@ export function App() {
                             key={cat}
                             type="button"
                             className={`pill ${category === cat ? `active ${route.zone}` : ''}`}
-                            onClick={() => setCategory(cat)}
+                            onClick={() => {
+                              setCategory(cat);
+                              setVisibleLimit(PAGE_SIZE);
+                            }}
                           >
-                            {cat}
+                            {cat} ({categoryCounts[cat] ?? 0})
                           </button>
                         ))}
                     </div>
@@ -443,6 +546,16 @@ export function App() {
                       >
                         상업 이용 가능
                       </button>
+                      <select
+                        aria-label="정렬 기준"
+                        className="sort-select"
+                        value={sortBy}
+                        onChange={(e) => setSortBy(e.target.value as SortMode)}
+                      >
+                        <option value="recommended">추천순</option>
+                        <option value="free-first">무료·무가입 우선</option>
+                        <option value="name">이름순</option>
+                      </select>
                     </div>
                   </div>
                 </div>
@@ -450,7 +563,7 @@ export function App() {
             </section>
 
             <div className="container main-content">
-              {!hasActiveFilter && !searchAllZones && zoneRecipes.length > 0 && (
+              {!hasActiveFilter && !searchAllZones && !includeExtended && zoneRecipes.length > 0 && (
                 <section className="recipe-section">
                   <div className="section-header">
                     <h2 className="section-title">목적별 공식 링크 조합 레시피</h2>
@@ -492,6 +605,38 @@ export function App() {
                 </section>
               )}
 
+              {route.zone === 'builder' && (
+                <div className="ext-portal-strip">
+                  <div>
+                    <strong>더 많은 국내 공공 OpenAPI(1.2만 건+)를 찾으시나요?</strong>
+                    <span>
+                      {' '}
+                      공공데이터포털 공식 검색 페이지로 바로 이동해 키워드로 검색·신청할 수
+                      있습니다.
+                    </span>
+                  </div>
+                  <a
+                    href={
+                      query.trim()
+                        ? `https://www.data.go.kr/tcs/dss/selectDataSetList.do?dType=API&keyword=${encodeURIComponent(
+                            query.trim()
+                          )}`
+                        : 'https://www.data.go.kr/tcs/dss/selectDataSetList.do?dType=API'
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="secondary-btn"
+                  >
+                    <span>
+                      {query.trim()
+                        ? `공공데이터포털에서 "${query.trim()}" API 검색`
+                        : '공공데이터포털 OpenAPI 전체 검색'}
+                    </span>
+                    <ExternalIcon />
+                  </a>
+                </div>
+              )}
+
               <section>
                 <div className="section-header">
                   <h2 className="section-title">
@@ -502,7 +647,12 @@ export function App() {
                         : `${category} 공식 링크`}
                   </h2>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <span className="section-meta">총 {filteredItems.length}건</span>
+                    <span className="section-meta">
+                      총 {filteredItems.length}건
+                      {filteredItems.length > visibleItems.length
+                        ? ` (${visibleItems.length}건 표시 중)`
+                        : ''}
+                    </span>
                     {hasActiveFilter && (
                       <button type="button" className="ghost-btn" onClick={resetFilters}>
                         필터 초기화
@@ -519,7 +669,17 @@ export function App() {
                       {!searchAllZones ? '“전체 구역 검색”으로 넓혀서' : '필터를 초기화해서'} 다시
                       찾아보세요.
                     </p>
-                    <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 14 }}>
+                    <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 14, flexWrap: 'wrap' }}>
+                      {route.zone === 'builder' && !includeExtended && (
+                        <button
+                          type="button"
+                          className="primary-link-btn builder"
+                          style={{ flex: '0 0 auto' }}
+                          onClick={() => void toggleIncludeExtended()}
+                        >
+                          해외 확장 API (+740) 포함해 찾기
+                        </button>
+                      )}
                       {!searchAllZones && (
                         <button
                           type="button"
@@ -539,17 +699,31 @@ export function App() {
                     </div>
                   </div>
                 ) : (
-                  <div className="card-grid">
-                    {filteredItems.map((item) => (
-                      <LinkCard
-                        key={item.id}
-                        item={item}
-                        saved={savedSet.has(item.id)}
-                        onToggleSave={toggleSave}
-                        onOpenDetail={(id) => navigate({ view: 'item', id })}
-                      />
-                    ))}
-                  </div>
+                  <>
+                    <div className="card-grid">
+                      {visibleItems.map((item) => (
+                        <LinkCard
+                          key={item.id}
+                          item={item}
+                          saved={savedSet.has(item.id)}
+                          onToggleSave={toggleSave}
+                          onOpenDetail={(id) => navigate({ view: 'item', id })}
+                        />
+                      ))}
+                    </div>
+                    {filteredItems.length > visibleItems.length && (
+                      <div style={{ textAlign: 'center', marginTop: 24 }}>
+                        <button
+                          type="button"
+                          className="secondary-btn"
+                          style={{ padding: '0 22px', height: 42 }}
+                          onClick={() => setVisibleLimit((n) => n + PAGE_SIZE)}
+                        >
+                          더 보기 ({filteredItems.length - visibleItems.length}건 남음)
+                        </button>
+                      </div>
+                    )}
+                  </>
                 )}
               </section>
             </div>
@@ -558,6 +732,13 @@ export function App() {
 
         {!loading && !error && route.view === 'item' && (() => {
           const item = itemMap.get(route.id);
+          if (!item && extendedLoading) {
+            return (
+              <div className="container main-content">
+                <div className="empty-state">확장 API 상세 정보를 불러오는 중입니다...</div>
+              </div>
+            );
+          }
           if (!item) {
             return (
               <div className="container main-content">
@@ -578,7 +759,7 @@ export function App() {
           return (
             <DetailView
               item={item}
-              allItems={items}
+              allItems={allKnownItems}
               recipes={recipes}
               savedIds={savedSet}
               onToggleSave={toggleSave}
@@ -623,7 +804,7 @@ export function App() {
 
         {!loading && !error && route.view === 'saved' && (
           <SavedView
-            allItems={items}
+            allItems={allKnownItems}
             savedIds={savedSet}
             sharedKitParam={route.sharedKitParam}
             onToggleSave={toggleSave}
@@ -654,7 +835,7 @@ export function App() {
               빌더·개발
             </a>
             <a href="/saved" onClick={(e) => { e.preventDefault(); navigate({ view: 'saved', sharedKitParam: null }); }}>
-              내 작업대
+              북마크
             </a>
             <a href="/admin.html">운영 현황</a>
             <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer">
@@ -693,7 +874,7 @@ export function App() {
                 리다이렉트 변조를 주기적으로 자동 탐지합니다.
               </li>
               <li>
-                <strong>개인정보 무수집:</strong> 내 작업대 북마크는 브라우저{' '}
+                <strong>개인정보 무수집:</strong> 북마크는 브라우저{' '}
                 <code>localStorage</code>에만 저장되며 서버로 전송하지 않습니다.
               </li>
             </ul>

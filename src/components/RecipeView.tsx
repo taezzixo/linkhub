@@ -62,8 +62,8 @@ export function RecipeView({
               <BookmarkIcon filled={allSaved} />
               <span>
                 {allSaved
-                  ? '모든 링크가 내 작업대에 담겨 있습니다'
-                  : `이 조합 ${stepIds.length}개 모두 내 작업대에 담기`}
+                  ? '모든 링크가 북마크에 담겨 있습니다'
+                  : `이 조합 ${stepIds.length}개 모두 북마크에 담기`}
               </span>
             </button>
           </div>

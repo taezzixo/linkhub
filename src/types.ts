@@ -95,12 +95,22 @@ export interface RecipesFile {
   recipes: Recipe[];
 }
 
+export interface ExtendedCatalogFile {
+  generatedAt: string;
+  source: string;
+  license: string;
+  count: number;
+  skippedSecurity: number;
+  items: LinkItem[];
+}
+
 export interface RunLogEntry {
   runAt: string;
   type: 'build-data' | 'check-links';
   durationMs: number;
   lifeCount: number;
   builderCount: number;
+  extendedApiCount?: number;
   recipeCount: number;
   verifiedDomainRatio: number;
   healthSummary?: {

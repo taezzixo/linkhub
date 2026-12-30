@@ -19,7 +19,7 @@
    - API 엔드포인트 패턴(예: `/v1/`, `api.odcloud.kr`, `apis.data.go.kr`, 쿼리 내 `serviceKey=` / `api_key=` 등) 차단 → 공식 포털/신청 페이지 URL만 통과
    - 공식 도메인 화이트리스트(`*.go.kr`, `*.or.kr`, `*.gov`, 주요 공식 개발자 포털 등) 대조로 `domainVerified` 자동 산출
 2. 모든 외부 이동 링크는 `target="_blank" rel="noopener noreferrer"`를 강제합니다.
-3. 사용자 북마크(`내 작업대`)는 `localStorage`에만 저장하며 서버 전송·계정 수집을 하지 않습니다.
+3. 사용자 북마크(`북마크`)는 `localStorage`에만 저장하며 서버 전송·계정 수집을 하지 않습니다.
 
 ## 3. 고정 ID 규칙
 

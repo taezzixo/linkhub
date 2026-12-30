@@ -1,5 +1,7 @@
 import type { LinkItem, LinkKind, OverridesFile, PricingTier, Recipe, ZoneId } from '../types';
 
+export type SortMode = 'recommended' | 'name' | 'free-first';
+
 export interface FilterState {
   zone: ZoneId;
   searchAllZones: boolean;
@@ -9,6 +11,7 @@ export interface FilterState {
   pricing: PricingTier | 'all';
   noSignupOnly: boolean;
   commercialOnly: boolean;
+  sortBy?: SortMode;
 }
 
 const CHOSEONG = [
@@ -73,7 +76,15 @@ export function matchesQuery(item: LinkItem, rawQuery: string): boolean {
   });
 }
 
+const PRICING_ORDER: Record<PricingTier, number> = {
+  free: 0,
+  freemium: 1,
+  paid: 2,
+};
+
 export function filterItems(items: LinkItem[], filters: FilterState): LinkItem[] {
+  const sortBy = filters.sortBy ?? 'recommended';
+
   return items
     .filter((item) => {
       if (!filters.searchAllZones) {
@@ -93,10 +104,23 @@ export function filterItems(items: LinkItem[], filters: FilterState): LinkItem[]
       return matchesQuery(item, filters.query);
     })
     .sort((a, b) => {
-      // 현재 주 구역 우선 → 추천(featured) 우선 → 이름순
+      if (sortBy === 'name') {
+        return a.name.localeCompare(b.name, 'ko');
+      }
+      if (sortBy === 'free-first') {
+        const tierDiff = PRICING_ORDER[a.pricing.tier] - PRICING_ORDER[b.pricing.tier];
+        if (tierDiff !== 0) return tierDiff;
+        const signDiff = Number(a.access.signupRequired) - Number(b.access.signupRequired);
+        if (signDiff !== 0) return signDiff;
+        return a.name.localeCompare(b.name, 'ko');
+      }
+      // 추천순: 현재 주 구역 우선 → 큐레이션(non-ext) 우선 → 추천(featured) 우선 → 이름순
       const aPrimary = a.zone === filters.zone ? 1 : 0;
       const bPrimary = b.zone === filters.zone ? 1 : 0;
       if (aPrimary !== bPrimary) return bPrimary - aPrimary;
+      const aCurated = a.id.startsWith('ext-') ? 0 : 1;
+      const bCurated = b.id.startsWith('ext-') ? 0 : 1;
+      if (aCurated !== bCurated) return bCurated - aCurated;
       const aFeat = a.featured ? 1 : 0;
       const bFeat = b.featured ? 1 : 0;
       if (aFeat !== bFeat) return bFeat - aFeat;

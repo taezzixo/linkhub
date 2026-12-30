@@ -137,3 +137,38 @@ test('overrides.json의 hide, patch, manual을 순서대로 병합한다', () =>
   assert.equal(merged.find((x) => x.id === 'dg-kma')?.summary, '수정된 요약');
   assert.equal(merged.find((x) => x.id === 'manual-test')?.manual, true);
 });
+
+test('정렬 모드(free-first, recommended)가 정상 동작한다', () => {
+  const extItem: LinkItem = {
+    ...SAMPLE[1],
+    id: 'ext-global-weather',
+    name: 'Global Weather',
+    featured: true,
+  };
+  const rec = filterItems([extItem, SAMPLE[1]], {
+    zone: 'builder',
+    searchAllZones: false,
+    query: '',
+    category: 'all',
+    kind: 'all',
+    pricing: 'all',
+    noSignupOnly: false,
+    commercialOnly: false,
+    sortBy: 'recommended',
+  });
+  // 큐레이션(non-ext) 항목이 확장(ext-) 항목보다 우선 정렬된다
+  assert.equal(rec[0].id, 'dg-kma');
+
+  const freeFirst = filterItems(SAMPLE, {
+    zone: 'life',
+    searchAllZones: false,
+    query: '',
+    category: 'all',
+    kind: 'all',
+    pricing: 'all',
+    noSignupOnly: false,
+    commercialOnly: false,
+    sortBy: 'free-first',
+  });
+  assert.equal(freeFirst[0].id, 'lf-pdf24');
+});

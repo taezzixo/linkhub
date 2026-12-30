@@ -71,11 +71,11 @@ function AdminApp() {
             <div className="spec-box">
               <div className="spec-label">등록 링크 (생활 / 빌더)</div>
               <div className="spec-value">
-                총 {log.last.lifeCount + log.last.builderCount}건 ({log.last.lifeCount} /{' '}
+                큐레이션 {log.last.lifeCount + log.last.builderCount}건 ({log.last.lifeCount} /{' '}
                 {log.last.builderCount})
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--ink-soft)', marginTop: 4 }}>
-                레시피 {log.last.recipeCount}건
+                해외 확장 API {log.last.extendedApiCount ?? 0}건 · 레시피 {log.last.recipeCount}건
               </div>
             </div>
             <div className="spec-box">

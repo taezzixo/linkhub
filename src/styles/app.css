@@ -165,6 +165,11 @@ button {
   color: var(--ink);
 }
 
+.zone-tab:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
 .zone-tab.active {
   background: var(--surface);
   color: var(--ink);
@@ -187,14 +192,25 @@ button {
   font-size: 0.75rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  padding: 1px 6px;
+  padding: 2px 7px;
   border-radius: 999px;
-  background: var(--surface-subtle);
+  background: var(--border);
   color: var(--ink-muted);
+  line-height: 1.25;
 }
 
-.zone-tab.active .tab-count {
-  background: currentColor;
+.zone-tab.active[data-zone='life'] .tab-count {
+  background: var(--life-accent);
+  color: #ffffff;
+}
+
+.zone-tab.active[data-zone='builder'] .tab-count {
+  background: var(--builder-accent);
+  color: #ffffff;
+}
+
+.zone-tab.active[data-zone='saved'] .tab-count {
+  background: var(--saved-accent);
   color: #ffffff;
 }
 
@@ -441,6 +457,33 @@ button {
   background: var(--ok-bg);
   border-color: var(--life-border);
   color: var(--ok);
+}
+
+.sort-select {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ext-portal-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-md);
+  background: var(--builder-soft);
+  border: 1px solid var(--builder-border);
+  font-size: 0.85rem;
+  color: #1e3a8a;
 }
 
 /* Main Content */

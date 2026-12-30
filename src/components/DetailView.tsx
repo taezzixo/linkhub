@@ -139,7 +139,7 @@ export function DetailView({
               onClick={() => onToggleSave(item.id)}
             >
               <BookmarkIcon filled={savedIds.has(item.id)} />
-              <span>{savedIds.has(item.id) ? '작업대에 저장됨' : '내 작업대에 담기'}</span>
+              <span>{savedIds.has(item.id) ? '북마크됨' : '북마크에 담기'}</span>
             </button>
           </div>
 

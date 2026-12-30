@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { parseRoute, routeToPath } from './router.ts';
 import { decodeKitParam, encodeKitParam } from './storage.ts';
 
-test('구역, 상세, 레시피, 내 작업대 경로를 정확히 파싱한다', () => {
+test('구역, 상세, 레시피, 북마크 경로를 정확히 파싱한다', () => {
   assert.deepEqual(parseRoute('/life', ''), { view: 'zone', zone: 'life' });
   assert.deepEqual(parseRoute('/builder/', ''), { view: 'zone', zone: 'builder' });
   assert.deepEqual(parseRoute('/r/dg-kma-vilage', ''), { view: 'item', id: 'dg-kma-vilage' });

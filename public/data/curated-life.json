@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T12:42:06.603Z",
+  "generatedAt": "2026-12-30T13:20:06.223Z",
   "zone": "life",
-  "count": 30,
+  "count": 64,
   "items": [
     {
       "id": "lf-gov24",
@@ -567,6 +567,145 @@
       }
     },
     {
+      "id": "lf-eais",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "세움터 (건축물대장 무료 발급)",
+      "nameEn": "EAIS",
+      "summary": "불법건축물 여부, 전용면적, 위반건축물 표기를 확인하는 건축물대장 공식 열람·발급 포털",
+      "provider": "국토교통부",
+      "category": "부동산·주거",
+      "tags": [
+        "건축물대장",
+        "위반건축물",
+        "전용면적",
+        "전월세",
+        "이사"
+      ],
+      "targetUrl": "https://www.eais.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "온라인 열람·발급 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "featured": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.eais.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-lh-apply",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "LH 청약플러스",
+      "nameEn": "LH Apply Plus",
+      "summary": "행복주택, 국민임대, 공공분양, 청년 매입임대 공고 확인과 청약 접수를 처리하는 LH 공식 사이트",
+      "provider": "한국토지주택공사 (LH)",
+      "category": "부동산·주거",
+      "tags": [
+        "LH",
+        "행복주택",
+        "국민임대",
+        "청년임대",
+        "공공분양"
+      ],
+      "targetUrl": "https://apply.lh.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공고 열람 무가입 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "apply.lh.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-myhome",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "마이홈포털 (주거복지 통합)",
+      "nameEn": "MyHome Portal",
+      "summary": "공공임대주택, 버팀목·디딤돌 전세대출, 청년 월세 지원 자격을 자가진단하는 공식 포털",
+      "provider": "국토교통부 · LH",
+      "category": "부동산·주거",
+      "tags": [
+        "주거복지",
+        "전세대출",
+        "청년월세",
+        "공공임대"
+      ],
+      "targetUrl": "https://www.myhome.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 조회 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.myhome.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-khug",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "HUG 주택도시보증공사 (전세보증)",
+      "nameEn": "HUG",
+      "summary": "전세보증금반환보증 가입 조건 확인, 임대보증금 보증, 안심전세 안내를 제공하는 공식 포털",
+      "provider": "주택도시보증공사",
+      "category": "부동산·주거",
+      "tags": [
+        "전세보증보험",
+        "안심전세",
+        "HUG",
+        "보증금"
+      ],
+      "targetUrl": "https://www.khug.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "안내·조회 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.khug.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
       "id": "lf-fine",
       "zone": "life",
       "kind": "public-portal",
@@ -667,6 +806,632 @@
       "crossZone": true,
       "verifiedAt": "2026-12-30",
       "officialDomain": "dart.fss.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kinfa",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "서민금융진흥원 (청년도약·휴면예금)",
+      "nameEn": "KINFA",
+      "summary": "청년도약계좌, 햇살론, 휴면예금 찾아줌 등 정책 서민금융 상품 조회·신청 공식 사이트",
+      "provider": "서민금융진흥원",
+      "category": "금융·세금·복지",
+      "tags": [
+        "청년도약계좌",
+        "휴면예금",
+        "서민금융",
+        "햇살론"
+      ],
+      "targetUrl": "https://www.kinfa.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.kinfa.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kstartup",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "K-Startup 창업지원포털",
+      "nameEn": "K-Startup",
+      "summary": "예비창업패키지, 초기창업패키지, 정부 창업지원사업 공고를 통합 조회·신청하는 공식 포털",
+      "provider": "중소벤처기업부 · 창업진흥원",
+      "category": "금융·세금·복지",
+      "tags": [
+        "창업지원금",
+        "예비창업패키지",
+        "정부지원사업",
+        "스타트업"
+      ],
+      "targetUrl": "https://www.k-startup.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공고 열람 무가입 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "crossZone": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.k-startup.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-bizinfo",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "기업마당 (중소기업·소상공인 지원)",
+      "nameEn": "Bizinfo",
+      "summary": "중앙부처·지자체 중소기업·소상공인 정책자금·R&D·수출 지원사업 통합 안내 포털",
+      "provider": "중소벤처기업부",
+      "category": "금융·세금·복지",
+      "tags": [
+        "정책자금",
+        "소상공인",
+        "중소기업",
+        "지원사업"
+      ],
+      "targetUrl": "https://www.bizinfo.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 검색 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "crossZone": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.bizinfo.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-sbiz365",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "소상공인365 (무료 상권분석)",
+      "nameEn": "SBIZ 365",
+      "summary": "업종별 상권 밀집도, 유동인구, 추정 매출, 개·폐업률을 무료로 분석하는 정부 공식 상권 플랫폼",
+      "provider": "소상공인시장진흥공단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "상권분석",
+        "창업",
+        "유동인구",
+        "소상공인",
+        "입지"
+      ],
+      "targetUrl": "https://bigdata.sbiz.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "전 기능 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "crossZone": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "bigdata.sbiz.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-qnet",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "큐넷 (국가기술자격증 시험 접수)",
+      "nameEn": "Q-Net",
+      "summary": "정보처리기사·전기기능사·조리기능사 등 국가기술자격 시험 일정·원서접수·자격증 발급 공식 포털",
+      "provider": "한국산업인력공단",
+      "category": "행정·민원",
+      "tags": [
+        "자격증",
+        "시험접수",
+        "기사",
+        "기능사",
+        "큐넷"
+      ],
+      "targetUrl": "https://www.q-net.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "일정·조회 무료 (응시료 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.q-net.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-schoolinfo",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "학교알리미 (초·중·고 공시정보)",
+      "nameEn": "SchoolInfo",
+      "summary": "전국 초·중·고등학교 학급당 학생 수, 학업성취도, 진학률, 방과후·급식 현황 공식 조회 사이트",
+      "provider": "교육부 · 한국교육학술정보원",
+      "category": "행정·민원",
+      "tags": [
+        "학군",
+        "초등학교",
+        "중학교",
+        "고등학교",
+        "학교정보"
+      ],
+      "targetUrl": "https://www.schoolinfo.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 완전 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.schoolinfo.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-academyinfo",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "대학알리미 (대학 공시정보)",
+      "nameEn": "AcademyInfo",
+      "summary": "전국 대학·대학원의 등록금, 장학금, 취업률, 기숙사 수용률 공시 자료 공식 검색 포털",
+      "provider": "교육부 · 한국대학교육협의회",
+      "category": "행정·민원",
+      "tags": [
+        "대학",
+        "등록금",
+        "취업률",
+        "장학금",
+        "입시"
+      ],
+      "targetUrl": "https://www.academyinfo.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 완전 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.academyinfo.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-career",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "커리어넷 (무료 진로·직업심리검사)",
+      "nameEn": "CareerNet",
+      "summary": "초·중·고·대학생 및 성인용 직업적성·흥미검사와 학과·직업 백과를 무료 제공하는 공식 포털",
+      "provider": "교육부 · 한국직업능력연구원",
+      "category": "행정·민원",
+      "tags": [
+        "진로",
+        "직업검사",
+        "적성검사",
+        "학과정보"
+      ],
+      "targetUrl": "https://www.career.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.career.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-hira",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "건강보험심사평가원 (병원·비급여 비교)",
+      "nameEn": "HIRA",
+      "summary": "내 주변 병원·약국 찾기, 병원별 MRI·도수치료 등 비급여 진료비 비교, 내가 먹는 약 한눈에 조회",
+      "provider": "건강보험심사평가원",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "병원",
+        "비급여진료비",
+        "약국",
+        "도수치료",
+        "의료"
+      ],
+      "targetUrl": "https://www.hira.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 비교 조회 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "featured": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.hira.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-egen",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "응급의료포털 E-Gen (응급실·휴일약국)",
+      "nameEn": "E-Gen",
+      "summary": "실시간 응급실 가용 병상, 야간·일요일·공휴일 문 여는 병원·약국, AED 위치를 안내하는 공식 포털",
+      "provider": "보건복지부 · 중앙응급의료센터",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "응급실",
+        "휴일약국",
+        "야간병원",
+        "일요일병원",
+        "응급"
+      ],
+      "targetUrl": "https://www.e-gen.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 완전 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "featured": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.e-gen.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-nip",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "예방접종도우미 (무료 접종·증명서)",
+      "nameEn": "NIP KDCA",
+      "summary": "어린이·성인 무료 국가예방접종 지정 의료기관 조회 및 영문·국문 예방접종 증명서 발급 포털",
+      "provider": "질병관리청",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "예방접종",
+        "독감",
+        "접종증명서",
+        "아이건강"
+      ],
+      "targetUrl": "https://nip.kdca.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "nip.kdca.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kdca",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "질병관리청 (감염병·해외여행 예방)",
+      "nameEn": "KDCA",
+      "summary": "유행 감염병 정보, 해외여행 국가별 검역·예방접종 안내, 국가건강정보포털 공식 사이트",
+      "provider": "질병관리청",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "감염병",
+        "해외여행검역",
+        "건강정보",
+        "질병"
+      ],
+      "targetUrl": "https://www.kdca.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.kdca.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-car365",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "자동차365 (중고차 이력·리콜 조회)",
+      "nameEn": "Car365",
+      "summary": "차량번호로 중고차 침수·정비·압류·저당 이력, 자동차 리콜 대상, 검사 일정을 확인하는 공식 포털",
+      "provider": "국토교통부 · 한국교통안전공단",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "중고차",
+        "침수차",
+        "리콜",
+        "자동차검사",
+        "차량이력"
+      ],
+      "targetUrl": "https://www.car365.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "리콜·기본 조회 무료 · 상세 이력 소액 수수료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "featured": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.car365.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-efine",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "경찰청 교통민원24 (이파인)",
+      "nameEn": "eFine",
+      "summary": "무인단속 과태료, 교통 범칙금, 운전면허 벌점 및 착한운전 마일리지를 조회·납부하는 공식 사이트",
+      "provider": "경찰청",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "과태료",
+        "범칙금",
+        "신호위반",
+        "속도위반",
+        "벌점"
+      ],
+      "targetUrl": "https://www.efine.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "조회 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.efine.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-safedriving",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "안전운전 통합민원 (운전면허 갱신)",
+      "nameEn": "SafeDriving",
+      "summary": "운전면허 적성검사·갱신, 국제운전면허증 신청, 면허시험 예약 및 재발급을 처리하는 공식 사이트",
+      "provider": "한국도로교통공단",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "운전면허",
+        "면허갱신",
+        "국제운전면허",
+        "적성검사"
+      ],
+      "targetUrl": "https://www.safedriving.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "예약·조회 무료 (발급 수수료 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.safedriving.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-safetyreport",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "안전신문고 (불법주정차·생활신고)",
+      "nameEn": "SafetyReport",
+      "summary": "불법주정차, 도로 파손, 교통법규 위반, 생활 안전 위험요소를 사진·영상으로 신고하는 공식 포털",
+      "provider": "행정안전부",
+      "category": "행정·민원",
+      "tags": [
+        "불법주정차",
+        "신고",
+        "교통위반",
+        "안전신고"
+      ],
+      "targetUrl": "https://www.safetyreport.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.safetyreport.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-korail",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "레츠코레일 (KTX·기차 예매)",
+      "nameEn": "LetsKorail",
+      "summary": "KTX, ITX-새마을, 무궁화호 승차권 예매·시간표 조회·정기권 발급을 지원하는 코레일 공식 사이트",
+      "provider": "한국철도공사 (코레일)",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "KTX",
+        "기차표",
+        "코레일",
+        "열차시간표"
+      ],
+      "targetUrl": "https://www.letskorail.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "조회 무료 (운임 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.letskorail.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-srt",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "SRT 고속열차 예매",
+      "nameEn": "SRT",
+      "summary": "수서역 출발 경부·호남·경전·동해·전라선 SRT 승차권 예매 및 지연 보상 조회 공식 사이트",
+      "provider": "주식회사 에스알 (SR)",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "SRT",
+        "수서역",
+        "고속열차",
+        "기차예매"
+      ],
+      "targetUrl": "https://etk.srail.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "조회 무료 (운임 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "etk.srail.kr",
       "domainVerified": true,
       "health": {
         "status": "unchecked",
@@ -848,6 +1613,109 @@
       }
     },
     {
+      "id": "lf-smartchoice",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "스마트초이스 (통신 미환급액·요금비교)",
+      "nameEn": "SmartChoice",
+      "summary": "통신사 미환급액 조회, 선택약정 25% 할인 대상 단말기 확인, 요금제 추천 공식 포털",
+      "provider": "한국통신사업자연합회 (과기정통부)",
+      "category": "금융·세금·복지",
+      "tags": [
+        "통신비",
+        "미환급액",
+        "선택약정",
+        "요금제비교",
+        "절약"
+      ],
+      "targetUrl": "https://www.smartchoice.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 조회 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.smartchoice.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-mvnohub",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "알뜰폰허브 (요금제 공식 비교)",
+      "nameEn": "MVNO Hub",
+      "summary": "국내 알뜰폰 사업자별 데이터·통화 요금제와 자급제 결합 조건을 한눈에 비교하는 공식 포털",
+      "provider": "한국정보통신진흥협회",
+      "category": "금융·세금·복지",
+      "tags": [
+        "알뜰폰",
+        "자급제",
+        "통신비절약",
+        "요금제"
+      ],
+      "targetUrl": "https://www.mvnohub.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 비교 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.mvnohub.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-consumer24",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "소비자24 (리콜·피해구제·품질비교)",
+      "nameEn": "Consumer24",
+      "summary": "공산품·가전 리콜 조회, 한국소비자원 품질 비교시험 결과, 소비자 피해구제 신청 공식 포털",
+      "provider": "공정거래위원회 · 한국소비자원",
+      "category": "행정·민원",
+      "tags": [
+        "리콜",
+        "피해구제",
+        "품질비교",
+        "소비자보호"
+      ],
+      "targetUrl": "https://www.consumer.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.consumer.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
       "id": "lf-visitkorea",
       "zone": "life",
       "kind": "public-portal",
@@ -883,6 +1751,211 @@
       }
     },
     {
+      "id": "lf-knps",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "국립공원공단 예약·탐방로 통제",
+      "nameEn": "KNPS Reservation",
+      "summary": "전국 국립공원 탐방로 실시간 통제 여부, 야영장·대피소·생태탐방원 예약을 처리하는 공식 사이트",
+      "provider": "국립공원공단",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "등산",
+        "탐방로통제",
+        "국립공원",
+        "야영장예약",
+        "대피소"
+      ],
+      "targetUrl": "https://reservation.knps.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "조회 무료 (시설 이용료 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "reservation.knps.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-foresttrip",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "숲나들e (자연휴양림 통합 예약)",
+      "nameEn": "ForestTrip",
+      "summary": "전국 국립·공립 자연휴양림 숙소·야영장 추첨 및 선착순 예약을 한곳에서 처리하는 산림청 공식 포털",
+      "provider": "산림청",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "자연휴양림",
+        "휴양림예약",
+        "숲나들e",
+        "가족여행"
+      ],
+      "targetUrl": "https://www.foresttrip.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "조회 무료 (숙박료 별도)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.foresttrip.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-gocamping",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "고캠핑 (등록 캠핑장 공식 검색)",
+      "nameEn": "GoCamping",
+      "summary": "전국 정식 등록 캠핑장·글램핑·카라반과 반려견 동반 가능 캠핑장을 테마별로 검색하는 공식 포털",
+      "provider": "한국관광공사",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "캠핑장",
+        "글램핑",
+        "반려견캠핑",
+        "차박"
+      ],
+      "targetUrl": "https://gocamping.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "gocamping.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-culture",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "문화포털 (무료 전시·공연·문화가 있는 날)",
+      "nameEn": "Culture Portal",
+      "summary": "전국 무료·할인 전시, 공연, 문화가 있는 날 혜택을 지역별로 검색하는 문체부 공식 포털",
+      "provider": "문화체육관광부 · 한국문화정보원",
+      "category": "교통·날씨·생활",
+      "tags": [
+        "전시",
+        "공연",
+        "문화가있는날",
+        "무료문화"
+      ],
+      "targetUrl": "https://www.culture.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.culture.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-nl",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "국립중앙도서관",
+      "nameEn": "National Library of Korea",
+      "summary": "국내 발행 도서·학술지·고문헌 원문 검색과 디지털 도서관 열람을 지원하는 공식 포털",
+      "provider": "국립중앙도서관",
+      "category": "행정·민원",
+      "tags": [
+        "도서관",
+        "논문",
+        "전자책",
+        "원문검색"
+      ],
+      "targetUrl": "https://www.nl.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "check-terms"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.nl.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-1365",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "1365 자원봉사포털",
+      "nameEn": "1365 Volunteer",
+      "summary": "지역별 자원봉사 모집 신청과 봉사 실적 확인서(나이스 연계)를 발급받는 공식 포털",
+      "provider": "행정안전부 · 한국중앙자원봉사센터",
+      "category": "행정·민원",
+      "tags": [
+        "자원봉사",
+        "봉사활동",
+        "확인서",
+        "1365"
+      ],
+      "targetUrl": "https://www.1365.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.1365.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
       "id": "lf-safekorea",
       "zone": "life",
       "kind": "public-portal",
@@ -910,6 +1983,40 @@
       },
       "verifiedAt": "2026-12-30",
       "officialDomain": "www.safekorea.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-privacy",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "개인정보 포털 (e프라이버시 클린서비스)",
+      "nameEn": "Privacy.go.kr",
+      "summary": "내 명의로 가입된 웹사이트 확인·탈퇴 요청 및 개인정보 유출·침해 신고를 지원하는 공식 포털",
+      "provider": "개인정보보호위원회",
+      "category": "행정·민원",
+      "tags": [
+        "개인정보",
+        "명의도용",
+        "회원탈퇴",
+        "본인확인내역"
+      ],
+      "targetUrl": "https://www.privacy.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "www.privacy.go.kr",
       "domainVerified": true,
       "health": {
         "status": "unchecked",
@@ -1029,33 +2136,110 @@
       }
     },
     {
-      "id": "lf-privacy",
+      "id": "lf-photopea",
       "zone": "life",
-      "kind": "public-portal",
-      "name": "개인정보 포털 (e프라이버시 클린서비스)",
-      "nameEn": "Privacy.go.kr",
-      "summary": "내 명의로 가입된 웹사이트 확인·탈퇴 요청 및 개인정보 유출·침해 신고를 지원하는 공식 포털",
-      "provider": "개인정보보호위원회",
-      "category": "행정·민원",
+      "kind": "life-tool",
+      "name": "Photopea (무설치 웹 포토샵)",
+      "nameEn": "Photopea",
+      "summary": "설치·가입 없이 브라우저 로컬에서 PSD·AI·Figma·이미지 파일을 바로 편집하는 무료 이미지 편집기",
+      "provider": "Photopea",
+      "category": "일상 무료 도구",
       "tags": [
-        "개인정보",
-        "명의도용",
-        "회원탈퇴",
-        "본인확인내역"
+        "포토샵",
+        "PSD",
+        "이미지편집",
+        "무가입",
+        "로컬처리"
       ],
-      "targetUrl": "https://www.privacy.go.kr/",
-      "region": "KR",
+      "targetUrl": "https://www.photopea.com/",
+      "region": "GLOBAL",
       "pricing": {
-        "tier": "free",
-        "freeNote": "무료",
+        "tier": "freemium",
+        "freeNote": "무가입 전 기능 무료 (광고 포함)",
         "commercialUse": "allowed"
       },
       "access": {
         "signupRequired": false,
-        "approvalType": "none"
+        "approvalType": "none",
+        "localOnly": true
       },
+      "crossZone": true,
       "verifiedAt": "2026-12-30",
-      "officialDomain": "www.privacy.go.kr",
+      "officialDomain": "www.photopea.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-pairdrop",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "PairDrop (무가입 로컬 파일 전송)",
+      "nameEn": "PairDrop",
+      "summary": "아이폰·안드로이드·PC 간 회원가입과 서버 업로드 없이 P2P로 사진·파일을 바로 전송하는 오픈소스 도구",
+      "provider": "PairDrop (오픈소스)",
+      "category": "일상 무료 도구",
+      "tags": [
+        "파일전송",
+        "에어드랍대안",
+        "P2P",
+        "무가입",
+        "로컬처리"
+      ],
+      "targetUrl": "https://pairdrop.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 완전 무료 · P2P 직접 전송",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none",
+        "localOnly": true
+      },
+      "crossZone": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "pairdrop.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-cyberchef",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "CyberChef (로컬 만능 텍스트·인코딩 변환)",
+      "nameEn": "CyberChef",
+      "summary": "Base64·URL 인코딩·해시·JSON·날짜 변환 등 300여 가지 작업을 서버 전송 없이 로컬에서 처리하는 도구",
+      "provider": "GCHQ (오픈소스)",
+      "category": "일상 무료 도구",
+      "tags": [
+        "인코딩",
+        "Base64",
+        "텍스트변환",
+        "로컬처리",
+        "무가입"
+      ],
+      "targetUrl": "https://gchq.github.io/CyberChef/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "100% 브라우저 로컬 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none",
+        "localOnly": true
+      },
+      "crossZone": true,
+      "verifiedAt": "2026-12-30",
+      "officialDomain": "gchq.github.io",
       "domainVerified": true,
       "health": {
         "status": "unchecked",

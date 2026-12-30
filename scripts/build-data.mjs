@@ -133,12 +133,16 @@ async function main() {
     healthSummary[it.health.status] = (healthSummary[it.health.status] ?? 0) + 1;
   }
 
+  const extData = await readJson(resolve(OUT_DIR, 'extended-apis.json'), null);
+  const extendedApiCount = extData?.count ?? 0;
+
   const entry = {
     runAt: nowIso,
     type: 'build-data',
     durationMs: Date.now() - startedAt,
     lifeCount: lifeItems.length,
     builderCount: builderItems.length,
+    extendedApiCount,
     recipeCount: rawRecipes.length,
     verifiedDomainRatio: allItems.length ? Math.round((verifiedCount / allItems.length) * 1000) / 10 : 0,
     healthSummary,
@@ -153,7 +157,7 @@ async function main() {
   await writeFile(resolve(OUT_DIR, 'run-log.json'), JSON.stringify(nextLog, null, 2) + '\n');
 
   console.log(
-    `[build-data] 완료: 생활·공공 ${lifeItems.length}건, 빌더·개발 ${builderItems.length}건, 레시피 ${rawRecipes.length}건 (공식 도메인 검증 ${entry.verifiedDomainRatio}%)`
+    `[build-data] 완료: 생활·공공 ${lifeItems.length}건, 빌더·개발 ${builderItems.length}건, 확장 API ${extendedApiCount}건, 레시피 ${rawRecipes.length}건 (공식 도메인 검증 ${entry.verifiedDomainRatio}%)`
   );
   if (warnings.length) {
     console.warn('[build-data] 경고:', warnings);

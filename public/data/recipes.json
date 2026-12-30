@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T12:42:06.603Z",
-  "count": 8,
+  "generatedAt": "2026-12-30T13:20:06.223Z",
+  "count": 14,
   "recipes": [
     {
       "id": "rc-life-move-check",
       "zone": "life",
       "title": "이사·전월세 계약 전 필수 공식 확인 5단계",
-      "subtitle": "전세사기 예방과 시세·관리비 검증을 위해 계약 전 순서대로 열어봐야 할 정부 공식 사이트 묶음",
+      "subtitle": "전세사기 예방과 시세·위반건축물·관리비 검증을 위해 계약 전 순서대로 열어봐야 할 정부 공식 사이트 묶음",
       "audience": "전월세·매매 계약 준비자",
       "tags": [
         "전월세",
@@ -26,8 +26,8 @@
           "role": "2단계: 공시가격 조회 (전세보증보험 126% 한도 점검)"
         },
         {
-          "itemId": "lf-eum",
-          "role": "3단계: 토지이용계획·용도지역 확인"
+          "itemId": "lf-eais",
+          "role": "3단계: 건축물대장 위반건축물·전용면적 확인"
         },
         {
           "itemId": "lf-iros",
@@ -73,35 +73,132 @@
       ]
     },
     {
-      "id": "rc-life-weekend-trip",
+      "id": "rc-life-car-drive",
       "zone": "life",
-      "title": "주말 나들이·해외출국 전 1분 체크 세트",
-      "subtitle": "출발 전 날씨·미세먼지·여행지·공항 혼잡도까지 공식 채널에서 바로 확인하는 묶음",
-      "audience": "가족·커플·여행객",
+      "title": "자동차·운전자 필수 공식 조회 4종",
+      "subtitle": "중고차 이력·리콜 점검부터 과태료 확인, 운전면허 갱신, 불법주정차 신고까지 공식 포털 묶음",
+      "audience": "운전자·중고차 구매 예정자",
       "tags": [
-        "나들이",
-        "여행",
-        "날씨",
-        "미세먼지",
-        "인천공항"
+        "자동차",
+        "중고차",
+        "과태료",
+        "운전면허",
+        "리콜"
       ],
       "updatedAt": "2026-12-30",
       "steps": [
         {
-          "itemId": "lf-weather",
-          "role": "1단계: 강수 레이더 및 동네예보 확인"
+          "itemId": "lf-car365",
+          "role": "1단계: 차량번호로 침수·정비·리콜 이력 조회"
         },
         {
-          "itemId": "lf-airkorea",
-          "role": "2단계: 미세먼지·초미세먼지 예보 체크"
+          "itemId": "lf-efine",
+          "role": "2단계: 무인단속 과태료·범칙금·벌점 확인"
         },
         {
-          "itemId": "lf-visitkorea",
-          "role": "3단계: 전국 축제·반려견·무장애 여행지 탐색"
+          "itemId": "lf-safedriving",
+          "role": "3단계: 운전면허 갱신·국제면허 신청"
         },
         {
-          "itemId": "lf-airport",
-          "role": "4단계: 해외 출국 시 인천공항 출국장 혼잡도 확인"
+          "itemId": "lf-safetyreport",
+          "role": "4단계: 도로 파손·불법주정차 안전신문고 신고"
+        }
+      ]
+    },
+    {
+      "id": "rc-life-health-check",
+      "zone": "life",
+      "title": "야간·주말 병원·약국·비급여 진료비 확인 세트",
+      "subtitle": "휴일에 급히 문 연 약국·응급실을 찾거나 병원별 비급여 진료비를 비교할 때 바로 여는 공식 사이트",
+      "audience": "가정·아이 부모·일반인",
+      "tags": [
+        "응급실",
+        "휴일약국",
+        "비급여",
+        "예방접종",
+        "건강"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "lf-egen",
+          "role": "1단계: 실시간 응급실·야간·일요일 병원·약국 찾기"
+        },
+        {
+          "itemId": "lf-hira",
+          "role": "2단계: 병원별 MRI·도수치료 등 비급여 진료비 비교"
+        },
+        {
+          "itemId": "lf-nip",
+          "role": "3단계: 무료 예방접종 기관 조회·증명서 발급"
+        },
+        {
+          "itemId": "lf-nhis",
+          "role": "4단계: 건강검진 대상 조회·건보 환급금 확인"
+        }
+      ]
+    },
+    {
+      "id": "rc-life-saving-bills",
+      "zone": "life",
+      "title": "통신비·장바구니 생활비 절약 공식 세트",
+      "subtitle": "통신 미환급액 회수, 알뜰폰 비교, 생필품 최저가와 식품 리콜 경보까지 생활비를 아끼는 공식 루트",
+      "audience": "1인 가구·가계 관리",
+      "tags": [
+        "통신비절약",
+        "알뜰폰",
+        "물가비교",
+        "식품리콜"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "lf-smartchoice",
+          "role": "1단계: 통신 미환급액 조회 및 선택약정 25% 확인"
+        },
+        {
+          "itemId": "lf-mvnohub",
+          "role": "2단계: 알뜰폰 요금제 공식 비교"
+        },
+        {
+          "itemId": "lf-price",
+          "role": "3단계: 동네 마트·시장 생필품 물가 비교"
+        },
+        {
+          "itemId": "lf-foodsafety",
+          "role": "4단계: 회수·판매중지 식품 리콜 경보 확인"
+        }
+      ]
+    },
+    {
+      "id": "rc-life-startup-prep",
+      "zone": "life",
+      "title": "예비창업·소상공인 상권·상표·지원금 조사 세트",
+      "subtitle": "유료 컨설팅 전에 정부 공식 무료 플랫폼으로 상권, 상표 중복, 정책자금을 직접 검증하는 순서",
+      "audience": "예비창업자·소상공인",
+      "tags": [
+        "창업",
+        "상권분석",
+        "상표조회",
+        "정부지원금"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "lf-sbiz365",
+          "role": "1단계: 반경 상권 밀집도·유동인구 무료 분석"
+        },
+        {
+          "itemId": "lf-kipris",
+          "role": "2단계: 상호·브랜드 상표권 중복 여부 무료 조회"
+        },
+        {
+          "itemId": "lf-kstartup",
+          "role": "3단계: 예비·초기창업 정부 지원사업 공고 확인"
+        },
+        {
+          "itemId": "lf-bizinfo",
+          "role": "4단계: 정책자금·지자체 소상공인 지원사업 탐색"
         }
       ]
     },
@@ -115,8 +212,8 @@
         "무가입",
         "PDF",
         "이미지압축",
-        "다이어그램",
-        "무료도구"
+        "포토샵",
+        "파일전송"
       ],
       "updatedAt": "2026-12-30",
       "steps": [
@@ -129,8 +226,12 @@
           "role": "서버 업로드 없는 로컬 이미지 압축·WebP 변환"
         },
         {
-          "itemId": "lf-excalidraw",
-          "role": "설치·로그인 없이 기획 도식·순서도 그리기"
+          "itemId": "lf-photopea",
+          "role": "설치·가입 없는 브라우저 PSD·이미지 편집"
+        },
+        {
+          "itemId": "lf-pairdrop",
+          "role": "폰↔PC 무가입 P2P 로컬 파일 전송"
         }
       ]
     },
@@ -175,13 +276,13 @@
       "id": "rc-bld-real-estate-app",
       "zone": "builder",
       "title": "청약·부동산 지도 서비스 API 공식 신청 묶음",
-      "subtitle": "청약 공고, 실거래가, 지도·지오코딩 키를 공식 개발자 포털에서 안전하게 발급받는 순서",
+      "subtitle": "청약 공고, 실거래가, 관리비, 지도·지오코딩 키를 공식 포털에서 안전하게 발급받는 순서",
       "audience": "프롭테크·지도 대시보드 개발자",
       "tags": [
         "청약",
         "부동산API",
-        "지도API",
-        "지오코딩"
+        "관리비API",
+        "지도API"
       ],
       "updatedAt": "2026-12-30",
       "steps": [
@@ -190,16 +291,20 @@
           "role": "1단계: 청약홈 분양정보 조회 API 신청"
         },
         {
+          "itemId": "dg-lh-notice",
+          "role": "2단계: LH 분양임대공고문 API 신청"
+        },
+        {
           "itemId": "dg-molit-rent",
-          "role": "2단계: 국토부 실거래가 API 신청"
+          "role": "3단계: 국토부 실거래가 API 신청"
+        },
+        {
+          "itemId": "dg-kapt-api",
+          "role": "4단계: K-apt 공동주택 공용관리비 API 신청"
         },
         {
           "itemId": "bd-kakao-dev",
-          "role": "3단계: 카카오 개발자센터 지도·로컬 API 키 발급"
-        },
-        {
-          "itemId": "dg-vworld",
-          "role": "4단계: 브이월드 공간정보·지적도 보조 API 신청"
+          "role": "5단계: 카카오 개발자센터 지도·로컬 API 키 발급"
         }
       ]
     },
@@ -237,10 +342,75 @@
       ]
     },
     {
+      "id": "rc-bld-automation-notify",
+      "zone": "builder",
+      "title": "자동 수집·알림·웹훅 파이프라인 API 신청 세트",
+      "subtitle": "배치 작업 결과를 이메일, 슬랙, 디스코드, 카카오 알림톡으로 안전하게 전달하기 위한 공식 신청 모음",
+      "audience": "백엔드·자동화·운영 개발자",
+      "tags": [
+        "알림",
+        "웹훅",
+        "이메일API",
+        "알림톡",
+        "자동화"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "gh-github-docs",
+          "role": "1단계: GitHub Actions 예약 실행(cron) 설정"
+        },
+        {
+          "itemId": "gh-resend",
+          "role": "2단계: Resend 무료 티어 트랜잭션 이메일 API 신청"
+        },
+        {
+          "itemId": "gh-slack-api",
+          "role": "3단계: Slack Incoming Webhook 앱 생성"
+        },
+        {
+          "itemId": "bd-solapi",
+          "role": "4단계: 솔라피 카카오 알림톡·SMS 공식 신청"
+        }
+      ]
+    },
+    {
+      "id": "rc-bld-data-research",
+      "zone": "builder",
+      "title": "공공·경제·기업 데이터 분석 리서치 세트",
+      "subtitle": "국가통계, 상장사 재무제표, 한국은행 금리·환율, 지도 통계를 공식 출처에서 확보하는 묶음",
+      "audience": "데이터 분석가·기획자·리서처",
+      "tags": [
+        "데이터분석",
+        "경제지표",
+        "재무제표",
+        "국가통계"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "bd-kosis",
+          "role": "1단계: KOSIS 국가통계표 다운로드·API 신청"
+        },
+        {
+          "itemId": "dg-ecos-bok",
+          "role": "2단계: 한국은행 ECOS 금리·환율·물가 API 신청"
+        },
+        {
+          "itemId": "dg-opendart",
+          "role": "3단계: 금감원 Open DART 재무제표 API 신청"
+        },
+        {
+          "itemId": "bd-sgis",
+          "role": "4단계: 통계청 SGIS 집계구 지도 통계 조회"
+        }
+      ]
+    },
+    {
       "id": "rc-bld-design-assets",
       "zone": "builder",
       "title": "저작권 걱정 없는 상업용 무료 디자인 에셋 세트",
-      "subtitle": "한글 폰트, SVG 아이콘, 고화질 사진, 아키텍처 다이어그램을 상업 프로젝트에 안전하게 활용하는 모음",
+      "subtitle": "한글 폰트, SVG 아이콘, 고화질 사진·영상, 다이어그램을 상업 프로젝트에 안전하게 활용하는 모음",
       "audience": "프론트엔드 개발자·기획자·디자이너",
       "tags": [
         "디자인",
@@ -264,8 +434,40 @@
           "role": "무료 상업용 고화질 사진 (Unsplash)"
         },
         {
-          "itemId": "bd-mermaid-live",
-          "role": "기획서·아키텍처 다이어그램 생성 (Mermaid Live)"
+          "itemId": "bd-pexels",
+          "role": "무료 상업용 사진·배경 영상 (Pexels)"
+        }
+      ]
+    },
+    {
+      "id": "rc-bld-frontend-qa",
+      "zone": "builder",
+      "title": "배포 전 프론트엔드 성능·SEO·에셋 최종 점검 세트",
+      "subtitle": "실제 서비스 오픈 전 Core Web Vitals, 브라우저 호환성, 이미지·SVG 경량화를 점검하는 공식 도구",
+      "audience": "프론트엔드·웹 서비스 운영자",
+      "tags": [
+        "SEO",
+        "성능최적화",
+        "CoreWebVitals",
+        "배포전점검"
+      ],
+      "updatedAt": "2026-12-30",
+      "steps": [
+        {
+          "itemId": "bd-pagespeed",
+          "role": "1단계: PageSpeed Insights로 성능·SEO 점수 측정"
+        },
+        {
+          "itemId": "bd-caniuse",
+          "role": "2단계: Can I Use로 사파리·모바일 CSS/JS 호환성 확인"
+        },
+        {
+          "itemId": "bd-svgomg",
+          "role": "3단계: SVGOMG로 로고·아이콘 SVG 경량화"
+        },
+        {
+          "itemId": "lf-squoosh",
+          "role": "4단계: Squoosh로 이미지 WebP/AVIF 로컬 압축"
         }
       ]
     }

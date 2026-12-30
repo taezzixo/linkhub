@@ -49,7 +49,7 @@ export function LinkCard({ item, saved, onToggleSave, onOpenDetail }: LinkCardPr
             type="button"
             className="bookmark-btn"
             aria-pressed={saved}
-            aria-label={saved ? `${item.name} 작업대에서 제거` : `${item.name} 내 작업대에 저장`}
+            aria-label={saved ? `${item.name} 북마크에서 제거` : `${item.name} 북마크에 저장`}
             onClick={() => onToggleSave(item.id)}
           >
             <BookmarkIcon filled={saved} />
