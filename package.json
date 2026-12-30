@@ -1,0 +1,26 @@
+{
+  "name": "linkhub",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "링크허브 (LinkHub) — 생활·공공 필수 링크 & 공식 API 신청 다이렉트 링크 통합 도감",
+  "scripts": {
+    "dev": "vite",
+    "build:data": "node scripts/build-data.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "build": "node scripts/build-data.mjs && tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test src/lib/*.test.ts scripts/lib/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.20",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.8.2",
+    "vite": "6.2.2"
+  }
+}

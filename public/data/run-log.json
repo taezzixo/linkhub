@@ -1,0 +1,68 @@
+{
+  "last": {
+    "runAt": "2026-12-30T12:42:06.603Z",
+    "type": "build-data",
+    "durationMs": 15,
+    "lifeCount": 30,
+    "builderCount": 34,
+    "recipeCount": 8,
+    "verifiedDomainRatio": 100,
+    "healthSummary": {
+      "ok": 0,
+      "warn": 0,
+      "dead": 0,
+      "unchecked": 64
+    },
+    "warnings": []
+  },
+  "history": [
+    {
+      "runAt": "2026-12-30T12:42:06.603Z",
+      "type": "build-data",
+      "durationMs": 15,
+      "lifeCount": 30,
+      "builderCount": 34,
+      "recipeCount": 8,
+      "verifiedDomainRatio": 100,
+      "healthSummary": {
+        "ok": 0,
+        "warn": 0,
+        "dead": 0,
+        "unchecked": 64
+      },
+      "warnings": []
+    },
+    {
+      "runAt": "2026-12-30T12:41:50.623Z",
+      "type": "build-data",
+      "durationMs": 16,
+      "lifeCount": 30,
+      "builderCount": 34,
+      "recipeCount": 8,
+      "verifiedDomainRatio": 100,
+      "healthSummary": {
+        "ok": 0,
+        "warn": 0,
+        "dead": 0,
+        "unchecked": 64
+      },
+      "warnings": []
+    },
+    {
+      "runAt": "2026-12-30T12:38:40.826Z",
+      "type": "build-data",
+      "durationMs": 13,
+      "lifeCount": 30,
+      "builderCount": 34,
+      "recipeCount": 8,
+      "verifiedDomainRatio": 100,
+      "healthSummary": {
+        "ok": 0,
+        "warn": 0,
+        "dead": 0,
+        "unchecked": 64
+      },
+      "warnings": []
+    }
+  ]
+}
