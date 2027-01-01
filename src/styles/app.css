@@ -1378,3 +1378,329 @@ button {
     gap: 8px;
   }
 }
+
+/* 구분별 게시판(보드) 뷰 스타일 — 생활·공공 / 빌더·개발 / 사이트 랭킹 아레나 공용 */
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.board-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.board-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.board-header-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.board-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.board-count {
+  font-size: 0.74rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--border);
+  color: var(--ink-muted);
+}
+
+.board-count.life {
+  background: var(--life-soft);
+  color: var(--life-accent);
+}
+
+.board-count.builder {
+  background: var(--builder-soft);
+  color: var(--builder-accent);
+}
+
+.board-count.arena {
+  background: var(--arena-soft);
+  color: var(--arena-accent);
+}
+
+.board-more-btn {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  transition: all 0.14s ease;
+  white-space: nowrap;
+}
+
+.board-more-btn.life:hover {
+  border-color: var(--life-accent);
+  color: var(--life-accent);
+  background: var(--life-soft);
+}
+
+.board-more-btn.builder:hover {
+  border-color: var(--builder-accent);
+  color: var(--builder-accent);
+  background: var(--builder-soft);
+}
+
+.board-more-btn.arena:hover {
+  border-color: var(--arena-accent);
+  color: var(--arena-accent);
+  background: var(--arena-soft);
+}
+
+.board-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+}
+
+.board-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.12s ease;
+}
+
+.board-row:last-child {
+  border-bottom: 0;
+}
+
+.board-row:hover {
+  background: #f8fafc;
+}
+
+.board-rank {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--surface-subtle);
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.board-rank.top.life {
+  background: var(--life-soft);
+  color: var(--life-accent);
+}
+
+.board-rank.top.builder {
+  background: var(--builder-soft);
+  color: var(--builder-accent);
+}
+
+.board-rank.top.arena {
+  background: var(--arena-soft);
+  color: var(--arena-accent);
+}
+
+.board-row-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.board-row-title {
+  display: block;
+  max-width: 100%;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.board-row-title:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.board-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+  flex-wrap: wrap;
+}
+
+.board-domain {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.board-verified-dot {
+  color: var(--ok);
+  display: inline-flex;
+  align-items: center;
+}
+
+.board-mini-tag {
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  font-size: 0.69rem;
+  font-weight: 700;
+}
+
+.board-mini-tag.ok {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.board-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.board-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-soft);
+  display: grid;
+  place-items: center;
+}
+
+.board-icon-btn:hover {
+  background: var(--surface-subtle);
+  color: var(--ink);
+}
+
+.board-icon-btn.saved {
+  color: var(--saved-accent);
+  background: var(--saved-soft);
+}
+
+.board-go-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 7px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.board-go-btn.life:hover {
+  background: var(--life-accent);
+  border-color: var(--life-accent);
+  color: #ffffff;
+}
+
+.board-go-btn.builder:hover {
+  background: var(--builder-accent);
+  border-color: var(--builder-accent);
+  color: #ffffff;
+}
+
+.board-upvote-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.76rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.board-upvote-chip:hover {
+  border-color: var(--arena-accent);
+  color: var(--arena-accent);
+}
+
+.board-upvote-chip.voted {
+  background: var(--arena-accent);
+  border-color: var(--arena-accent);
+  color: #ffffff;
+}
+
+.board-empty {
+  padding: 26px 16px;
+  text-align: center;
+  font-size: 0.83rem;
+  color: var(--ink-soft);
+}
+
+.board-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface-subtle);
+}
+
+.board-footer-btn {
+  width: 100%;
+  padding: 9px 16px;
+  border: 0;
+  background: transparent;
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.board-footer-btn:hover {
+  color: var(--ink);
+  background: #e2e8f0;
+}
+
+@media (max-width: 860px) {
+  .board-grid {
+    grid-template-columns: 1fr;
+  }
+}

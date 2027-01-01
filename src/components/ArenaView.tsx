@@ -392,177 +392,394 @@ export function ArenaView({ highlightId, onTotalChange }: ArenaViewProps) {
           </div>
         )}
 
-        {!loading && !error && items.length > 0 && (
-          <div className="arena-list">
-            {items.map((item, idx) => {
-              const rank = idx + 1;
-              const voted = myVotes.has(item.id);
-              const highlighted = highlightId === item.id;
-              const commentsOpen = openCommentsId === item.id;
-              const itemComments = commentsByItem[item.id] ?? [];
-
-              return (
-                <article
-                  key={item.id}
-                  className={`arena-card ${highlighted ? 'highlighted' : ''}`}
-                  data-arena-id={item.id}
-                >
-                  <div className="arena-card-main">
-                    <div
-                      className={`arena-rank ${
-                        rank === 1 ? 'top1' : rank === 2 ? 'top2' : rank === 3 ? 'top3' : ''
-                      }`}
-                    >
-                      {rank}
-                    </div>
-
-                    <div className="arena-body">
-                      <div className="card-badges-top" style={{ marginBottom: 6 }}>
-                        <span className="badge badge-kind-arena">{item.category}</span>
-                        {item.isOwner && <span className="badge badge-verified">운영자 출품</span>}
-                        <span className="domain-mono">{item.domain}</span>
-                        <span style={{ fontSize: '0.76rem', color: 'var(--ink-soft)' }}>
-                          by {item.makerName}
-                        </span>
+        {!loading && !error && items.length > 0 && category === 'all' && !query.trim() && !highlightId ? (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
+            {/* 전체 종합 랭킹 게시판 */}
+            <section className="board-box" aria-label="아레나 종합 랭킹 게시판">
+              <header className="board-header">
+                <div className="board-header-left">
+                  <h2 className="board-title">
+                    🏆 전체 종합 랭킹 ({PERIOD_TABS.find((t) => t.id === period)?.label})
+                  </h2>
+                  <span className="board-count arena">{items.length}</span>
+                </div>
+                <span className="section-meta">
+                  구분판을 누르거나 아래 게시판의 전체보기로 상세 의견·배지를 확인하세요
+                </span>
+              </header>
+              <ol className="board-list">
+                {items.slice(0, 6).map((item, idx) => {
+                  const rank = idx + 1;
+                  const voted = myVotes.has(item.id);
+                  const score =
+                    period === 'week' || period === 'month' ? item.periodVotes : item.upvoteCount;
+                  return (
+                    <li key={item.id} className="board-row">
+                      <span className={`board-rank ${rank <= 3 ? 'top arena' : ''}`}>{rank}</span>
+                      <div className="board-row-main">
+                        <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                          {isSafeOutboundUrl(item.url) ? (
+                            <a
+                              href={item.url}
+                              target="_blank"
+                              rel="noopener noreferrer nofollow ugc"
+                              className="board-row-title"
+                            >
+                              {item.title}
+                            </a>
+                          ) : (
+                            <span className="board-row-title">{item.title}</span>
+                          )}
+                          <button
+                            type="button"
+                            className="badge badge-kind-arena"
+                            style={{ border: 0 }}
+                            onClick={() => {
+                              setCategory(item.category);
+                              window.scrollTo({ top: 0, behavior: 'smooth' });
+                            }}
+                          >
+                            {item.category}
+                          </button>
+                        </div>
+                        <div className="board-row-meta">
+                          <span className="board-domain">{item.domain}</span>
+                          <span>by {item.makerName}</span>
+                          <span>·</span>
+                          <span>의견 {item.commentCount}</span>
+                        </div>
                       </div>
-
-                      <h2 className="arena-title">
-                        {isSafeOutboundUrl(item.url) ? (
-                          <a
-                            href={item.url}
-                            target="_blank"
-                            rel="noopener noreferrer nofollow ugc"
-                          >
-                            {item.title}
-                          </a>
-                        ) : (
-                          item.title
-                        )}
-                      </h2>
-                      <p className="arena-summary">{item.summary}</p>
-                      {item.makerNote && (
-                        <div className="arena-maker-note">💬 제작자 한마디: {item.makerNote}</div>
-                      )}
-
-                      <div className="arena-actions-row">
-                        {isSafeOutboundUrl(item.url) && (
-                          <a
-                            href={item.url}
-                            target="_blank"
-                            rel="noopener noreferrer nofollow ugc"
-                            className="secondary-btn"
-                            style={{ height: 32, fontSize: '0.78rem' }}
-                          >
-                            <span>방문하기</span>
-                            <ExternalIcon />
-                          </a>
-                        )}
+                      <div className="board-row-actions">
                         <button
                           type="button"
-                          className="ghost-btn"
-                          onClick={() =>
-                            setOpenCommentsId((cur) => (cur === item.id ? null : item.id))
-                          }
+                          className={`board-upvote-chip ${voted ? 'voted' : ''}`}
+                          aria-pressed={voted}
+                          onClick={() => void handleToggleVote(item.id)}
                         >
-                          의견 {item.commentCount}
+                          <span>▲</span>
+                          <span>{score}</span>
                         </button>
                         <button
                           type="button"
                           className="ghost-btn"
-                          onClick={() => setBadgeTarget(item)}
+                          style={{ padding: '4px 8px', fontSize: '0.74rem' }}
+                          onClick={() => {
+                            setCategory(item.category);
+                            setOpenCommentsId(item.id);
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                          }}
                         >
-                          랭킹 배지
-                        </button>
-                        <button
-                          type="button"
-                          className="ghost-btn"
-                          onClick={() => setReportTarget(item)}
-                        >
-                          신고
+                          상세
                         </button>
                       </div>
-                    </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
 
-                    <button
-                      type="button"
-                      className={`upvote-btn ${voted ? 'voted' : ''}`}
-                      aria-pressed={voted}
-                      onClick={() => void handleToggleVote(item.id)}
-                    >
-                      <span className="upvote-arrow">▲</span>
-                      <span className="upvote-num">
-                        {period === 'week' || period === 'month'
-                          ? item.periodVotes
-                          : item.upvoteCount}
-                      </span>
-                      <span className="upvote-label">
-                        {period === 'week'
-                          ? '주간'
-                          : period === 'month'
-                            ? '월간'
-                            : '추천'}
-                      </span>
-                    </button>
-                  </div>
-
-                  {commentsOpen && (
-                    <div className="arena-comments-panel">
-                      <form
-                        className="comment-form"
-                        onSubmit={(e) => void handlePostComment(item.id, e)}
-                      >
-                        <input
-                          type="text"
-                          className="form-input"
-                          style={{ maxWidth: 150 }}
-                          placeholder="닉네임 (선택)"
-                          maxLength={24}
-                          value={commentAuthor}
-                          onChange={(e) => setCommentAuthor(e.target.value)}
-                        />
-                        <input
-                          type="text"
-                          className="form-input"
-                          style={{ flex: 1 }}
-                          placeholder="사용 후기, 응원, 개선 아이디어를 한 줄로 남겨주세요 (200자 이내)"
-                          maxLength={200}
-                          value={commentBody}
-                          onChange={(e) => setCommentBody(e.target.value)}
-                          required
-                        />
+            {/* 구분판별 랭킹 게시판 (2열 그리드) */}
+            <div>
+              <div className="section-header">
+                <h2 className="section-title">구분판별 랭킹 게시판</h2>
+                <span className="section-meta">각 게시판의 전체보기를 누르면 해당 구분판 탭으로 이동합니다</span>
+              </div>
+              <div className="board-grid">
+                {ARENA_CATEGORIES.map((cat) => {
+                  const catItems = items.filter((it) => it.category === cat);
+                  const topItems = catItems.slice(0, 5);
+                  return (
+                    <section key={cat} className="board-box" aria-label={`${cat} 랭킹 게시판`}>
+                      <header className="board-header">
+                        <div className="board-header-left">
+                          <h3 className="board-title">{cat}</h3>
+                          <span className="board-count arena">{catItems.length}</span>
+                        </div>
                         <button
-                          type="submit"
-                          className="primary-link-btn arena"
-                          style={{ flex: '0 0 auto', height: 38 }}
-                          disabled={commentSubmitting}
+                          type="button"
+                          className="board-more-btn arena"
+                          onClick={() => {
+                            setCategory(cat);
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                          }}
                         >
-                          {commentSubmitting ? '등록 중' : '남기기'}
+                          전체보기 →
                         </button>
-                      </form>
+                      </header>
 
-                      {itemComments.length === 0 ? (
-                        <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)', marginTop: 10 }}>
-                          아직 의견이 없습니다. 첫 번째 응원이나 피드백을 남겨보세요!
+                      {topItems.length === 0 ? (
+                        <div className="board-empty">
+                          <div>아직 등록된 사이트가 없습니다.</div>
+                          <button
+                            type="button"
+                            className="ghost-btn"
+                            style={{ marginTop: 8 }}
+                            onClick={() => {
+                              setFormCategory(cat);
+                              setFormCategoryManual(true);
+                              setShowSubmit(true);
+                            }}
+                          >
+                            + {cat} 첫 사이트 올리기
+                          </button>
                         </div>
                       ) : (
-                        <div className="comment-list">
-                          {itemComments.map((c) => (
-                            <div key={c.id} className="comment-item">
-                              <div className="comment-meta">
-                                <strong>{c.authorName}</strong>
-                                <span>{new Date(c.createdAt).toLocaleDateString('ko-KR')}</span>
-                              </div>
-                              <div>{c.body}</div>
-                            </div>
-                          ))}
-                        </div>
+                        <ol className="board-list">
+                          {topItems.map((item, idx) => {
+                            const rank = idx + 1;
+                            const voted = myVotes.has(item.id);
+                            const score =
+                              period === 'week' || period === 'month'
+                                ? item.periodVotes
+                                : item.upvoteCount;
+                            return (
+                              <li key={item.id} className="board-row">
+                                <span className={`board-rank ${rank <= 3 ? 'top arena' : ''}`}>
+                                  {rank}
+                                </span>
+                                <div className="board-row-main">
+                                  {isSafeOutboundUrl(item.url) ? (
+                                    <a
+                                      href={item.url}
+                                      target="_blank"
+                                      rel="noopener noreferrer nofollow ugc"
+                                      className="board-row-title"
+                                      title={item.summary}
+                                    >
+                                      {item.title}
+                                    </a>
+                                  ) : (
+                                    <span className="board-row-title">{item.title}</span>
+                                  )}
+                                  <div className="board-row-meta">
+                                    <span className="board-domain">{item.domain}</span>
+                                    <span>by {item.makerName}</span>
+                                    <span>·</span>
+                                    <span>의견 {item.commentCount}</span>
+                                  </div>
+                                </div>
+                                <div className="board-row-actions">
+                                  <button
+                                    type="button"
+                                    className={`board-upvote-chip ${voted ? 'voted' : ''}`}
+                                    aria-pressed={voted}
+                                    onClick={() => void handleToggleVote(item.id)}
+                                  >
+                                    <span>▲</span>
+                                    <span>{score}</span>
+                                  </button>
+                                </div>
+                              </li>
+                            );
+                          })}
+                        </ol>
                       )}
-                    </div>
-                  )}
-                </article>
-              );
-            })}
+
+                      {catItems.length > 5 && (
+                        <footer className="board-footer">
+                          <button
+                            type="button"
+                            className="board-footer-btn"
+                            onClick={() => {
+                              setCategory(cat);
+                              window.scrollTo({ top: 0, behavior: 'smooth' });
+                            }}
+                          >
+                            {cat} 전체 {catItems.length}건 보기 →
+                          </button>
+                        </footer>
+                      )}
+                    </section>
+                  );
+                })}
+              </div>
+            </div>
           </div>
+        ) : !loading && !error && items.length > 0 && (
+          <>
+            {category !== 'all' && (
+              <div className="section-header" style={{ marginBottom: 14 }}>
+                <h2 className="section-title">{category} 전체 랭킹</h2>
+                <button
+                  type="button"
+                  className="ghost-btn"
+                  onClick={() => setCategory('all')}
+                >
+                  ← 전체 게시판으로
+                </button>
+              </div>
+            )}
+            <div className="arena-list">
+              {items.map((item, idx) => {
+                const rank = idx + 1;
+                const voted = myVotes.has(item.id);
+                const highlighted = highlightId === item.id;
+                const commentsOpen = openCommentsId === item.id;
+                const itemComments = commentsByItem[item.id] ?? [];
+
+                return (
+                  <article
+                    key={item.id}
+                    className={`arena-card ${highlighted ? 'highlighted' : ''}`}
+                    data-arena-id={item.id}
+                  >
+                    <div className="arena-card-main">
+                      <div
+                        className={`arena-rank ${
+                          rank === 1 ? 'top1' : rank === 2 ? 'top2' : rank === 3 ? 'top3' : ''
+                        }`}
+                      >
+                        {rank}
+                      </div>
+
+                      <div className="arena-body">
+                        <div className="card-badges-top" style={{ marginBottom: 6 }}>
+                          <span className="badge badge-kind-arena">{item.category}</span>
+                          {item.isOwner && <span className="badge badge-verified">운영자 출품</span>}
+                          <span className="domain-mono">{item.domain}</span>
+                          <span style={{ fontSize: '0.76rem', color: 'var(--ink-soft)' }}>
+                            by {item.makerName}
+                          </span>
+                        </div>
+
+                        <h2 className="arena-title">
+                          {isSafeOutboundUrl(item.url) ? (
+                            <a
+                              href={item.url}
+                              target="_blank"
+                              rel="noopener noreferrer nofollow ugc"
+                            >
+                              {item.title}
+                            </a>
+                          ) : (
+                            item.title
+                          )}
+                        </h2>
+                        <p className="arena-summary">{item.summary}</p>
+                        {item.makerNote && (
+                          <div className="arena-maker-note">💬 제작자 한마디: {item.makerNote}</div>
+                        )}
+
+                        <div className="arena-actions-row">
+                          {isSafeOutboundUrl(item.url) && (
+                            <a
+                              href={item.url}
+                              target="_blank"
+                              rel="noopener noreferrer nofollow ugc"
+                              className="secondary-btn"
+                              style={{ height: 32, fontSize: '0.78rem' }}
+                            >
+                              <span>방문하기</span>
+                              <ExternalIcon />
+                            </a>
+                          )}
+                          <button
+                            type="button"
+                            className="ghost-btn"
+                            onClick={() =>
+                              setOpenCommentsId((cur) => (cur === item.id ? null : item.id))
+                            }
+                          >
+                            의견 {item.commentCount}
+                          </button>
+                          <button
+                            type="button"
+                            className="ghost-btn"
+                            onClick={() => setBadgeTarget(item)}
+                          >
+                            랭킹 배지
+                          </button>
+                          <button
+                            type="button"
+                            className="ghost-btn"
+                            onClick={() => setReportTarget(item)}
+                          >
+                            신고
+                          </button>
+                        </div>
+                      </div>
+
+                      <button
+                        type="button"
+                        className={`upvote-btn ${voted ? 'voted' : ''}`}
+                        aria-pressed={voted}
+                        onClick={() => void handleToggleVote(item.id)}
+                      >
+                        <span className="upvote-arrow">▲</span>
+                        <span className="upvote-num">
+                          {period === 'week' || period === 'month'
+                            ? item.periodVotes
+                            : item.upvoteCount}
+                        </span>
+                        <span className="upvote-label">
+                          {period === 'week'
+                            ? '주간'
+                            : period === 'month'
+                              ? '월간'
+                              : '추천'}
+                        </span>
+                      </button>
+                    </div>
+
+                    {commentsOpen && (
+                      <div className="arena-comments-panel">
+                        <form
+                          className="comment-form"
+                          onSubmit={(e) => void handlePostComment(item.id, e)}
+                        >
+                          <input
+                            type="text"
+                            className="form-input"
+                            style={{ maxWidth: 150 }}
+                            placeholder="닉네임 (선택)"
+                            maxLength={24}
+                            value={commentAuthor}
+                            onChange={(e) => setCommentAuthor(e.target.value)}
+                          />
+                          <input
+                            type="text"
+                            className="form-input"
+                            style={{ flex: 1 }}
+                            placeholder="사용 후기, 응원, 개선 아이디어를 한 줄로 남겨주세요 (200자 이내)"
+                            maxLength={200}
+                            value={commentBody}
+                            onChange={(e) => setCommentBody(e.target.value)}
+                            required
+                          />
+                          <button
+                            type="submit"
+                            className="primary-link-btn arena"
+                            style={{ flex: '0 0 auto', height: 38 }}
+                            disabled={commentSubmitting}
+                          >
+                            {commentSubmitting ? '등록 중' : '남기기'}
+                          </button>
+                        </form>
+
+                        {itemComments.length === 0 ? (
+                          <div style={{ fontSize: '0.82rem', color: 'var(--ink-soft)', marginTop: 10 }}>
+                            아직 의견이 없습니다. 첫 번째 응원이나 피드백을 남겨보세요!
+                          </div>
+                        ) : (
+                          <div className="comment-list">
+                            {itemComments.map((c) => (
+                              <div key={c.id} className="comment-item">
+                                <div className="comment-meta">
+                                  <strong>{c.authorName}</strong>
+                                  <span>{new Date(c.createdAt).toLocaleDateString('ko-KR')}</span>
+                                </div>
+                                <div>{c.body}</div>
+                              </div>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          </>
         )}
       </div>
 

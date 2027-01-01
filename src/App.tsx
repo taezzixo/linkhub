@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArenaView } from './components/ArenaView';
+import { CategoryBoardGrid } from './components/CategoryBoardGrid';
 import { DetailView } from './components/DetailView';
 import { ExternalIcon, LogoMark, SearchIcon, ShieldCheckIcon } from './components/Icons';
 import { LinkCard } from './components/LinkCard';
@@ -664,16 +665,28 @@ export function App() {
                     {searchAllZones
                       ? '전체 구역 검색 결과'
                       : category === 'all'
-                        ? `${zoneMeta.label} 공식 링크 도감`
-                        : `${category} 공식 링크`}
+                        ? `${zoneMeta.label} 구분별 게시판`
+                        : `${category} 전체 보기`}
                   </h2>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                     <span className="section-meta">
                       총 {filteredItems.length}건
-                      {filteredItems.length > visibleItems.length
+                      {category !== 'all' && filteredItems.length > visibleItems.length
                         ? ` (${visibleItems.length}건 표시 중)`
                         : ''}
                     </span>
+                    {category !== 'all' && (
+                      <button
+                        type="button"
+                        className="ghost-btn"
+                        onClick={() => {
+                          setCategory('all');
+                          setVisibleLimit(PAGE_SIZE);
+                        }}
+                      >
+                        ← 전체 게시판
+                      </button>
+                    )}
                     {hasActiveFilter && (
                       <button type="button" className="ghost-btn" onClick={resetFilters}>
                         필터 초기화
@@ -719,6 +732,21 @@ export function App() {
                       </button>
                     </div>
                   </div>
+                ) : category === 'all' && !searchAllZones && !includeExtended && !query.trim() ? (
+                  <CategoryBoardGrid
+                    zone={route.zone}
+                    categories={zoneMeta.categories}
+                    items={filteredItems}
+                    savedIds={savedSet}
+                    rowsPerBoard={6}
+                    onSelectCategory={(cat) => {
+                      setCategory(cat);
+                      setVisibleLimit(PAGE_SIZE);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    onOpenDetail={(id) => navigate({ view: 'item', id })}
+                    onToggleSave={toggleSave}
+                  />
                 ) : (
                   <>
                     <div className="card-grid">
