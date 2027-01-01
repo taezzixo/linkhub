@@ -9,9 +9,9 @@
     "build:data": "node scripts/build-data.mjs",
     "fetch:extended": "node scripts/fetch-extended-apis.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "build": "node scripts/build-data.mjs && tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/build-data.mjs && tsc --noEmit && tsc -p worker/tsconfig.json --noEmit && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test src/lib/*.test.ts scripts/lib/*.test.mjs"
+    "test": "node --experimental-strip-types --test src/lib/*.test.ts scripts/lib/*.test.mjs worker/*.test.ts"
   },
   "dependencies": {
     "react": "18.3.1",

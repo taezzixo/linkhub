@@ -23,6 +23,11 @@
   --saved-soft: #fffbeb;
   --saved-border: #fde68a;
 
+  --arena-accent: #e11d48;
+  --arena-accent-hover: #be123c;
+  --arena-soft: #fff1f2;
+  --arena-border: #fecdd3;
+
   /* 상태 색상 */
   --ok: #047857;
   --ok-bg: #ecfdf5;
@@ -1085,5 +1090,291 @@ button {
   }
   .detail-panel {
     padding: 20px;
+  }
+}
+
+/* 사이트 랭킹 아레나 전용 스타일 */
+.zone-tab.active[data-zone='arena'] {
+  color: var(--arena-accent);
+}
+
+.zone-tab.active[data-zone='arena'] .tab-count {
+  background: var(--arena-accent);
+  color: #ffffff;
+}
+
+.hero-eyebrow.arena {
+  color: var(--arena-accent);
+}
+
+.primary-link-btn.arena {
+  background: var(--arena-accent);
+}
+
+.primary-link-btn.arena:hover {
+  background: var(--arena-accent-hover);
+}
+
+.pill.active.arena {
+  background: var(--arena-accent);
+  border-color: var(--arena-accent);
+}
+
+.badge-kind-arena {
+  background: var(--arena-soft);
+  color: var(--arena-accent);
+}
+
+.arena-period-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.arena-period-btn {
+  height: 36px;
+  padding: 0 13px;
+  border-radius: 8px;
+  border: 0;
+  background: transparent;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.arena-period-btn.active {
+  background: var(--surface);
+  color: var(--arena-accent);
+  box-shadow: var(--shadow-xs);
+}
+
+.arena-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.arena-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.arena-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.arena-card.highlighted {
+  border-color: var(--arena-accent);
+  background: #fffafb;
+}
+
+.arena-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.arena-rank {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.arena-rank.top1 {
+  background: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.arena-rank.top2 {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.arena-rank.top3 {
+  background: #ffedd5;
+  color: #c2410c;
+  border: 1px solid #fdba74;
+}
+
+.arena-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.arena-title {
+  margin: 0 0 4px;
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.arena-title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.arena-summary {
+  margin: 0 0 8px;
+  font-size: 0.89rem;
+  color: var(--ink-muted);
+}
+
+.arena-maker-note {
+  font-size: 0.81rem;
+  color: var(--ink-muted);
+  background: var(--surface-subtle);
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.arena-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.upvote-btn {
+  width: 68px;
+  min-height: 70px;
+  padding: 8px 6px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.upvote-btn:hover {
+  border-color: var(--arena-accent);
+  color: var(--arena-accent);
+}
+
+.upvote-btn.voted {
+  background: var(--arena-accent);
+  border-color: var(--arena-accent);
+  color: #ffffff;
+}
+
+.upvote-arrow {
+  font-size: 0.72rem;
+  line-height: 1;
+}
+
+.upvote-num {
+  font-size: 1.05rem;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.upvote-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.arena-comments-panel {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+}
+
+.comment-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.comment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.comment-item {
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--surface-subtle);
+  font-size: 0.84rem;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  margin-bottom: 3px;
+}
+
+.arena-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.form-input {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--ink);
+}
+
+@media (max-width: 680px) {
+  .arena-card-main {
+    flex-wrap: wrap;
+  }
+  .upvote-btn {
+    width: 100%;
+    min-height: 44px;
+    flex-direction: row;
+    gap: 8px;
   }
 }

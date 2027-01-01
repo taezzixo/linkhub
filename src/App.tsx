@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { ArenaView } from './components/ArenaView';
 import { DetailView } from './components/DetailView';
 import { ExternalIcon, LogoMark, SearchIcon, ShieldCheckIcon } from './components/Icons';
 import { LinkCard } from './components/LinkCard';
@@ -54,6 +55,7 @@ export function App() {
 
   // 북마크(localStorage) & 보안 원칙 모달
   const [savedList, setSavedList] = useState<string[]>(() => loadSavedIds());
+  const [arenaCount, setArenaCount] = useState<number | null>(null);
   const [showSecurityModal, setShowSecurityModal] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -174,6 +176,14 @@ export function App() {
         setCuratedItems([...lifeData.items, ...builderData.items]);
         setOverrides(ovData);
         setRecipes(recipeData.recipes);
+        fetch('/api/arena/items?period=week')
+          .then((r) => (r.ok ? r.json() : null))
+          .then((d: { totalApproved?: number } | null) => {
+            if (active && typeof d?.totalApproved === 'number') {
+              setArenaCount(d.totalApproved);
+            }
+          })
+          .catch(() => {});
       } catch (err) {
         if (!active) return;
         setError(err instanceof Error ? err.message : '알 수 없는 오류');
@@ -191,6 +201,8 @@ export function App() {
   useEffect(() => {
     if (route.view === 'zone') {
       document.title = `${ZONES[route.zone].label} · ${SITE_META.name}`;
+    } else if (route.view === 'arena') {
+      document.title = `사이트 랭킹 아레나 · ${SITE_META.name}`;
     } else if (route.view === 'saved') {
       document.title = `북마크 · ${SITE_META.name}`;
     } else if (route.view === 'item') {
@@ -337,6 +349,15 @@ export function App() {
             >
               <span>빌더·개발</span>
               <span className="tab-count">{zoneCounts.builder}</span>
+            </button>
+            <button
+              type="button"
+              className={`zone-tab ${route.view === 'arena' ? 'active' : ''}`}
+              data-zone="arena"
+              onClick={() => navigate({ view: 'arena', highlightId: null })}
+            >
+              <span>사이트 랭킹 아레나</span>
+              {arenaCount !== null && <span className="tab-count">{arenaCount}</span>}
             </button>
             <button
               type="button"
@@ -802,6 +823,13 @@ export function App() {
           );
         })()}
 
+        {route.view === 'arena' && (
+          <ArenaView
+            highlightId={route.highlightId}
+            onTotalChange={setArenaCount}
+          />
+        )}
+
         {!loading && !error && route.view === 'saved' && (
           <SavedView
             allItems={allKnownItems}
@@ -833,6 +861,9 @@ export function App() {
             </a>
             <a href="/builder" onClick={(e) => { e.preventDefault(); navigate({ view: 'zone', zone: 'builder' }); }}>
               빌더·개발
+            </a>
+            <a href="/arena" onClick={(e) => { e.preventDefault(); navigate({ view: 'arena', highlightId: null }); }}>
+              사이트 랭킹 아레나
             </a>
             <a href="/saved" onClick={(e) => { e.preventDefault(); navigate({ view: 'saved', sharedKitParam: null }); }}>
               북마크

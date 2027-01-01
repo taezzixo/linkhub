@@ -2,9 +2,18 @@
 
 > **규칙:** 이 문서에는 변수 이름과 용도만 기록하며, 실제 비밀 값은 절대 커밋하지 않습니다.
 
-## v0.1 현재 상태
+## Cloudflare Workers 비밀값 (Worker Secrets)
 
-- **비밀 키 없음:** v0.1은 시드 기반 정적 빌드 + 공개 HTTP 상태 점검으로 동작하므로 GitHub Secrets가 필요하지 않습니다.
+| 변수명 | 용도 | 저장 위치 |
+| --- | --- | --- |
+| `ADMIN_TOKEN` | `/admin.html`의 사이트 랭킹 아레나 신고 검토·영구 밴·도메인 차단 API 인증 토큰 | Cloudflare Workers `linkhub` Secrets |
+| `VOTE_SALT` | 1인 1표 추천·신고 중복 방지를 위한 IP 단방향 SHA-256 해시 솔트 (원문 IP 미저장) | Cloudflare Workers `linkhub` Secrets |
+
+## Cloudflare D1 바인딩
+
+| 바인딩명 | DB 이름 | 용도 |
+| --- | --- | --- |
+| `DB` | `linkhub-db` | 사이트 랭킹 아레나 출품작, 추천, 댓글, 신고, 영구 차단 도메인 저장 (APAC 리전) |
 
 ## 공개 빌드 변수 (Cloudflare Workers 빌드 환경)
 

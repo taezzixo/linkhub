@@ -6,6 +6,10 @@ import { decodeKitParam, encodeKitParam } from './storage.ts';
 test('구역, 상세, 레시피, 북마크 경로를 정확히 파싱한다', () => {
   assert.deepEqual(parseRoute('/life', ''), { view: 'zone', zone: 'life' });
   assert.deepEqual(parseRoute('/builder/', ''), { view: 'zone', zone: 'builder' });
+  assert.deepEqual(parseRoute('/arena', '?highlight=ar-seed-linkhub'), {
+    view: 'arena',
+    highlightId: 'ar-seed-linkhub',
+  });
   assert.deepEqual(parseRoute('/r/dg-kma-vilage', ''), { view: 'item', id: 'dg-kma-vilage' });
   assert.deepEqual(parseRoute('/recipe/rc-life-move-check', ''), {
     view: 'recipe',

@@ -126,3 +126,39 @@ export interface RunLogFile {
   last: RunLogEntry | null;
   history: RunLogEntry[];
 }
+
+export type ArenaPeriod = 'week' | 'month' | 'all' | 'new';
+
+export interface ArenaItem {
+  id: string;
+  title: string;
+  url: string;
+  domain: string;
+  rootDomain: string;
+  category: string;
+  summary: string;
+  makerName: string;
+  makerNote: string;
+  isOwner: boolean;
+  status: 'approved' | 'flagged' | 'banned';
+  banReason: string;
+  reportCount: number;
+  upvoteCount: number;
+  periodVotes: number;
+  commentCount: number;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ArenaComment {
+  id: string;
+  submissionId: string;
+  authorName: string;
+  body: string;
+  createdAt: string;
+}
+
+export interface ArenaAdminItem extends ArenaItem {
+  reports: Array<{ reason: string; detail: string; createdAt: string }>;
+}
+

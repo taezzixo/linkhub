@@ -102,6 +102,21 @@ async function main() {
     urls.push(zp.path);
   }
 
+  // 1-b. 사이트 랭킹 아레나 정적 SEO 페이지
+  const arenaTitle = '사이트 랭킹 아레나 · 링크허브 (LinkHub)';
+  const arenaDesc =
+    '직접 만든 대시보드, 티스토리 블로그, 무료 웹 도구, AI 서비스를 올리고 주간·월간 랭킹과 대중의 피드백을 받아보는 링크허브 사이트 랭킹 아레나입니다.';
+  await writePage(
+    'arena/index.html',
+    injectMeta(template, {
+      title: arenaTitle,
+      description: arenaDesc,
+      canonicalPath: '/arena',
+      noscriptBody: `<main><h1>${escHtml(arenaTitle)}</h1><p>${escHtml(arenaDesc)}</p></main>`,
+    })
+  );
+  urls.push('/arena');
+
   // 2. 개별 항목 상세 페이지 (/r/<id>)
   for (const item of allItems) {
     const path = `/r/${item.id}`;

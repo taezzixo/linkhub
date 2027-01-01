@@ -1,8 +1,8 @@
 {
   "last": {
-    "runAt": "2026-12-30T13:20:06.223Z",
+    "runAt": "2027-01-01T05:16:18.407Z",
     "type": "build-data",
-    "durationMs": 29,
+    "durationMs": 54,
     "lifeCount": 64,
     "builderCount": 64,
     "extendedApiCount": 742,
@@ -17,6 +17,23 @@
     "warnings": []
   },
   "history": [
+    {
+      "runAt": "2027-01-01T05:16:18.407Z",
+      "type": "build-data",
+      "durationMs": 54,
+      "lifeCount": 64,
+      "builderCount": 64,
+      "extendedApiCount": 742,
+      "recipeCount": 14,
+      "verifiedDomainRatio": 100,
+      "healthSummary": {
+        "ok": 0,
+        "warn": 0,
+        "dead": 0,
+        "unchecked": 128
+      },
+      "warnings": []
+    },
     {
       "runAt": "2026-12-30T13:20:06.223Z",
       "type": "build-data",
