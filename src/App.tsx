@@ -60,10 +60,17 @@ export function App() {
   const [showSecurityModal, setShowSecurityModal] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
+  const autoIncludeExtendedForSearch =
+    route.view === 'zone' &&
+    route.zone === 'builder' &&
+    query.trim().length >= 2 &&
+    extendedLoaded;
+  const effectiveIncludeExtended = includeExtended || autoIncludeExtendedForSearch;
+
   const items = useMemo(() => {
-    const base = includeExtended ? [...curatedItems, ...extendedItems] : curatedItems;
+    const base = effectiveIncludeExtended ? [...curatedItems, ...extendedItems] : curatedItems;
     return applyOverrides(base, overrides);
-  }, [curatedItems, extendedItems, includeExtended, overrides]);
+  }, [curatedItems, extendedItems, effectiveIncludeExtended, overrides]);
 
   const allKnownItems = useMemo(() => {
     const base = extendedLoaded ? [...curatedItems, ...extendedItems] : curatedItems;
@@ -121,17 +128,23 @@ export function App() {
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
-  // 상세 페이지나 북마크에 ext-* ID가 있으면 확장 카탈로그 자동 지연 로드
+  // 상세 페이지·북마크에 ext-* ID가 있거나 빌더·개발에서 2글자 이상 검색 시 확장 카탈로그 자동 지연 로드
   useEffect(() => {
     const needsExtForRoute = route.view === 'item' && route.id.startsWith('ext-');
     const needsExtForSaved =
       route.view === 'saved' &&
       (savedList.some((id) => id.startsWith('ext-')) ||
         Boolean(route.sharedKitParam?.includes('ext-')));
-    if ((needsExtForRoute || needsExtForSaved) && !extendedLoaded && !extendedLoading) {
+    const needsExtForBuilderSearch =
+      route.view === 'zone' && route.zone === 'builder' && query.trim().length >= 2;
+    if (
+      (needsExtForRoute || needsExtForSaved || needsExtForBuilderSearch) &&
+      !extendedLoaded &&
+      !extendedLoading
+    ) {
       void loadExtendedApis();
     }
-  }, [route, savedList, extendedLoaded, extendedLoading]);
+  }, [route, savedList, query, extendedLoaded, extendedLoading]);
 
   // '/' 단축키로 검색창 즉시 포커스
   useEffect(() => {
@@ -488,7 +501,7 @@ export function App() {
                       <button
                         type="button"
                         className="scope-toggle"
-                        aria-pressed={includeExtended}
+                        aria-pressed={effectiveIncludeExtended}
                         disabled={extendedLoading}
                         onClick={() => void toggleIncludeExtended()}
                       >
@@ -497,7 +510,9 @@ export function App() {
                             ? '확장 API 불러오는 중...'
                             : includeExtended
                               ? `해외 확장 API 포함됨 (+${extendedItems.length})`
-                              : '해외 확장 API (+740) 포함'}
+                              : autoIncludeExtendedForSearch
+                                ? `검색 시 해외 API 자동 포함 (+${extendedItems.length})`
+                                : `해외 확장 API (+${extendedLoaded ? extendedItems.length : 742}) 포함`}
                         </span>
                       </button>
                     )}
@@ -704,14 +719,14 @@ export function App() {
                       찾아보세요.
                     </p>
                     <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 14, flexWrap: 'wrap' }}>
-                      {route.zone === 'builder' && !includeExtended && (
+                      {route.zone === 'builder' && !effectiveIncludeExtended && (
                         <button
                           type="button"
                           className="primary-link-btn builder"
                           style={{ flex: '0 0 auto' }}
                           onClick={() => void toggleIncludeExtended()}
                         >
-                          해외 확장 API (+740) 포함해 찾기
+                          해외 확장 API (+{extendedLoaded ? extendedItems.length : 742}) 포함해 찾기
                         </button>
                       )}
                       {!searchAllZones && (

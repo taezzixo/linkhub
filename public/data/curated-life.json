@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T05:54:01.441Z",
+  "generatedAt": "2027-01-01T13:20:29.226Z",
   "zone": "life",
-  "count": 64,
+  "count": 149,
   "items": [
     {
       "id": "lf-gov24",
@@ -2240,6 +2240,2907 @@
       "crossZone": true,
       "verifiedAt": "2026-12-30",
       "officialDomain": "gchq.github.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kodit-co-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "신용보증기금",
+      "summary": "중소기업·창업기업 보증 및 금융지원 신청 공식 포털",
+      "provider": "신용보증기금",
+      "category": "금융·세금·복지",
+      "tags": [
+        "신용보증기금",
+        "금융",
+        "세금",
+        "복지",
+        "중소기업"
+      ],
+      "targetUrl": "https://www.kodit.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kodit.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kibo-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "기술보증기금",
+      "summary": "중소·벤처기업 기술평가 보증 및 창업 금융지원 신청 공식 포털",
+      "provider": "기술보증기금",
+      "category": "금융·세금·복지",
+      "tags": [
+        "기술보증기금",
+        "금융",
+        "세금",
+        "복지",
+        "중소"
+      ],
+      "targetUrl": "https://www.kibo.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kibo.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kdic-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "예금보험공사",
+      "summary": "금융기관별 예금자보호 대상 조회·미수령금 찾기를 제공하는 공식 포털",
+      "provider": "예금보험공사",
+      "category": "금융·세금·복지",
+      "tags": [
+        "예금보험공사",
+        "금융",
+        "세금",
+        "복지",
+        "금융기관별"
+      ],
+      "targetUrl": "https://www.kdic.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kdic.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kamco-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국자산관리공사 (캠코)",
+      "summary": "공매(온비드), 채무조정, 서민금융·국유재산 관리를 지원하는 공식 포털",
+      "provider": "한국자산관리공사",
+      "category": "금융·세금·복지",
+      "tags": [
+        "한국자산관리공사",
+        "캠코",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.kamco.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kamco.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-ksure-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국무역보험공사",
+      "summary": "수출기업 무역보험·환변동보험·바이어 신용조사를 지원하는 공식 포털",
+      "provider": "한국무역보험공사",
+      "category": "금융·세금·복지",
+      "tags": [
+        "한국무역보험공사",
+        "금융",
+        "세금",
+        "복지",
+        "수출기업"
+      ],
+      "targetUrl": "https://www.ksure.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.ksure.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-youthcenter-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "온통청년",
+      "summary": "중앙부처·지자체 청년정책(주거·금융·일자리)을 통합 검색하는 공식 포털",
+      "provider": "국무조정실",
+      "category": "금융·세금·복지",
+      "tags": [
+        "온통청년",
+        "금융",
+        "세금",
+        "복지",
+        "중앙부처"
+      ],
+      "targetUrl": "https://www.youthcenter.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.youthcenter.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-childcare-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "임신육아종합포털 아이사랑",
+      "summary": "어린이집 입소대기·보육료 지원·육아 정보를 제공하는 공식 포털",
+      "provider": "보건복지부",
+      "category": "금융·세금·복지",
+      "tags": [
+        "임신육아종합포털",
+        "아이사랑",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.childcare.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.childcare.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-ccn-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "1372 소비자상담센터",
+      "summary": "전국 통합 소비자 상담·피해 사례·해결기준 조회 공식 포털",
+      "provider": "한국소비자원",
+      "category": "금융·세금·복지",
+      "tags": [
+        "1372",
+        "소비자상담센터",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.ccn.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.ccn.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-gov-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "보조금24 (정부24)",
+      "summary": "나와 가족이 받을 수 있는 국가·지자체·공공기관 수혜서비스 통합 조회 포털",
+      "provider": "행정안전부",
+      "category": "금융·세금·복지",
+      "tags": [
+        "보조금24",
+        "정부24",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.gov.kr/portal/rcvfvrSvc/main",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.gov.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-wis-seoul-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "서울복지포털",
+      "summary": "서울시 생애주기별 복지혜택·긴급복지·지원사업 안내 포털",
+      "provider": "서울특별시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "서울복지포털",
+        "금융",
+        "세금",
+        "복지",
+        "서울시"
+      ],
+      "targetUrl": "https://wis.seoul.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "wis.seoul.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-etax-seoul-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "서울시 ETAX (지방세)",
+      "summary": "서울시 자동차세·재산세·주민세 조회 및 납부 공식 포털",
+      "provider": "서울특별시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "서울시",
+        "ETAX",
+        "지방세",
+        "금융",
+        "세금"
+      ],
+      "targetUrl": "https://etax.seoul.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "etax.seoul.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-e0170062b4",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "인천세무/지방세 (이택스)",
+      "summary": "인천시 지방세 조회·납부 공식 포털",
+      "provider": "인천광역시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "인천세무",
+        "지방세",
+        "이택스",
+        "금융",
+        "세금"
+      ],
+      "targetUrl": "https://etax.incheon.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "etax.incheon.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-f3327333ee",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "부산시 사이버지방세청",
+      "summary": "부산시 지방세 조회·납부 공식 포털",
+      "provider": "부산광역시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "부산시",
+        "사이버지방세청",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://etax.busan.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "etax.busan.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-ols-semas-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "소상공인정책자금",
+      "summary": "소상공인 저금리 정책자금 신청·접수·조회 공식 포털",
+      "provider": "소상공인시장진흥공단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "소상공인정책자금",
+        "금융",
+        "세금",
+        "복지",
+        "소상공인"
+      ],
+      "targetUrl": "https://ols.semas.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "ols.semas.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-2cbf2b8df9",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "소상공인24",
+      "summary": "소상공인 지원사업 통합 신청 공식 포털",
+      "provider": "중소벤처기업부",
+      "category": "금융·세금·복지",
+      "tags": [
+        "소상공인24",
+        "금융",
+        "세금",
+        "복지",
+        "소상공인"
+      ],
+      "targetUrl": "https://www.sbiz24.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.sbiz24.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-giro-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "인터넷지로",
+      "summary": "국세·지방세·건강보험·전기·가스 공과금 통합 조회·납부 포털",
+      "provider": "금융결제원",
+      "category": "금융·세금·복지",
+      "tags": [
+        "인터넷지로",
+        "금융",
+        "세금",
+        "복지",
+        "국세"
+      ],
+      "targetUrl": "https://www.giro.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.giro.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-credit4u-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국신용정보원 크레딧포유",
+      "summary": "내 보험·대출·연체·카드·신용정보 통합 조회 공식 포털",
+      "provider": "한국신용정보원",
+      "category": "금융·세금·복지",
+      "tags": [
+        "한국신용정보원",
+        "크레딧포유",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.credit4u.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.credit4u.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-c141d71e08",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "내보험찾아줌",
+      "summary": "숨은 보험금 조회·청구 공식 통합 포털",
+      "provider": "생명·손해보험협회",
+      "category": "금융·세금·복지",
+      "tags": [
+        "내보험찾아줌",
+        "금융",
+        "세금",
+        "복지",
+        "숨은"
+      ],
+      "targetUrl": "https://cont.insure.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "cont.insure.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-bad89fe20a",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "노란우산공제",
+      "summary": "소기업·소상공인 퇴직금 마련 공제 공식 포털",
+      "provider": "중소기업중앙회",
+      "category": "금융·세금·복지",
+      "tags": [
+        "노란우산공제",
+        "금융",
+        "세금",
+        "복지",
+        "소기업"
+      ],
+      "targetUrl": "https://www.8899.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.8899.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-a432ffe08a",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "청년몽땅정보통 (서울)",
+      "summary": "서울시 청년월세·청년수당·일자리 공식 포털",
+      "provider": "서울특별시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "청년몽땅정보통",
+        "서울",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://youth.seoul.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "youth.seoul.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-e64dc12a7b",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "잡아바 (경기도일자리재단)",
+      "summary": "경기도 일자리·청년지원·교육훈련 통합 포털",
+      "provider": "경기도일자리재단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "잡아바",
+        "경기도일자리재단",
+        "금융",
+        "세금",
+        "복지"
+      ],
+      "targetUrl": "https://www.jobaba.net/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.jobaba.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-49ca5ca60a",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "부산일자리정보망",
+      "summary": "부산시 일자리·청년지원 공식 포털",
+      "provider": "부산광역시",
+      "category": "금융·세금·복지",
+      "tags": [
+        "부산일자리정보망",
+        "금융",
+        "세금",
+        "복지",
+        "부산시"
+      ],
+      "targetUrl": "https://www.busanjob.net/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.busanjob.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-52100ca6bd",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국가정법률상담소",
+      "summary": "가사·상속·이혼 무료 법률상담 공식 기관",
+      "provider": "한국가정법률상담소",
+      "category": "금융·세금·복지",
+      "tags": [
+        "한국가정법률상담소",
+        "금융",
+        "세금",
+        "복지",
+        "가사"
+      ],
+      "targetUrl": "https://lawhome.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "lawhome.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-36224e7814",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "공무원연금공단",
+      "summary": "공무원 연금 조회·대출·퇴직급여·복지 서비스를 처리하는 공식 포털",
+      "provider": "공무원연금공단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "공무원연금공단",
+        "금융",
+        "세금",
+        "복지",
+        "공무원"
+      ],
+      "targetUrl": "https://www.geps.or.kr",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.geps.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-tp-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "사립학교교직원연금공단",
+      "summary": "사학연금 가입내역 조회, 예상 연금액 계산, 복지 신청 공식 포털",
+      "provider": "사립학교교직원연금공단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "사립학교교직원연금공단",
+        "금융",
+        "세금",
+        "복지",
+        "사학연금"
+      ],
+      "targetUrl": "https://www.tp.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.tp.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-405ce9e839",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국장애인고용공단",
+      "summary": "장애인 취업지원, 고용장려금·부담금 신고를 처리하는 공식 포털",
+      "provider": "한국장애인고용공단",
+      "category": "금융·세금·복지",
+      "tags": [
+        "한국장애인고용공단",
+        "금융",
+        "세금",
+        "복지",
+        "장애인"
+      ],
+      "targetUrl": "https://www.kead.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kead.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-hf-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국주택금융공사 (HF)",
+      "summary": "보금자리론, 주택연금, 전세자금보증 조회·신청을 처리하는 공식 포털",
+      "provider": "한국주택금융공사",
+      "category": "부동산·주거",
+      "tags": [
+        "한국주택금융공사",
+        "HF",
+        "부동산",
+        "주거",
+        "보금자리론"
+      ],
+      "targetUrl": "https://www.hf.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.hf.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-gh-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "경기주택도시공사 (GH)",
+      "summary": "경기도 공공분양·행복주택·신도시 개발 공고를 확인하는 공식 포털",
+      "provider": "경기주택도시공사",
+      "category": "부동산·주거",
+      "tags": [
+        "경기주택도시공사",
+        "GH",
+        "부동산",
+        "주거",
+        "경기도"
+      ],
+      "targetUrl": "https://www.gh.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.gh.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-i-sh-co-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "서울주택도시공사 (SH)",
+      "summary": "서울시 공공임대·분양주택·청약 공고를 확인하는 공식 포털",
+      "provider": "서울주택도시공사",
+      "category": "부동산·주거",
+      "tags": [
+        "서울주택도시공사",
+        "SH",
+        "부동산",
+        "주거",
+        "서울시"
+      ],
+      "targetUrl": "https://www.i-sh.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.i-sh.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-renthome-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "렌트홈 (임대사업자 등록시스템)",
+      "summary": "주택임대사업자 등록·변경·임대차계약 신고를 처리하는 국토부 공식 포털",
+      "provider": "국토교통부",
+      "category": "부동산·주거",
+      "tags": [
+        "렌트홈",
+        "임대사업자",
+        "등록시스템",
+        "부동산",
+        "주거"
+      ],
+      "targetUrl": "https://www.renthome.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.renthome.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-seereal-lh-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "씨:리얼 (부동산정보포털)",
+      "summary": "지자체 토지·건물·가격·개발계획을 지도 기반으로 통합 조회하는 국토부 포털",
+      "provider": "국토교통부",
+      "category": "부동산·주거",
+      "tags": [
+        "리얼",
+        "부동산정보포털",
+        "부동산",
+        "주거",
+        "지자체"
+      ],
+      "targetUrl": "https://seereal.lh.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "seereal.lh.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-rtms-molit-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "부동산거래관리시스템",
+      "summary": "주택 임대차 신고 및 부동산 매매 실거래 신고 공식 포털",
+      "provider": "국토교통부",
+      "category": "부동산·주거",
+      "tags": [
+        "부동산거래관리시스템",
+        "부동산",
+        "주거",
+        "주택",
+        "임대차"
+      ],
+      "targetUrl": "https://rtms.molit.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "rtms.molit.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-khug-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "안심전세포털 (전세사기 예방)",
+      "summary": "전세보증·악성임대인·전세피해 지원·예방 체크리스트 공식 포털",
+      "provider": "주택도시보증공사",
+      "category": "부동산·주거",
+      "tags": [
+        "안심전세포털",
+        "전세사기",
+        "예방",
+        "부동산",
+        "주거"
+      ],
+      "targetUrl": "https://www.khug.or.kr/jeonse/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.khug.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-2713959201",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "일사편리 (부동산정보조회)",
+      "summary": "부동산종합증명서·토지·건축물 정보 통합 조회",
+      "provider": "국토교통부",
+      "category": "부동산·주거",
+      "tags": [
+        "일사편리",
+        "부동산정보조회",
+        "부동산",
+        "주거",
+        "부동산종합증명서"
+      ],
+      "targetUrl": "https://kras.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "kras.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-ea91150d1d",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "경기도 주거복지포털",
+      "summary": "경기도 공공임대·주거급여·전세피해 지원 공식 포털",
+      "provider": "경기도",
+      "category": "부동산·주거",
+      "tags": [
+        "경기도",
+        "주거복지포털",
+        "부동산",
+        "주거",
+        "공공임대"
+      ],
+      "targetUrl": "https://housing.gg.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "housing.gg.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-23eb23f0da",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "서울시 중앙주거복지센터",
+      "summary": "서울시 주거복지·전세사기 예방·임대차 상담 공식 포털",
+      "provider": "서울특별시",
+      "category": "부동산·주거",
+      "tags": [
+        "서울시",
+        "중앙주거복지센터",
+        "부동산",
+        "주거",
+        "주거복지"
+      ],
+      "targetUrl": "https://housing.seoul.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "housing.seoul.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-gg24-gg-go-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "경기민원24 주거·GH 안내 (경기도)",
+      "summary": "경기도 주거·복지·청년 지원금 온라인 통합 신청 공식 포털",
+      "provider": "경기도",
+      "category": "부동산·주거",
+      "tags": [
+        "경기민원24",
+        "주거",
+        "GH",
+        "경기도",
+        "부동산"
+      ],
+      "targetUrl": "https://gg24.gg.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "gg24.gg.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-08e16bb490",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "한국공인중개사협회",
+      "summary": "공인중개사 조회·부동산 거래 안내 공식 협회",
+      "provider": "한국공인중개사협회",
+      "category": "부동산·주거",
+      "tags": [
+        "한국공인중개사협회",
+        "부동산",
+        "주거",
+        "공인중개사",
+        "거래"
+      ],
+      "targetUrl": "https://www.kar.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kar.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-dudc-or-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "대구도시개발공사",
+      "summary": "대구시 공공분양·임대주택·산업단지 공식 포털",
+      "provider": "대구도시개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "대구도시개발공사",
+        "부동산",
+        "주거",
+        "대구시",
+        "공공분양"
+      ],
+      "targetUrl": "https://www.dudc.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.dudc.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-dcco-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "대전도시공사",
+      "summary": "대전시 공공임대·청년주택·도시개발 공식 포털",
+      "provider": "대전도시공사",
+      "category": "부동산·주거",
+      "tags": [
+        "대전도시공사",
+        "부동산",
+        "주거",
+        "대전시",
+        "공공임대"
+      ],
+      "targetUrl": "https://www.dcco.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.dcco.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-umca-co-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "울산도시공사",
+      "summary": "울산시 공공임대·주택사업·도시개발 공식 포털",
+      "provider": "울산도시공사",
+      "category": "부동산·주거",
+      "tags": [
+        "울산도시공사",
+        "부동산",
+        "주거",
+        "울산시",
+        "공공임대"
+      ],
+      "targetUrl": "https://www.umca.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.umca.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-jpdc-co-kr",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "제주특별자치도개발공사",
+      "summary": "제주도 공공임대주택·마음에온 주거지원 공식 포털",
+      "provider": "제주개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "제주특별자치도개발공사",
+        "부동산",
+        "주거",
+        "제주도",
+        "공공임대주택"
+      ],
+      "targetUrl": "https://www.jpdc.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.jpdc.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-504b05bb6b",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "강원개발공사",
+      "summary": "강원특별자치도 공공주택·개발 공식 포털",
+      "provider": "강원개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "강원개발공사",
+        "부동산",
+        "주거",
+        "강원특별자치도",
+        "공공주택"
+      ],
+      "targetUrl": "https://www.gdco.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.gdco.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-bec002ee8c",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "충남개발공사",
+      "summary": "충청남도 공공주택·도시개발 공식 포털",
+      "provider": "충남개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "충남개발공사",
+        "부동산",
+        "주거",
+        "충청남도",
+        "공공주택"
+      ],
+      "targetUrl": "https://www.cndc.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.cndc.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-26048857d2",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "충북개발공사",
+      "summary": "충청북도 택지개발·공공주택 공식 포털",
+      "provider": "충북개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "충북개발공사",
+        "부동산",
+        "주거",
+        "충청북도",
+        "택지개발"
+      ],
+      "targetUrl": "https://www.cbdc.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.cbdc.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-5c9875137e",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "경남개발공사",
+      "summary": "경상남도 공공주택·도시개발 공식 포털",
+      "provider": "경남개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "경남개발공사",
+        "부동산",
+        "주거",
+        "경상남도",
+        "공공주택"
+      ],
+      "targetUrl": "https://www.gndc.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.gndc.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-13622ec0d2",
+      "zone": "life",
+      "kind": "public-portal",
+      "name": "전남개발공사",
+      "summary": "전라남도 공공주택·도시개발 공식 포털",
+      "provider": "전남개발공사",
+      "category": "부동산·주거",
+      "tags": [
+        "전남개발공사",
+        "부동산",
+        "주거",
+        "전라남도",
+        "공공주택"
+      ],
+      "targetUrl": "https://www.jndc.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.jndc.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-bitwarden-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Bitwarden 비밀번호 생성기",
+      "summary": "강력한 무작위 비밀번호와 패스프레이즈를 즉시 생성하는 보안 도구",
+      "provider": "Bitwarden",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Bitwarden",
+        "비밀번호",
+        "생성기",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://bitwarden.com/password-generator/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "bitwarden.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-canva-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Canva",
+      "summary": "프레젠테이션·카드뉴스·포스터·이력서를 손쉽게 만드는 디자인 플랫폼",
+      "provider": "Canva",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Canva",
+        "일상",
+        "도구",
+        "프레젠테이션",
+        "카드뉴스"
+      ],
+      "targetUrl": "https://www.canva.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.canva.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-deepl-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "DeepL 번역기",
+      "summary": "자연스러운 문맥 번역과 문서 번역을 지원하는 AI 번역 서비스",
+      "provider": "DeepL",
+      "category": "일상 무료 도구",
+      "tags": [
+        "DeepL",
+        "번역기",
+        "일상",
+        "도구",
+        "자연스러운"
+      ],
+      "targetUrl": "https://www.deepl.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.deepl.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-diffchecker-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Diffchecker",
+      "summary": "두 텍스트·코드·문서의 차이점을 나란히 비교해 주는 무료 웹 도구",
+      "provider": "Diffchecker",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Diffchecker",
+        "일상",
+        "도구",
+        "텍스트",
+        "코드"
+      ],
+      "targetUrl": "https://www.diffchecker.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "www.diffchecker.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-fast-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Fast.com",
+      "summary": "넷플릭스가 제공하는 가입·광고 없는 간편 인터넷 속도 측정기",
+      "provider": "Netflix",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Fast",
+        "com",
+        "일상",
+        "도구",
+        "넷플릭스가"
+      ],
+      "targetUrl": "https://fast.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "fast.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-haveibeenpwned-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Have I Been Pwned",
+      "summary": "이메일 계정의 개인정보 유출 이력을 무료로 조회하는 보안 점검 사이트",
+      "provider": "Troy Hunt",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Have",
+        "Been",
+        "Pwned",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://haveibeenpwned.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "haveibeenpwned.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-jsonlint-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "JSONLint",
+      "summary": "JSON 데이터 문법 오류를 브라우저에서 즉시 검증·정렬하는 무료 도구",
+      "provider": "JSONLint",
+      "category": "일상 무료 도구",
+      "tags": [
+        "JSONLint",
+        "일상",
+        "도구",
+        "JSON",
+        "데이터"
+      ],
+      "targetUrl": "https://jsonlint.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "jsonlint.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-qrcode-monkey-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "QR Code Monkey",
+      "summary": "색상·로고를 커스터마이즈해 고해상도 QR코드를 무료 생성하는 웹 도구",
+      "provider": "Egoditor",
+      "category": "일상 무료 도구",
+      "tags": [
+        "QR",
+        "Code",
+        "Monkey",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.qrcode-monkey.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "www.qrcode-monkey.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-speedtest-net",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Speedtest by Ookla",
+      "summary": "인터넷 다운로드·업로드 속도 및 지연시간(Ping)을 측정하는 공식 도구",
+      "provider": "Ookla",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Speedtest",
+        "by",
+        "Ookla",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.speedtest.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.speedtest.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-time-is",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Time.is",
+      "summary": "전 세계 도시의 정확한 원자시계 기준 현재 시각과 시차를 확인하는 사이트",
+      "provider": "Time.is",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Time",
+        "is",
+        "일상",
+        "도구",
+        "세계"
+      ],
+      "targetUrl": "https://time.is/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "time.is",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-tinypng-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "TinyPNG",
+      "summary": "PNG·WebP·JPEG 이미지 용량을 화질 저하 없이 줄여주는 웹 압축기",
+      "provider": "TinyPNG",
+      "category": "일상 무료 도구",
+      "tags": [
+        "TinyPNG",
+        "일상",
+        "도구",
+        "PNG",
+        "WebP"
+      ],
+      "targetUrl": "https://tinypng.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "tinypng.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-unitconverters-net",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "UnitConverters",
+      "summary": "길이·무게·넓이(평)·온도·데이터 용량 등을 즉시 변환하는 무료 도구",
+      "provider": "UnitConverters",
+      "category": "일상 무료 도구",
+      "tags": [
+        "UnitConverters",
+        "일상",
+        "도구",
+        "길이",
+        "무게"
+      ],
+      "targetUrl": "https://www.unitconverters.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "www.unitconverters.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-virustotal-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "VirusTotal",
+      "summary": "의심 파일·URL의 악성코드·피싱 여부를 다수 보안 엔진으로 무료 검사하는 서비스",
+      "provider": "Google",
+      "category": "일상 무료 도구",
+      "tags": [
+        "VirusTotal",
+        "일상",
+        "도구",
+        "의심",
+        "파일"
+      ],
+      "targetUrl": "https://www.virustotal.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.virustotal.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-wetransfer-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "WeTransfer",
+      "summary": "가입 없이 대용량 파일을 링크·이메일로 간편하게 전송하는 웹 서비스",
+      "provider": "WeTransfer",
+      "category": "일상 무료 도구",
+      "tags": [
+        "WeTransfer",
+        "일상",
+        "도구",
+        "가입",
+        "없이"
+      ],
+      "targetUrl": "https://wetransfer.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "wetransfer.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-worldtimebuddy-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "WorldTimeBuddy",
+      "summary": "여러 나라·도시 시간대를 한눈에 비교해 회의 시간을 잡는 시차 도구",
+      "provider": "WorldTimeBuddy",
+      "category": "일상 무료 도구",
+      "tags": [
+        "WorldTimeBuddy",
+        "일상",
+        "도구",
+        "여러",
+        "나라"
+      ],
+      "targetUrl": "https://www.worldtimebuddy.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.worldtimebuddy.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-stdict-korean-go-kr",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "국립국어원 표준국어대사전",
+      "summary": "대한민국 공식 표준국어 어휘·맞춤법·뜻풀이를 조회하는 무료 사전",
+      "provider": "국립국어원",
+      "category": "일상 무료 도구",
+      "tags": [
+        "국립국어원",
+        "표준국어대사전",
+        "일상",
+        "도구",
+        "표준국어"
+      ],
+      "targetUrl": "https://stdict.korean.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "stdict.korean.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-papago-naver-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "네이버 파파고",
+      "summary": "한국어·영어·일본어·중국어 등 실시간 웹·이미지 번역을 지원하는 무료 서비스",
+      "provider": "네이버",
+      "category": "일상 무료 도구",
+      "tags": [
+        "네이버",
+        "파파고",
+        "일상",
+        "도구",
+        "한국어"
+      ],
+      "targetUrl": "https://papago.naver.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "papago.naver.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-translate-google-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Google 번역",
+      "summary": "텍스트·문서·웹사이트·이미지를 무료로 실시간 번역하는 도구",
+      "provider": "Google",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Google",
+        "번역",
+        "일상",
+        "도구",
+        "텍스트"
+      ],
+      "targetUrl": "https://translate.google.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "translate.google.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-desmos-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Desmos 그래프 계산기",
+      "summary": "함수 그래프·방정식·통계를 브라우저에서 즉시 시각화하는 무료 계산기",
+      "provider": "Desmos",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Desmos",
+        "그래프",
+        "계산기",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.desmos.com/calculator",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "www.desmos.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-dillinger-io",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Dillinger (마크다운 편집기)",
+      "summary": "브라우저에서 마크다운 작성·실시간 미리보기·PDF/HTML 내보내기 도구",
+      "provider": "Dillinger",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Dillinger",
+        "마크다운",
+        "편집기",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://dillinger.io/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "dillinger.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-online-stopwatch-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Online Stopwatch",
+      "summary": "큰 화면 스톱워치·카운트다운·발표용 타이머를 바로 쓰는 무료 사이트",
+      "provider": "Online-Stopwatch",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Online",
+        "Stopwatch",
+        "일상",
+        "도구",
+        "화면"
+      ],
+      "targetUrl": "https://www.online-stopwatch.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "www.online-stopwatch.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-openstreetmap-org",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "OpenStreetMap (오픈 지도)",
+      "summary": "광고·추적 없이 전 세계 도로·장소 정보를 조회하는 오픈소스 지도",
+      "provider": "OpenStreetMap Foundation",
+      "category": "일상 무료 도구",
+      "tags": [
+        "OpenStreetMap",
+        "오픈",
+        "지도",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.openstreetmap.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.openstreetmap.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-pomofocus-io",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Pomofocus (포모도로 타이머)",
+      "summary": "집중 시간·휴식 주기와 할 일을 관리하는 깔끔한 무료 웹 타이머",
+      "provider": "Pomofocus",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Pomofocus",
+        "포모도로",
+        "타이머",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://pomofocus.io/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "pomofocus.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-privnote-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Privnote (1회용 보안 메모)",
+      "summary": "열람 후 자동 파기되는 1회용 보안 링크 메모 생성 도구",
+      "provider": "Privnote",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Privnote",
+        "1회용",
+        "보안",
+        "메모",
+        "일상"
+      ],
+      "targetUrl": "https://privnote.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "privnote.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-goqr-me",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "QRServer (QR 생성기)",
+      "summary": "URL·텍스트·와이파이 접속용 QR 코드를 즉시 생성·다운로드하는 도구",
+      "provider": "goQR.me",
+      "category": "일상 무료 도구",
+      "tags": [
+        "QRServer",
+        "QR",
+        "생성기",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://goqr.me/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "goqr.me",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-stackedit-io",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "StackEdit",
+      "summary": "오프라인 지원·실시간 동기화를 제공하는 웹 마크다운 에디터",
+      "provider": "StackEdit",
+      "category": "일상 무료 도구",
+      "tags": [
+        "StackEdit",
+        "일상",
+        "도구",
+        "오프라인",
+        "지원"
+      ],
+      "targetUrl": "https://stackedit.io/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "stackedit.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-timeanddate-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Time and Date",
+      "summary": "전 세계 시차·공휴일·달력·D-day·일출/일몰 시간을 조회하는 도구",
+      "provider": "Time and Date AS",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Time",
+        "and",
+        "Date",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.timeanddate.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.timeanddate.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-wheelofnames-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "Wheel of Names (룰렛 추첨기)",
+      "summary": "팀 추첨·순서 정하기·랜덤 선택에 쓰는 무료 웹 룰렛 도구",
+      "provider": "Wheel of Names",
+      "category": "일상 무료 도구",
+      "tags": [
+        "Wheel",
+        "of",
+        "Names",
+        "룰렛",
+        "추첨기"
+      ],
+      "targetUrl": "https://wheelofnames.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "crossZone": true,
+      "officialDomain": "wheelofnames.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-saramin-co-kr",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "글자수세기 (Saramin 무료도구)",
+      "summary": "자기소개서·문서 공백 포함/제외 글자 수 및 바이트 계산 무료 도구",
+      "provider": "사람인",
+      "category": "일상 무료 도구",
+      "tags": [
+        "글자수세기",
+        "Saramin",
+        "무료도구",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://www.saramin.co.kr/zf_user/tools/character-counter",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.saramin.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-map-kakao-com",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "다음 지도 (카카오맵 웹)",
+      "summary": "국내 길찾기·로드뷰·대중교통·장소 검색을 바로 쓰는 공식 지도 서비스",
+      "provider": "카카오",
+      "category": "일상 무료 도구",
+      "tags": [
+        "다음",
+        "지도",
+        "카카오맵",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://map.kakao.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "map.kakao.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-49d4120b47",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "다음 사전 (한국어·영한)",
+      "summary": "어학·한자·번역 무료 사전",
+      "provider": "카카오",
+      "category": "일상 무료 도구",
+      "tags": [
+        "다음",
+        "사전",
+        "한국어",
+        "영한",
+        "일상"
+      ],
+      "targetUrl": "https://dic.daum.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "dic.daum.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-eb5b4007aa",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "한글과컴퓨터 한컴독스 웹",
+      "summary": "HWP·HWPX 문서 웹 뷰어·변환 공식 서비스",
+      "provider": "한글과컴퓨터",
+      "category": "일상 무료 도구",
+      "tags": [
+        "한글과컴퓨터",
+        "한컴독스",
+        "일상",
+        "도구",
+        "HWP"
+      ],
+      "targetUrl": "https://www.hancomdocs.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.hancomdocs.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-85efa2af41",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "국립국어원 우리말샘",
+      "summary": "개방형 한국어 지식 대사전 공식 무료 서비스",
+      "provider": "국립국어원",
+      "category": "일상 무료 도구",
+      "tags": [
+        "국립국어원",
+        "우리말샘",
+        "일상",
+        "도구",
+        "개방형"
+      ],
+      "targetUrl": "https://opendict.korean.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "opendict.korean.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-657aded26e",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "타자연습 (말랑말랑)",
+      "summary": "한글·영문 무료 웹 타자연습 서비스",
+      "provider": "한글과컴퓨터",
+      "category": "일상 무료 도구",
+      "tags": [
+        "타자연습",
+        "말랑말랑",
+        "일상",
+        "도구",
+        "한글"
+      ],
+      "targetUrl": "https://typing.malangmalang.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "typing.malangmalang.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-654757c640",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "한국천문연구원 음양력 변환",
+      "summary": "음력·양력 변환·절기·월령 공식 천문 달력",
+      "provider": "한국천문연구원",
+      "category": "일상 무료 도구",
+      "tags": [
+        "한국천문연구원",
+        "음양력",
+        "변환",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://astro.kasi.re.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "astro.kasi.re.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-67b29f040d",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "부동산계산기 (취득세·양도세)",
+      "summary": "양도세·취득세·종부세·중개보수 무료 계산기",
+      "provider": "부동산계산기",
+      "category": "일상 무료 도구",
+      "tags": [
+        "부동산계산기",
+        "취득세",
+        "양도세",
+        "일상",
+        "도구"
+      ],
+      "targetUrl": "https://xn--989a00af8jnslv3dba.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "xn--989a00af8jnslv3dba.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-fa358018ce",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "알바몬 주휴수당·시급 계산기",
+      "summary": "시급·주휴수당·월급 무료 계산기",
+      "provider": "알바몬",
+      "category": "일상 무료 도구",
+      "tags": [
+        "알바몬",
+        "주휴수당",
+        "시급",
+        "계산기",
+        "일상"
+      ],
+      "targetUrl": "https://www.albamon.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.albamon.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "lf-kr-0daa9c6afe",
+      "zone": "life",
+      "kind": "life-tool",
+      "name": "인크루트 연봉/퇴직금 계산기",
+      "summary": "연봉·실수령액·퇴직금·학점·글자수 무료 도구",
+      "provider": "인크루트",
+      "category": "일상 무료 도구",
+      "tags": [
+        "인크루트",
+        "연봉",
+        "퇴직금",
+        "계산기",
+        "일상"
+      ],
+      "targetUrl": "https://www.incruit.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입·온라인 기본 이용 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.incruit.com",
       "domainVerified": true,
       "health": {
         "status": "unchecked",

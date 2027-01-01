@@ -8,11 +8,24 @@
     "summary": "주민등록등본·전입신고·가족관계·민원 서류를 온라인으로 발급하는 대한민국 공식 정부 포털",
     "provider": "행정안전부",
     "category": "행정·민원",
-    "tags": ["등본", "전입신고", "민원", "서류발급", "정부"],
+    "tags": [
+      "등본",
+      "전입신고",
+      "민원",
+      "서류발급",
+      "정부"
+    ],
     "targetUrl": "https://www.gov.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "대부분 온라인 발급 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "대부분 온라인 발급 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -25,11 +38,24 @@
     "summary": "연말정산 간소화, 종합소득세·부가세 신고, 현금영수증·사업자등록 민원을 처리하는 국세청 공식 포털",
     "provider": "국세청",
     "category": "금융·세금·복지",
-    "tags": ["연말정산", "종합소득세", "현금영수증", "세금", "사업자"],
+    "tags": [
+      "연말정산",
+      "종합소득세",
+      "현금영수증",
+      "세금",
+      "사업자"
+    ],
     "targetUrl": "https://www.hometax.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "전 기능 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "전 기능 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -42,11 +68,24 @@
     "summary": "자동차세·재산세·취득세·지방소득세 조회와 전자 납부를 지원하는 지방세 공식 포털",
     "provider": "행정안전부",
     "category": "금융·세금·복지",
-    "tags": ["지방세", "자동차세", "재산세", "취득세", "납부"],
+    "tags": [
+      "지방세",
+      "자동차세",
+      "재산세",
+      "취득세",
+      "납부"
+    ],
     "targetUrl": "https://www.wetax.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회·납부 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회·납부 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -58,11 +97,23 @@
     "summary": "건강보험 자격득실확인서 발급, 건강검진 대상 조회, 환급금 확인을 처리하는 공식 포털",
     "provider": "국민건강보험공단",
     "category": "행정·민원",
-    "tags": ["건강보험", "자격득실확인서", "건강검진", "환급금"],
+    "tags": [
+      "건강보험",
+      "자격득실확인서",
+      "건강검진",
+      "환급금"
+    ],
     "targetUrl": "https://www.nhis.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -74,11 +125,23 @@
     "summary": "국민연금 가입내역 조회, 예상 수령액 계산, 가입증명서 발급을 제공하는 공식 사이트",
     "provider": "국민연금공단",
     "category": "금융·세금·복지",
-    "tags": ["국민연금", "예상연금", "가입증명서", "노후"],
+    "tags": [
+      "국민연금",
+      "예상연금",
+      "가입증명서",
+      "노후"
+    ],
     "targetUrl": "https://www.nps.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -90,11 +153,24 @@
     "summary": "중앙부처·지자체 복지 혜택 검색, 복지멤버십 맞춤 알림, 온라인 복지 신청 공식 포털",
     "provider": "보건복지부",
     "category": "금융·세금·복지",
-    "tags": ["복지", "지원금", "보육료", "청년지원", "정부혜택"],
+    "tags": [
+      "복지",
+      "지원금",
+      "보육료",
+      "청년지원",
+      "정부혜택"
+    ],
     "targetUrl": "https://www.bokjiro.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -107,11 +183,23 @@
     "summary": "실업급여 신청, 국민내일배움카드, 채용정보, 고용보험 이력을 통합 제공하는 공식 포털",
     "provider": "고용노동부",
     "category": "행정·민원",
-    "tags": ["실업급여", "내일배움카드", "고용보험", "구직"],
+    "tags": [
+      "실업급여",
+      "내일배움카드",
+      "고용보험",
+      "구직"
+    ],
     "targetUrl": "https://www.work24.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -123,11 +211,24 @@
     "summary": "부동산 등기부등본 열람·발급, 확정일자 부여, 법인 등기 조회를 제공하는 대법원 공식 사이트",
     "provider": "대법원",
     "category": "부동산·주거",
-    "tags": ["등기부등본", "확정일자", "전월세", "부동산", "법인등기"],
+    "tags": [
+      "등기부등본",
+      "확정일자",
+      "전월세",
+      "부동산",
+      "법인등기"
+    ],
     "targetUrl": "https://www.iros.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "freemium", "freeNote": "기본 검색 무료 · 등기 열람 700원 / 발급 1,000원", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 검색 무료 · 등기 열람 700원 / 발급 1,000원",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -140,11 +241,24 @@
     "summary": "현행 법령, 시행령, 판례, 자치법규 원문을 로그인 없이 바로 검색하는 법제처 공식 포털",
     "provider": "법제처",
     "category": "행정·민원",
-    "tags": ["법령", "판례", "조례", "임대차보호법", "근로기준법"],
+    "tags": [
+      "법령",
+      "판례",
+      "조례",
+      "임대차보호법",
+      "근로기준법"
+    ],
     "targetUrl": "https://www.law.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -156,11 +270,24 @@
     "summary": "상표권·특허·디자인 등록 여부를 회원가입 없이 무료로 사전 조회하는 특허청 공식 검색 서비스",
     "provider": "특허청 · 한국특허정보원",
     "category": "행정·민원",
-    "tags": ["상표", "특허", "디자인", "브랜드명", "지식재산권"],
+    "tags": [
+      "상표",
+      "특허",
+      "디자인",
+      "브랜드명",
+      "지식재산권"
+    ],
     "targetUrl": "https://www.kipris.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 검색 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 검색 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -173,11 +300,24 @@
     "summary": "전국 아파트·오피스텔·무순위 청약 일정 조회, 가점 계산, 청약 신청을 처리하는 공식 사이트",
     "provider": "한국부동산원",
     "category": "부동산·주거",
-    "tags": ["청약", "분양", "아파트", "가점", "당첨조회"],
+    "tags": [
+      "청약",
+      "분양",
+      "아파트",
+      "가점",
+      "당첨조회"
+    ],
     "targetUrl": "https://www.applyhome.co.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회·신청 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회·신청 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -190,11 +330,24 @@
     "summary": "아파트·연립·오피스텔·단독주택의 매매·전월세 실거래 신고 가격을 직접 확인하는 공식 시스템",
     "provider": "국토교통부",
     "category": "부동산·주거",
-    "tags": ["실거래가", "전월세", "매매", "아파트", "시세"],
+    "tags": [
+      "실거래가",
+      "전월세",
+      "매매",
+      "아파트",
+      "시세"
+    ],
     "targetUrl": "https://rt.molit.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -207,11 +360,24 @@
     "summary": "주소만 입력하면 용도지역, 건폐율·용적률, 토지이용규제를 무료로 확인하는 국토부 공식 포털",
     "provider": "국토교통부",
     "category": "부동산·주거",
-    "tags": ["토지이용계획", "용도지역", "건축", "규제", "지적도"],
+    "tags": [
+      "토지이용계획",
+      "용도지역",
+      "건축",
+      "규제",
+      "지적도"
+    ],
     "targetUrl": "https://www.eum.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 열람 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 열람 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -223,11 +389,24 @@
     "summary": "전국 아파트 단지별 월평균 관리비, 장기수선충당금, 유지보수 이력을 비교하는 공식 사이트",
     "provider": "한국부동산원",
     "category": "부동산·주거",
-    "tags": ["관리비", "아파트", "장기수선충당금", "이사", "단지비교"],
+    "tags": [
+      "관리비",
+      "아파트",
+      "장기수선충당금",
+      "이사",
+      "단지비교"
+    ],
     "targetUrl": "https://www.k-apt.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -239,11 +418,24 @@
     "summary": "공동주택·개별주택·표준지 공시가격을 주소별로 조회하는 공식 사이트 (전세보증보험 한도 확인용)",
     "provider": "국토교통부 · 한국부동산원",
     "category": "부동산·주거",
-    "tags": ["공시가격", "공시가", "전세보증보험", "126%", "재산세"],
+    "tags": [
+      "공시가격",
+      "공시가",
+      "전세보증보험",
+      "126%",
+      "재산세"
+    ],
     "targetUrl": "https://www.realtyprice.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -255,11 +447,23 @@
     "summary": "도로명주소·지번·우편번호·영문주소 변환을 로그인 없이 바로 조회하는 공식 포털",
     "provider": "행정안전부",
     "category": "부동산·주거",
-    "tags": ["영문주소", "우편번호", "도로명주소", "지번"],
+    "tags": [
+      "영문주소",
+      "우편번호",
+      "도로명주소",
+      "지번"
+    ],
     "targetUrl": "https://www.juso.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -271,11 +475,24 @@
     "summary": "불법건축물 여부, 전용면적, 위반건축물 표기를 확인하는 건축물대장 공식 열람·발급 포털",
     "provider": "국토교통부",
     "category": "부동산·주거",
-    "tags": ["건축물대장", "위반건축물", "전용면적", "전월세", "이사"],
+    "tags": [
+      "건축물대장",
+      "위반건축물",
+      "전용면적",
+      "전월세",
+      "이사"
+    ],
     "targetUrl": "https://www.eais.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "온라인 열람·발급 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "온라인 열람·발급 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -288,11 +505,24 @@
     "summary": "행복주택, 국민임대, 공공분양, 청년 매입임대 공고 확인과 청약 접수를 처리하는 LH 공식 사이트",
     "provider": "한국토지주택공사 (LH)",
     "category": "부동산·주거",
-    "tags": ["LH", "행복주택", "국민임대", "청년임대", "공공분양"],
+    "tags": [
+      "LH",
+      "행복주택",
+      "국민임대",
+      "청년임대",
+      "공공분양"
+    ],
     "targetUrl": "https://apply.lh.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "공고 열람 무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "공고 열람 무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -304,11 +534,23 @@
     "summary": "공공임대주택, 버팀목·디딤돌 전세대출, 청년 월세 지원 자격을 자가진단하는 공식 포털",
     "provider": "국토교통부 · LH",
     "category": "부동산·주거",
-    "tags": ["주거복지", "전세대출", "청년월세", "공공임대"],
+    "tags": [
+      "주거복지",
+      "전세대출",
+      "청년월세",
+      "공공임대"
+    ],
     "targetUrl": "https://www.myhome.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 조회 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 조회 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -320,11 +562,23 @@
     "summary": "전세보증금반환보증 가입 조건 확인, 임대보증금 보증, 안심전세 안내를 제공하는 공식 포털",
     "provider": "주택도시보증공사",
     "category": "부동산·주거",
-    "tags": ["전세보증보험", "안심전세", "HUG", "보증금"],
+    "tags": [
+      "전세보증보험",
+      "안심전세",
+      "HUG",
+      "보증금"
+    ],
     "targetUrl": "https://www.khug.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "안내·조회 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "안내·조회 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -336,11 +590,24 @@
     "summary": "휴면예금·숨은 보험금 찾기, 예적금 금리 비교, 제도권 금융회사 조회를 모은 금감원 공식 포털",
     "provider": "금융감독원",
     "category": "금융·세금·복지",
-    "tags": ["휴면예금", "숨은보험금", "금리비교", "금감원", "금융"],
+    "tags": [
+      "휴면예금",
+      "숨은보험금",
+      "금리비교",
+      "금감원",
+      "금융"
+    ],
     "targetUrl": "https://fine.fss.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -353,11 +620,24 @@
     "summary": "내 명의 모든 은행·카드·자동이체·휴면계좌를 한 번에 조회하고 해지·정리하는 금융결제원 공식 서비스",
     "provider": "금융결제원",
     "category": "금융·세금·복지",
-    "tags": ["계좌통합조회", "자동이체", "카드포인트", "휴면계좌", "숨은돈"],
+    "tags": [
+      "계좌통합조회",
+      "자동이체",
+      "카드포인트",
+      "휴면계좌",
+      "숨은돈"
+    ],
     "targetUrl": "https://www.payinfo.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -369,11 +649,24 @@
     "summary": "국내 상장·외감 기업의 사업보고서, 재무제표, 주요 공시를 무료로 열람하는 공식 시스템",
     "provider": "금융감독원",
     "category": "금융·세금·복지",
-    "tags": ["재무제표", "기업공시", "주식", "사업보고서", "DART"],
+    "tags": [
+      "재무제표",
+      "기업공시",
+      "주식",
+      "사업보고서",
+      "DART"
+    ],
     "targetUrl": "https://dart.fss.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -386,11 +679,23 @@
     "summary": "청년도약계좌, 햇살론, 휴면예금 찾아줌 등 정책 서민금융 상품 조회·신청 공식 사이트",
     "provider": "서민금융진흥원",
     "category": "금융·세금·복지",
-    "tags": ["청년도약계좌", "휴면예금", "서민금융", "햇살론"],
+    "tags": [
+      "청년도약계좌",
+      "휴면예금",
+      "서민금융",
+      "햇살론"
+    ],
     "targetUrl": "https://www.kinfa.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -402,11 +707,23 @@
     "summary": "예비창업패키지, 초기창업패키지, 정부 창업지원사업 공고를 통합 조회·신청하는 공식 포털",
     "provider": "중소벤처기업부 · 창업진흥원",
     "category": "금융·세금·복지",
-    "tags": ["창업지원금", "예비창업패키지", "정부지원사업", "스타트업"],
+    "tags": [
+      "창업지원금",
+      "예비창업패키지",
+      "정부지원사업",
+      "스타트업"
+    ],
     "targetUrl": "https://www.k-startup.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "공고 열람 무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "공고 열람 무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -419,11 +736,23 @@
     "summary": "중앙부처·지자체 중소기업·소상공인 정책자금·R&D·수출 지원사업 통합 안내 포털",
     "provider": "중소벤처기업부",
     "category": "금융·세금·복지",
-    "tags": ["정책자금", "소상공인", "중소기업", "지원사업"],
+    "tags": [
+      "정책자금",
+      "소상공인",
+      "중소기업",
+      "지원사업"
+    ],
     "targetUrl": "https://www.bizinfo.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 검색 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 검색 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -436,11 +765,24 @@
     "summary": "업종별 상권 밀집도, 유동인구, 추정 매출, 개·폐업률을 무료로 분석하는 정부 공식 상권 플랫폼",
     "provider": "소상공인시장진흥공단",
     "category": "금융·세금·복지",
-    "tags": ["상권분석", "창업", "유동인구", "소상공인", "입지"],
+    "tags": [
+      "상권분석",
+      "창업",
+      "유동인구",
+      "소상공인",
+      "입지"
+    ],
     "targetUrl": "https://bigdata.sbiz.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "전 기능 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "전 기능 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -453,11 +795,24 @@
     "summary": "정보처리기사·전기기능사·조리기능사 등 국가기술자격 시험 일정·원서접수·자격증 발급 공식 포털",
     "provider": "한국산업인력공단",
     "category": "행정·민원",
-    "tags": ["자격증", "시험접수", "기사", "기능사", "큐넷"],
+    "tags": [
+      "자격증",
+      "시험접수",
+      "기사",
+      "기능사",
+      "큐넷"
+    ],
     "targetUrl": "https://www.q-net.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "일정·조회 무료 (응시료 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "일정·조회 무료 (응시료 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -469,11 +824,24 @@
     "summary": "전국 초·중·고등학교 학급당 학생 수, 학업성취도, 진학률, 방과후·급식 현황 공식 조회 사이트",
     "provider": "교육부 · 한국교육학술정보원",
     "category": "행정·민원",
-    "tags": ["학군", "초등학교", "중학교", "고등학교", "학교정보"],
+    "tags": [
+      "학군",
+      "초등학교",
+      "중학교",
+      "고등학교",
+      "학교정보"
+    ],
     "targetUrl": "https://www.schoolinfo.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -485,11 +853,24 @@
     "summary": "전국 대학·대학원의 등록금, 장학금, 취업률, 기숙사 수용률 공시 자료 공식 검색 포털",
     "provider": "교육부 · 한국대학교육협의회",
     "category": "행정·민원",
-    "tags": ["대학", "등록금", "취업률", "장학금", "입시"],
+    "tags": [
+      "대학",
+      "등록금",
+      "취업률",
+      "장학금",
+      "입시"
+    ],
     "targetUrl": "https://www.academyinfo.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -501,11 +882,23 @@
     "summary": "초·중·고·대학생 및 성인용 직업적성·흥미검사와 학과·직업 백과를 무료 제공하는 공식 포털",
     "provider": "교육부 · 한국직업능력연구원",
     "category": "행정·민원",
-    "tags": ["진로", "직업검사", "적성검사", "학과정보"],
+    "tags": [
+      "진로",
+      "직업검사",
+      "적성검사",
+      "학과정보"
+    ],
     "targetUrl": "https://www.career.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -517,11 +910,24 @@
     "summary": "내 주변 병원·약국 찾기, 병원별 MRI·도수치료 등 비급여 진료비 비교, 내가 먹는 약 한눈에 조회",
     "provider": "건강보험심사평가원",
     "category": "교통·날씨·생활",
-    "tags": ["병원", "비급여진료비", "약국", "도수치료", "의료"],
+    "tags": [
+      "병원",
+      "비급여진료비",
+      "약국",
+      "도수치료",
+      "의료"
+    ],
     "targetUrl": "https://www.hira.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 비교 조회 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 비교 조회 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -534,11 +940,24 @@
     "summary": "실시간 응급실 가용 병상, 야간·일요일·공휴일 문 여는 병원·약국, AED 위치를 안내하는 공식 포털",
     "provider": "보건복지부 · 중앙응급의료센터",
     "category": "교통·날씨·생활",
-    "tags": ["응급실", "휴일약국", "야간병원", "일요일병원", "응급"],
+    "tags": [
+      "응급실",
+      "휴일약국",
+      "야간병원",
+      "일요일병원",
+      "응급"
+    ],
     "targetUrl": "https://www.e-gen.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -551,11 +970,23 @@
     "summary": "어린이·성인 무료 국가예방접종 지정 의료기관 조회 및 영문·국문 예방접종 증명서 발급 포털",
     "provider": "질병관리청",
     "category": "교통·날씨·생활",
-    "tags": ["예방접종", "독감", "접종증명서", "아이건강"],
+    "tags": [
+      "예방접종",
+      "독감",
+      "접종증명서",
+      "아이건강"
+    ],
     "targetUrl": "https://nip.kdca.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -567,11 +998,23 @@
     "summary": "유행 감염병 정보, 해외여행 국가별 검역·예방접종 안내, 국가건강정보포털 공식 사이트",
     "provider": "질병관리청",
     "category": "교통·날씨·생활",
-    "tags": ["감염병", "해외여행검역", "건강정보", "질병"],
+    "tags": [
+      "감염병",
+      "해외여행검역",
+      "건강정보",
+      "질병"
+    ],
     "targetUrl": "https://www.kdca.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -583,11 +1026,24 @@
     "summary": "차량번호로 중고차 침수·정비·압류·저당 이력, 자동차 리콜 대상, 검사 일정을 확인하는 공식 포털",
     "provider": "국토교통부 · 한국교통안전공단",
     "category": "교통·날씨·생활",
-    "tags": ["중고차", "침수차", "리콜", "자동차검사", "차량이력"],
+    "tags": [
+      "중고차",
+      "침수차",
+      "리콜",
+      "자동차검사",
+      "차량이력"
+    ],
     "targetUrl": "https://www.car365.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "freemium", "freeNote": "리콜·기본 조회 무료 · 상세 이력 소액 수수료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "리콜·기본 조회 무료 · 상세 이력 소액 수수료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "verifiedAt": "2026-12-30"
   },
@@ -600,11 +1056,24 @@
     "summary": "무인단속 과태료, 교통 범칙금, 운전면허 벌점 및 착한운전 마일리지를 조회·납부하는 공식 사이트",
     "provider": "경찰청",
     "category": "교통·날씨·생활",
-    "tags": ["과태료", "범칙금", "신호위반", "속도위반", "벌점"],
+    "tags": [
+      "과태료",
+      "범칙금",
+      "신호위반",
+      "속도위반",
+      "벌점"
+    ],
     "targetUrl": "https://www.efine.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -616,11 +1085,23 @@
     "summary": "운전면허 적성검사·갱신, 국제운전면허증 신청, 면허시험 예약 및 재발급을 처리하는 공식 사이트",
     "provider": "한국도로교통공단",
     "category": "교통·날씨·생활",
-    "tags": ["운전면허", "면허갱신", "국제운전면허", "적성검사"],
+    "tags": [
+      "운전면허",
+      "면허갱신",
+      "국제운전면허",
+      "적성검사"
+    ],
     "targetUrl": "https://www.safedriving.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "예약·조회 무료 (발급 수수료 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "예약·조회 무료 (발급 수수료 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -632,11 +1113,23 @@
     "summary": "불법주정차, 도로 파손, 교통법규 위반, 생활 안전 위험요소를 사진·영상으로 신고하는 공식 포털",
     "provider": "행정안전부",
     "category": "행정·민원",
-    "tags": ["불법주정차", "신고", "교통위반", "안전신고"],
+    "tags": [
+      "불법주정차",
+      "신고",
+      "교통위반",
+      "안전신고"
+    ],
     "targetUrl": "https://www.safetyreport.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -648,11 +1141,23 @@
     "summary": "KTX, ITX-새마을, 무궁화호 승차권 예매·시간표 조회·정기권 발급을 지원하는 코레일 공식 사이트",
     "provider": "한국철도공사 (코레일)",
     "category": "교통·날씨·생활",
-    "tags": ["KTX", "기차표", "코레일", "열차시간표"],
+    "tags": [
+      "KTX",
+      "기차표",
+      "코레일",
+      "열차시간표"
+    ],
     "targetUrl": "https://www.letskorail.com/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회 무료 (운임 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회 무료 (운임 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -664,11 +1169,23 @@
     "summary": "수서역 출발 경부·호남·경전·동해·전라선 SRT 승차권 예매 및 지연 보상 조회 공식 사이트",
     "provider": "주식회사 에스알 (SR)",
     "category": "교통·날씨·생활",
-    "tags": ["SRT", "수서역", "고속열차", "기차예매"],
+    "tags": [
+      "SRT",
+      "수서역",
+      "고속열차",
+      "기차예매"
+    ],
     "targetUrl": "https://etk.srail.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회 무료 (운임 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회 무료 (운임 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -680,11 +1197,24 @@
     "summary": "동네예보, 실시간 레이더 영상, 기상특보, 태풍·지진 속보를 제공하는 기상청 공식 사이트",
     "provider": "기상청",
     "category": "교통·날씨·생활",
-    "tags": ["날씨", "레이더", "강수", "기상특보", "태풍"],
+    "tags": [
+      "날씨",
+      "레이더",
+      "강수",
+      "기상특보",
+      "태풍"
+    ],
     "targetUrl": "https://www.weather.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -696,11 +1226,23 @@
     "summary": "전국 측정소 실시간 미세먼지·초미세먼지·오존 농도와 예보를 확인하는 환경부 공식 포털",
     "provider": "한국환경공단",
     "category": "교통·날씨·생활",
-    "tags": ["미세먼지", "초미세먼지", "대기질", "오존"],
+    "tags": [
+      "미세먼지",
+      "초미세먼지",
+      "대기질",
+      "오존"
+    ],
     "targetUrl": "https://www.airkorea.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -712,11 +1254,24 @@
     "summary": "터미널별 출국장 예상 혼잡도, 실시간 항공편, 주차장 현황을 확인하는 공식 공항 포털",
     "provider": "인천국제공항공사",
     "category": "교통·날씨·생활",
-    "tags": ["인천공항", "출국장", "혼잡도", "항공편", "주차"],
+    "tags": [
+      "인천공항",
+      "출국장",
+      "혼잡도",
+      "항공편",
+      "주차"
+    ],
     "targetUrl": "https://www.airport.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -728,11 +1283,24 @@
     "summary": "대형마트·백화점·전통시장 생필품 가격 추이와 지역별 외식비를 비교하는 한국소비자원 공식 포털",
     "provider": "한국소비자원",
     "category": "교통·날씨·생활",
-    "tags": ["물가", "장보기", "생필품", "최저가", "소비자원"],
+    "tags": [
+      "물가",
+      "장보기",
+      "생필품",
+      "최저가",
+      "소비자원"
+    ],
     "targetUrl": "https://www.price.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -744,11 +1312,24 @@
     "summary": "회수·판매중지 식품 경보, 수입식품 안전 정보, 영양성분을 확인하는 식약처 공식 포털",
     "provider": "식품의약품안전처",
     "category": "교통·날씨·생활",
-    "tags": ["식품리콜", "위해식품", "식약처", "영양성분", "수입식품"],
+    "tags": [
+      "식품리콜",
+      "위해식품",
+      "식약처",
+      "영양성분",
+      "수입식품"
+    ],
     "targetUrl": "https://www.foodsafetykorea.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -760,11 +1341,24 @@
     "summary": "통신사 미환급액 조회, 선택약정 25% 할인 대상 단말기 확인, 요금제 추천 공식 포털",
     "provider": "한국통신사업자연합회 (과기정통부)",
     "category": "금융·세금·복지",
-    "tags": ["통신비", "미환급액", "선택약정", "요금제비교", "절약"],
+    "tags": [
+      "통신비",
+      "미환급액",
+      "선택약정",
+      "요금제비교",
+      "절약"
+    ],
     "targetUrl": "https://www.smartchoice.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 조회 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 조회 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -776,11 +1370,23 @@
     "summary": "국내 알뜰폰 사업자별 데이터·통화 요금제와 자급제 결합 조건을 한눈에 비교하는 공식 포털",
     "provider": "한국정보통신진흥협회",
     "category": "금융·세금·복지",
-    "tags": ["알뜰폰", "자급제", "통신비절약", "요금제"],
+    "tags": [
+      "알뜰폰",
+      "자급제",
+      "통신비절약",
+      "요금제"
+    ],
     "targetUrl": "https://www.mvnohub.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 비교 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 비교 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -792,11 +1398,23 @@
     "summary": "공산품·가전 리콜 조회, 한국소비자원 품질 비교시험 결과, 소비자 피해구제 신청 공식 포털",
     "provider": "공정거래위원회 · 한국소비자원",
     "category": "행정·민원",
-    "tags": ["리콜", "피해구제", "품질비교", "소비자보호"],
+    "tags": [
+      "리콜",
+      "피해구제",
+      "품질비교",
+      "소비자보호"
+    ],
     "targetUrl": "https://www.consumer.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -808,11 +1426,24 @@
     "summary": "전국 지역 축제, 무장애·반려견 동반 여행지, 계절별 추천 코스를 제공하는 공식 관광 포털",
     "provider": "한국관광공사",
     "category": "교통·날씨·생활",
-    "tags": ["국내여행", "축제", "나들이", "반려견", "관광"],
+    "tags": [
+      "국내여행",
+      "축제",
+      "나들이",
+      "반려견",
+      "관광"
+    ],
     "targetUrl": "https://korean.visitkorea.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -824,11 +1455,24 @@
     "summary": "전국 국립공원 탐방로 실시간 통제 여부, 야영장·대피소·생태탐방원 예약을 처리하는 공식 사이트",
     "provider": "국립공원공단",
     "category": "교통·날씨·생활",
-    "tags": ["등산", "탐방로통제", "국립공원", "야영장예약", "대피소"],
+    "tags": [
+      "등산",
+      "탐방로통제",
+      "국립공원",
+      "야영장예약",
+      "대피소"
+    ],
     "targetUrl": "https://reservation.knps.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회 무료 (시설 이용료 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회 무료 (시설 이용료 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -840,11 +1484,23 @@
     "summary": "전국 국립·공립 자연휴양림 숙소·야영장 추첨 및 선착순 예약을 한곳에서 처리하는 산림청 공식 포털",
     "provider": "산림청",
     "category": "교통·날씨·생활",
-    "tags": ["자연휴양림", "휴양림예약", "숲나들e", "가족여행"],
+    "tags": [
+      "자연휴양림",
+      "휴양림예약",
+      "숲나들e",
+      "가족여행"
+    ],
     "targetUrl": "https://www.foresttrip.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "조회 무료 (숙박료 별도)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "조회 무료 (숙박료 별도)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -856,11 +1512,23 @@
     "summary": "전국 정식 등록 캠핑장·글램핑·카라반과 반려견 동반 가능 캠핑장을 테마별로 검색하는 공식 포털",
     "provider": "한국관광공사",
     "category": "교통·날씨·생활",
-    "tags": ["캠핑장", "글램핑", "반려견캠핑", "차박"],
+    "tags": [
+      "캠핑장",
+      "글램핑",
+      "반려견캠핑",
+      "차박"
+    ],
     "targetUrl": "https://gocamping.or.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -872,11 +1540,23 @@
     "summary": "전국 무료·할인 전시, 공연, 문화가 있는 날 혜택을 지역별로 검색하는 문체부 공식 포털",
     "provider": "문화체육관광부 · 한국문화정보원",
     "category": "교통·날씨·생활",
-    "tags": ["전시", "공연", "문화가있는날", "무료문화"],
+    "tags": [
+      "전시",
+      "공연",
+      "문화가있는날",
+      "무료문화"
+    ],
     "targetUrl": "https://www.culture.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "attribution" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -888,11 +1568,23 @@
     "summary": "국내 발행 도서·학술지·고문헌 원문 검색과 디지털 도서관 열람을 지원하는 공식 포털",
     "provider": "국립중앙도서관",
     "category": "행정·민원",
-    "tags": ["도서관", "논문", "전자책", "원문검색"],
+    "tags": [
+      "도서관",
+      "논문",
+      "전자책",
+      "원문검색"
+    ],
     "targetUrl": "https://www.nl.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "check-terms" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "check-terms"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -904,11 +1596,23 @@
     "summary": "지역별 자원봉사 모집 신청과 봉사 실적 확인서(나이스 연계)를 발급받는 공식 포털",
     "provider": "행정안전부 · 한국중앙자원봉사센터",
     "category": "행정·민원",
-    "tags": ["자원봉사", "봉사활동", "확인서", "1365"],
+    "tags": [
+      "자원봉사",
+      "봉사활동",
+      "확인서",
+      "1365"
+    ],
     "targetUrl": "https://www.1365.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": true, "approvalType": "account-only" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -920,11 +1624,23 @@
     "summary": "실시간 재난문자 이력, 내 주변 민방위·지진 대피소 위치, 행동요령을 안내하는 공식 포털",
     "provider": "행정안전부",
     "category": "교통·날씨·생활",
-    "tags": ["재난문자", "대피소", "지진", "안전"],
+    "tags": [
+      "재난문자",
+      "대피소",
+      "지진",
+      "안전"
+    ],
     "targetUrl": "https://www.safekorea.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무가입 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -936,11 +1652,23 @@
     "summary": "내 명의로 가입된 웹사이트 확인·탈퇴 요청 및 개인정보 유출·침해 신고를 지원하는 공식 포털",
     "provider": "개인정보보호위원회",
     "category": "행정·민원",
-    "tags": ["개인정보", "명의도용", "회원탈퇴", "본인확인내역"],
+    "tags": [
+      "개인정보",
+      "명의도용",
+      "회원탈퇴",
+      "본인확인내역"
+    ],
     "targetUrl": "https://www.privacy.go.kr/",
     "region": "KR",
-    "pricing": { "tier": "free", "freeNote": "무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "verifiedAt": "2026-12-30"
   },
   {
@@ -952,11 +1680,24 @@
     "summary": "회원가입·워터마크·일일 횟수 제한 없이 PDF 병합·분할·압축·변환을 처리하는 무료 웹 도구",
     "provider": "Geek Software (PDF24)",
     "category": "일상 무료 도구",
-    "tags": ["PDF", "PDF합치기", "PDF압축", "무가입", "문서변환"],
+    "tags": [
+      "PDF",
+      "PDF합치기",
+      "PDF압축",
+      "무가입",
+      "문서변환"
+    ],
     "targetUrl": "https://tools.pdf24.org/ko/",
     "region": "GLOBAL",
-    "pricing": { "tier": "free", "freeNote": "가입·워터마크 없음 (공식 무료)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none" },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "가입·워터마크 없음 (공식 무료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
     "featured": true,
     "crossZone": true,
     "verifiedAt": "2026-12-30"
@@ -970,11 +1711,25 @@
     "summary": "서버 업로드 없이 브라우저 안에서 바로 WebP·AVIF·JPEG 용량을 줄이는 구글 오픈소스 이미지 압축기",
     "provider": "Google Chrome Labs (오픈소스)",
     "category": "일상 무료 도구",
-    "tags": ["이미지압축", "WebP", "로컬처리", "무가입", "사진용량"],
+    "tags": [
+      "이미지압축",
+      "WebP",
+      "로컬처리",
+      "무가입",
+      "사진용량"
+    ],
     "targetUrl": "https://squoosh.app/",
     "region": "GLOBAL",
-    "pricing": { "tier": "free", "freeNote": "100% 브라우저 로컬 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none", "localOnly": true },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "100% 브라우저 로컬 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none",
+      "localOnly": true
+    },
     "featured": true,
     "crossZone": true,
     "verifiedAt": "2026-12-30"
@@ -988,11 +1743,25 @@
     "summary": "로그인 없이 바로 기획안 도식·순서도·와이어프레임을 그려 PNG/SVG로 저장하는 오픈소스 화이트보드",
     "provider": "Excalidraw (오픈소스)",
     "category": "일상 무료 도구",
-    "tags": ["다이어그램", "화이트보드", "순서도", "무가입", "로컬처리"],
+    "tags": [
+      "다이어그램",
+      "화이트보드",
+      "순서도",
+      "무가입",
+      "로컬처리"
+    ],
     "targetUrl": "https://excalidraw.com/",
     "region": "GLOBAL",
-    "pricing": { "tier": "freemium", "freeNote": "기본 화이트보드 무가입·로컬 저장 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none", "localOnly": true },
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 화이트보드 무가입·로컬 저장 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none",
+      "localOnly": true
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -1005,11 +1774,25 @@
     "summary": "설치·가입 없이 브라우저 로컬에서 PSD·AI·Figma·이미지 파일을 바로 편집하는 무료 이미지 편집기",
     "provider": "Photopea",
     "category": "일상 무료 도구",
-    "tags": ["포토샵", "PSD", "이미지편집", "무가입", "로컬처리"],
+    "tags": [
+      "포토샵",
+      "PSD",
+      "이미지편집",
+      "무가입",
+      "로컬처리"
+    ],
     "targetUrl": "https://www.photopea.com/",
     "region": "GLOBAL",
-    "pricing": { "tier": "freemium", "freeNote": "무가입 전 기능 무료 (광고 포함)", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none", "localOnly": true },
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "무가입 전 기능 무료 (광고 포함)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none",
+      "localOnly": true
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -1022,11 +1805,25 @@
     "summary": "아이폰·안드로이드·PC 간 회원가입과 서버 업로드 없이 P2P로 사진·파일을 바로 전송하는 오픈소스 도구",
     "provider": "PairDrop (오픈소스)",
     "category": "일상 무료 도구",
-    "tags": ["파일전송", "에어드랍대안", "P2P", "무가입", "로컬처리"],
+    "tags": [
+      "파일전송",
+      "에어드랍대안",
+      "P2P",
+      "무가입",
+      "로컬처리"
+    ],
     "targetUrl": "https://pairdrop.net/",
     "region": "GLOBAL",
-    "pricing": { "tier": "free", "freeNote": "무가입 완전 무료 · P2P 직접 전송", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none", "localOnly": true },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입 완전 무료 · P2P 직접 전송",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none",
+      "localOnly": true
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
   },
@@ -1039,12 +1836,2417 @@
     "summary": "Base64·URL 인코딩·해시·JSON·날짜 변환 등 300여 가지 작업을 서버 전송 없이 로컬에서 처리하는 도구",
     "provider": "GCHQ (오픈소스)",
     "category": "일상 무료 도구",
-    "tags": ["인코딩", "Base64", "텍스트변환", "로컬처리", "무가입"],
+    "tags": [
+      "인코딩",
+      "Base64",
+      "텍스트변환",
+      "로컬처리",
+      "무가입"
+    ],
     "targetUrl": "https://gchq.github.io/CyberChef/",
     "region": "GLOBAL",
-    "pricing": { "tier": "free", "freeNote": "100% 브라우저 로컬 무료", "commercialUse": "allowed" },
-    "access": { "signupRequired": false, "approvalType": "none", "localOnly": true },
+    "pricing": {
+      "tier": "free",
+      "freeNote": "100% 브라우저 로컬 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none",
+      "localOnly": true
+    },
     "crossZone": true,
     "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "lf-kodit-co-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "신용보증기금",
+    "summary": "중소기업·창업기업 보증 및 금융지원 신청 공식 포털",
+    "provider": "신용보증기금",
+    "category": "금융·세금·복지",
+    "tags": [
+      "신용보증기금",
+      "금융",
+      "세금",
+      "복지",
+      "중소기업"
+    ],
+    "targetUrl": "https://www.kodit.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kibo-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "기술보증기금",
+    "summary": "중소·벤처기업 기술평가 보증 및 창업 금융지원 신청 공식 포털",
+    "provider": "기술보증기금",
+    "category": "금융·세금·복지",
+    "tags": [
+      "기술보증기금",
+      "금융",
+      "세금",
+      "복지",
+      "중소"
+    ],
+    "targetUrl": "https://www.kibo.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kdic-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "예금보험공사",
+    "summary": "금융기관별 예금자보호 대상 조회·미수령금 찾기를 제공하는 공식 포털",
+    "provider": "예금보험공사",
+    "category": "금융·세금·복지",
+    "tags": [
+      "예금보험공사",
+      "금융",
+      "세금",
+      "복지",
+      "금융기관별"
+    ],
+    "targetUrl": "https://www.kdic.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kamco-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국자산관리공사 (캠코)",
+    "summary": "공매(온비드), 채무조정, 서민금융·국유재산 관리를 지원하는 공식 포털",
+    "provider": "한국자산관리공사",
+    "category": "금융·세금·복지",
+    "tags": [
+      "한국자산관리공사",
+      "캠코",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.kamco.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-ksure-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국무역보험공사",
+    "summary": "수출기업 무역보험·환변동보험·바이어 신용조사를 지원하는 공식 포털",
+    "provider": "한국무역보험공사",
+    "category": "금융·세금·복지",
+    "tags": [
+      "한국무역보험공사",
+      "금융",
+      "세금",
+      "복지",
+      "수출기업"
+    ],
+    "targetUrl": "https://www.ksure.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-youthcenter-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "온통청년",
+    "summary": "중앙부처·지자체 청년정책(주거·금융·일자리)을 통합 검색하는 공식 포털",
+    "provider": "국무조정실",
+    "category": "금융·세금·복지",
+    "tags": [
+      "온통청년",
+      "금융",
+      "세금",
+      "복지",
+      "중앙부처"
+    ],
+    "targetUrl": "https://www.youthcenter.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-childcare-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "임신육아종합포털 아이사랑",
+    "summary": "어린이집 입소대기·보육료 지원·육아 정보를 제공하는 공식 포털",
+    "provider": "보건복지부",
+    "category": "금융·세금·복지",
+    "tags": [
+      "임신육아종합포털",
+      "아이사랑",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.childcare.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-ccn-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "1372 소비자상담센터",
+    "summary": "전국 통합 소비자 상담·피해 사례·해결기준 조회 공식 포털",
+    "provider": "한국소비자원",
+    "category": "금융·세금·복지",
+    "tags": [
+      "1372",
+      "소비자상담센터",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.ccn.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-gov-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "보조금24 (정부24)",
+    "summary": "나와 가족이 받을 수 있는 국가·지자체·공공기관 수혜서비스 통합 조회 포털",
+    "provider": "행정안전부",
+    "category": "금융·세금·복지",
+    "tags": [
+      "보조금24",
+      "정부24",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.gov.kr/portal/rcvfvrSvc/main",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-wis-seoul-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "서울복지포털",
+    "summary": "서울시 생애주기별 복지혜택·긴급복지·지원사업 안내 포털",
+    "provider": "서울특별시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "서울복지포털",
+      "금융",
+      "세금",
+      "복지",
+      "서울시"
+    ],
+    "targetUrl": "https://wis.seoul.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-etax-seoul-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "서울시 ETAX (지방세)",
+    "summary": "서울시 자동차세·재산세·주민세 조회 및 납부 공식 포털",
+    "provider": "서울특별시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "서울시",
+      "ETAX",
+      "지방세",
+      "금융",
+      "세금"
+    ],
+    "targetUrl": "https://etax.seoul.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-e0170062b4",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "인천세무/지방세 (이택스)",
+    "summary": "인천시 지방세 조회·납부 공식 포털",
+    "provider": "인천광역시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "인천세무",
+      "지방세",
+      "이택스",
+      "금융",
+      "세금"
+    ],
+    "targetUrl": "https://etax.incheon.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-f3327333ee",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "부산시 사이버지방세청",
+    "summary": "부산시 지방세 조회·납부 공식 포털",
+    "provider": "부산광역시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "부산시",
+      "사이버지방세청",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://etax.busan.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-ols-semas-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "소상공인정책자금",
+    "summary": "소상공인 저금리 정책자금 신청·접수·조회 공식 포털",
+    "provider": "소상공인시장진흥공단",
+    "category": "금융·세금·복지",
+    "tags": [
+      "소상공인정책자금",
+      "금융",
+      "세금",
+      "복지",
+      "소상공인"
+    ],
+    "targetUrl": "https://ols.semas.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-2cbf2b8df9",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "소상공인24",
+    "summary": "소상공인 지원사업 통합 신청 공식 포털",
+    "provider": "중소벤처기업부",
+    "category": "금융·세금·복지",
+    "tags": [
+      "소상공인24",
+      "금융",
+      "세금",
+      "복지",
+      "소상공인"
+    ],
+    "targetUrl": "https://www.sbiz24.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-giro-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "인터넷지로",
+    "summary": "국세·지방세·건강보험·전기·가스 공과금 통합 조회·납부 포털",
+    "provider": "금융결제원",
+    "category": "금융·세금·복지",
+    "tags": [
+      "인터넷지로",
+      "금융",
+      "세금",
+      "복지",
+      "국세"
+    ],
+    "targetUrl": "https://www.giro.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-credit4u-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국신용정보원 크레딧포유",
+    "summary": "내 보험·대출·연체·카드·신용정보 통합 조회 공식 포털",
+    "provider": "한국신용정보원",
+    "category": "금융·세금·복지",
+    "tags": [
+      "한국신용정보원",
+      "크레딧포유",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.credit4u.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-c141d71e08",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "내보험찾아줌",
+    "summary": "숨은 보험금 조회·청구 공식 통합 포털",
+    "provider": "생명·손해보험협회",
+    "category": "금융·세금·복지",
+    "tags": [
+      "내보험찾아줌",
+      "금융",
+      "세금",
+      "복지",
+      "숨은"
+    ],
+    "targetUrl": "https://cont.insure.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-bad89fe20a",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "노란우산공제",
+    "summary": "소기업·소상공인 퇴직금 마련 공제 공식 포털",
+    "provider": "중소기업중앙회",
+    "category": "금융·세금·복지",
+    "tags": [
+      "노란우산공제",
+      "금융",
+      "세금",
+      "복지",
+      "소기업"
+    ],
+    "targetUrl": "https://www.8899.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-a432ffe08a",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "청년몽땅정보통 (서울)",
+    "summary": "서울시 청년월세·청년수당·일자리 공식 포털",
+    "provider": "서울특별시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "청년몽땅정보통",
+      "서울",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://youth.seoul.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-e64dc12a7b",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "잡아바 (경기도일자리재단)",
+    "summary": "경기도 일자리·청년지원·교육훈련 통합 포털",
+    "provider": "경기도일자리재단",
+    "category": "금융·세금·복지",
+    "tags": [
+      "잡아바",
+      "경기도일자리재단",
+      "금융",
+      "세금",
+      "복지"
+    ],
+    "targetUrl": "https://www.jobaba.net/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-49ca5ca60a",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "부산일자리정보망",
+    "summary": "부산시 일자리·청년지원 공식 포털",
+    "provider": "부산광역시",
+    "category": "금융·세금·복지",
+    "tags": [
+      "부산일자리정보망",
+      "금융",
+      "세금",
+      "복지",
+      "부산시"
+    ],
+    "targetUrl": "https://www.busanjob.net/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-52100ca6bd",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국가정법률상담소",
+    "summary": "가사·상속·이혼 무료 법률상담 공식 기관",
+    "provider": "한국가정법률상담소",
+    "category": "금융·세금·복지",
+    "tags": [
+      "한국가정법률상담소",
+      "금융",
+      "세금",
+      "복지",
+      "가사"
+    ],
+    "targetUrl": "https://lawhome.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-36224e7814",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "공무원연금공단",
+    "summary": "공무원 연금 조회·대출·퇴직급여·복지 서비스를 처리하는 공식 포털",
+    "provider": "공무원연금공단",
+    "category": "금융·세금·복지",
+    "tags": [
+      "공무원연금공단",
+      "금융",
+      "세금",
+      "복지",
+      "공무원"
+    ],
+    "targetUrl": "https://www.geps.or.kr",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-tp-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "사립학교교직원연금공단",
+    "summary": "사학연금 가입내역 조회, 예상 연금액 계산, 복지 신청 공식 포털",
+    "provider": "사립학교교직원연금공단",
+    "category": "금융·세금·복지",
+    "tags": [
+      "사립학교교직원연금공단",
+      "금융",
+      "세금",
+      "복지",
+      "사학연금"
+    ],
+    "targetUrl": "https://www.tp.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-405ce9e839",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국장애인고용공단",
+    "summary": "장애인 취업지원, 고용장려금·부담금 신고를 처리하는 공식 포털",
+    "provider": "한국장애인고용공단",
+    "category": "금융·세금·복지",
+    "tags": [
+      "한국장애인고용공단",
+      "금융",
+      "세금",
+      "복지",
+      "장애인"
+    ],
+    "targetUrl": "https://www.kead.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-hf-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국주택금융공사 (HF)",
+    "summary": "보금자리론, 주택연금, 전세자금보증 조회·신청을 처리하는 공식 포털",
+    "provider": "한국주택금융공사",
+    "category": "부동산·주거",
+    "tags": [
+      "한국주택금융공사",
+      "HF",
+      "부동산",
+      "주거",
+      "보금자리론"
+    ],
+    "targetUrl": "https://www.hf.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-gh-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "경기주택도시공사 (GH)",
+    "summary": "경기도 공공분양·행복주택·신도시 개발 공고를 확인하는 공식 포털",
+    "provider": "경기주택도시공사",
+    "category": "부동산·주거",
+    "tags": [
+      "경기주택도시공사",
+      "GH",
+      "부동산",
+      "주거",
+      "경기도"
+    ],
+    "targetUrl": "https://www.gh.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-i-sh-co-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "서울주택도시공사 (SH)",
+    "summary": "서울시 공공임대·분양주택·청약 공고를 확인하는 공식 포털",
+    "provider": "서울주택도시공사",
+    "category": "부동산·주거",
+    "tags": [
+      "서울주택도시공사",
+      "SH",
+      "부동산",
+      "주거",
+      "서울시"
+    ],
+    "targetUrl": "https://www.i-sh.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-renthome-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "렌트홈 (임대사업자 등록시스템)",
+    "summary": "주택임대사업자 등록·변경·임대차계약 신고를 처리하는 국토부 공식 포털",
+    "provider": "국토교통부",
+    "category": "부동산·주거",
+    "tags": [
+      "렌트홈",
+      "임대사업자",
+      "등록시스템",
+      "부동산",
+      "주거"
+    ],
+    "targetUrl": "https://www.renthome.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": true,
+      "approvalType": "account-only"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-seereal-lh-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "씨:리얼 (부동산정보포털)",
+    "summary": "지자체 토지·건물·가격·개발계획을 지도 기반으로 통합 조회하는 국토부 포털",
+    "provider": "국토교통부",
+    "category": "부동산·주거",
+    "tags": [
+      "리얼",
+      "부동산정보포털",
+      "부동산",
+      "주거",
+      "지자체"
+    ],
+    "targetUrl": "https://seereal.lh.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-rtms-molit-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "부동산거래관리시스템",
+    "summary": "주택 임대차 신고 및 부동산 매매 실거래 신고 공식 포털",
+    "provider": "국토교통부",
+    "category": "부동산·주거",
+    "tags": [
+      "부동산거래관리시스템",
+      "부동산",
+      "주거",
+      "주택",
+      "임대차"
+    ],
+    "targetUrl": "https://rtms.molit.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-khug-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "안심전세포털 (전세사기 예방)",
+    "summary": "전세보증·악성임대인·전세피해 지원·예방 체크리스트 공식 포털",
+    "provider": "주택도시보증공사",
+    "category": "부동산·주거",
+    "tags": [
+      "안심전세포털",
+      "전세사기",
+      "예방",
+      "부동산",
+      "주거"
+    ],
+    "targetUrl": "https://www.khug.or.kr/jeonse/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-2713959201",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "일사편리 (부동산정보조회)",
+    "summary": "부동산종합증명서·토지·건축물 정보 통합 조회",
+    "provider": "국토교통부",
+    "category": "부동산·주거",
+    "tags": [
+      "일사편리",
+      "부동산정보조회",
+      "부동산",
+      "주거",
+      "부동산종합증명서"
+    ],
+    "targetUrl": "https://kras.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-ea91150d1d",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "경기도 주거복지포털",
+    "summary": "경기도 공공임대·주거급여·전세피해 지원 공식 포털",
+    "provider": "경기도",
+    "category": "부동산·주거",
+    "tags": [
+      "경기도",
+      "주거복지포털",
+      "부동산",
+      "주거",
+      "공공임대"
+    ],
+    "targetUrl": "https://housing.gg.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-23eb23f0da",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "서울시 중앙주거복지센터",
+    "summary": "서울시 주거복지·전세사기 예방·임대차 상담 공식 포털",
+    "provider": "서울특별시",
+    "category": "부동산·주거",
+    "tags": [
+      "서울시",
+      "중앙주거복지센터",
+      "부동산",
+      "주거",
+      "주거복지"
+    ],
+    "targetUrl": "https://housing.seoul.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-gg24-gg-go-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "경기민원24 주거·GH 안내 (경기도)",
+    "summary": "경기도 주거·복지·청년 지원금 온라인 통합 신청 공식 포털",
+    "provider": "경기도",
+    "category": "부동산·주거",
+    "tags": [
+      "경기민원24",
+      "주거",
+      "GH",
+      "경기도",
+      "부동산"
+    ],
+    "targetUrl": "https://gg24.gg.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-08e16bb490",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "한국공인중개사협회",
+    "summary": "공인중개사 조회·부동산 거래 안내 공식 협회",
+    "provider": "한국공인중개사협회",
+    "category": "부동산·주거",
+    "tags": [
+      "한국공인중개사협회",
+      "부동산",
+      "주거",
+      "공인중개사",
+      "거래"
+    ],
+    "targetUrl": "https://www.kar.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-dudc-or-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "대구도시개발공사",
+    "summary": "대구시 공공분양·임대주택·산업단지 공식 포털",
+    "provider": "대구도시개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "대구도시개발공사",
+      "부동산",
+      "주거",
+      "대구시",
+      "공공분양"
+    ],
+    "targetUrl": "https://www.dudc.or.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-dcco-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "대전도시공사",
+    "summary": "대전시 공공임대·청년주택·도시개발 공식 포털",
+    "provider": "대전도시공사",
+    "category": "부동산·주거",
+    "tags": [
+      "대전도시공사",
+      "부동산",
+      "주거",
+      "대전시",
+      "공공임대"
+    ],
+    "targetUrl": "https://www.dcco.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-umca-co-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "울산도시공사",
+    "summary": "울산시 공공임대·주택사업·도시개발 공식 포털",
+    "provider": "울산도시공사",
+    "category": "부동산·주거",
+    "tags": [
+      "울산도시공사",
+      "부동산",
+      "주거",
+      "울산시",
+      "공공임대"
+    ],
+    "targetUrl": "https://www.umca.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-jpdc-co-kr",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "제주특별자치도개발공사",
+    "summary": "제주도 공공임대주택·마음에온 주거지원 공식 포털",
+    "provider": "제주개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "제주특별자치도개발공사",
+      "부동산",
+      "주거",
+      "제주도",
+      "공공임대주택"
+    ],
+    "targetUrl": "https://www.jpdc.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-504b05bb6b",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "강원개발공사",
+    "summary": "강원특별자치도 공공주택·개발 공식 포털",
+    "provider": "강원개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "강원개발공사",
+      "부동산",
+      "주거",
+      "강원특별자치도",
+      "공공주택"
+    ],
+    "targetUrl": "https://www.gdco.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-bec002ee8c",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "충남개발공사",
+    "summary": "충청남도 공공주택·도시개발 공식 포털",
+    "provider": "충남개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "충남개발공사",
+      "부동산",
+      "주거",
+      "충청남도",
+      "공공주택"
+    ],
+    "targetUrl": "https://www.cndc.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-26048857d2",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "충북개발공사",
+    "summary": "충청북도 택지개발·공공주택 공식 포털",
+    "provider": "충북개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "충북개발공사",
+      "부동산",
+      "주거",
+      "충청북도",
+      "택지개발"
+    ],
+    "targetUrl": "https://www.cbdc.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-5c9875137e",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "경남개발공사",
+    "summary": "경상남도 공공주택·도시개발 공식 포털",
+    "provider": "경남개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "경남개발공사",
+      "부동산",
+      "주거",
+      "경상남도",
+      "공공주택"
+    ],
+    "targetUrl": "https://www.gndc.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-13622ec0d2",
+    "zone": "life",
+    "kind": "public-portal",
+    "name": "전남개발공사",
+    "summary": "전라남도 공공주택·도시개발 공식 포털",
+    "provider": "전남개발공사",
+    "category": "부동산·주거",
+    "tags": [
+      "전남개발공사",
+      "부동산",
+      "주거",
+      "전라남도",
+      "공공주택"
+    ],
+    "targetUrl": "https://www.jndc.co.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "attribution"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-bitwarden-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Bitwarden 비밀번호 생성기",
+    "summary": "강력한 무작위 비밀번호와 패스프레이즈를 즉시 생성하는 보안 도구",
+    "provider": "Bitwarden",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Bitwarden",
+      "비밀번호",
+      "생성기",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://bitwarden.com/password-generator/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-canva-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Canva",
+    "summary": "프레젠테이션·카드뉴스·포스터·이력서를 손쉽게 만드는 디자인 플랫폼",
+    "provider": "Canva",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Canva",
+      "일상",
+      "도구",
+      "프레젠테이션",
+      "카드뉴스"
+    ],
+    "targetUrl": "https://www.canva.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-deepl-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "DeepL 번역기",
+    "summary": "자연스러운 문맥 번역과 문서 번역을 지원하는 AI 번역 서비스",
+    "provider": "DeepL",
+    "category": "일상 무료 도구",
+    "tags": [
+      "DeepL",
+      "번역기",
+      "일상",
+      "도구",
+      "자연스러운"
+    ],
+    "targetUrl": "https://www.deepl.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-diffchecker-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Diffchecker",
+    "summary": "두 텍스트·코드·문서의 차이점을 나란히 비교해 주는 무료 웹 도구",
+    "provider": "Diffchecker",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Diffchecker",
+      "일상",
+      "도구",
+      "텍스트",
+      "코드"
+    ],
+    "targetUrl": "https://www.diffchecker.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-fast-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Fast.com",
+    "summary": "넷플릭스가 제공하는 가입·광고 없는 간편 인터넷 속도 측정기",
+    "provider": "Netflix",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Fast",
+      "com",
+      "일상",
+      "도구",
+      "넷플릭스가"
+    ],
+    "targetUrl": "https://fast.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-haveibeenpwned-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Have I Been Pwned",
+    "summary": "이메일 계정의 개인정보 유출 이력을 무료로 조회하는 보안 점검 사이트",
+    "provider": "Troy Hunt",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Have",
+      "Been",
+      "Pwned",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://haveibeenpwned.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-jsonlint-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "JSONLint",
+    "summary": "JSON 데이터 문법 오류를 브라우저에서 즉시 검증·정렬하는 무료 도구",
+    "provider": "JSONLint",
+    "category": "일상 무료 도구",
+    "tags": [
+      "JSONLint",
+      "일상",
+      "도구",
+      "JSON",
+      "데이터"
+    ],
+    "targetUrl": "https://jsonlint.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-qrcode-monkey-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "QR Code Monkey",
+    "summary": "색상·로고를 커스터마이즈해 고해상도 QR코드를 무료 생성하는 웹 도구",
+    "provider": "Egoditor",
+    "category": "일상 무료 도구",
+    "tags": [
+      "QR",
+      "Code",
+      "Monkey",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.qrcode-monkey.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-speedtest-net",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Speedtest by Ookla",
+    "summary": "인터넷 다운로드·업로드 속도 및 지연시간(Ping)을 측정하는 공식 도구",
+    "provider": "Ookla",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Speedtest",
+      "by",
+      "Ookla",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.speedtest.net/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-time-is",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Time.is",
+    "summary": "전 세계 도시의 정확한 원자시계 기준 현재 시각과 시차를 확인하는 사이트",
+    "provider": "Time.is",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Time",
+      "is",
+      "일상",
+      "도구",
+      "세계"
+    ],
+    "targetUrl": "https://time.is/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-tinypng-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "TinyPNG",
+    "summary": "PNG·WebP·JPEG 이미지 용량을 화질 저하 없이 줄여주는 웹 압축기",
+    "provider": "TinyPNG",
+    "category": "일상 무료 도구",
+    "tags": [
+      "TinyPNG",
+      "일상",
+      "도구",
+      "PNG",
+      "WebP"
+    ],
+    "targetUrl": "https://tinypng.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-unitconverters-net",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "UnitConverters",
+    "summary": "길이·무게·넓이(평)·온도·데이터 용량 등을 즉시 변환하는 무료 도구",
+    "provider": "UnitConverters",
+    "category": "일상 무료 도구",
+    "tags": [
+      "UnitConverters",
+      "일상",
+      "도구",
+      "길이",
+      "무게"
+    ],
+    "targetUrl": "https://www.unitconverters.net/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-virustotal-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "VirusTotal",
+    "summary": "의심 파일·URL의 악성코드·피싱 여부를 다수 보안 엔진으로 무료 검사하는 서비스",
+    "provider": "Google",
+    "category": "일상 무료 도구",
+    "tags": [
+      "VirusTotal",
+      "일상",
+      "도구",
+      "의심",
+      "파일"
+    ],
+    "targetUrl": "https://www.virustotal.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-wetransfer-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "WeTransfer",
+    "summary": "가입 없이 대용량 파일을 링크·이메일로 간편하게 전송하는 웹 서비스",
+    "provider": "WeTransfer",
+    "category": "일상 무료 도구",
+    "tags": [
+      "WeTransfer",
+      "일상",
+      "도구",
+      "가입",
+      "없이"
+    ],
+    "targetUrl": "https://wetransfer.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-worldtimebuddy-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "WorldTimeBuddy",
+    "summary": "여러 나라·도시 시간대를 한눈에 비교해 회의 시간을 잡는 시차 도구",
+    "provider": "WorldTimeBuddy",
+    "category": "일상 무료 도구",
+    "tags": [
+      "WorldTimeBuddy",
+      "일상",
+      "도구",
+      "여러",
+      "나라"
+    ],
+    "targetUrl": "https://www.worldtimebuddy.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-stdict-korean-go-kr",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "국립국어원 표준국어대사전",
+    "summary": "대한민국 공식 표준국어 어휘·맞춤법·뜻풀이를 조회하는 무료 사전",
+    "provider": "국립국어원",
+    "category": "일상 무료 도구",
+    "tags": [
+      "국립국어원",
+      "표준국어대사전",
+      "일상",
+      "도구",
+      "표준국어"
+    ],
+    "targetUrl": "https://stdict.korean.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-papago-naver-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "네이버 파파고",
+    "summary": "한국어·영어·일본어·중국어 등 실시간 웹·이미지 번역을 지원하는 무료 서비스",
+    "provider": "네이버",
+    "category": "일상 무료 도구",
+    "tags": [
+      "네이버",
+      "파파고",
+      "일상",
+      "도구",
+      "한국어"
+    ],
+    "targetUrl": "https://papago.naver.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-translate-google-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Google 번역",
+    "summary": "텍스트·문서·웹사이트·이미지를 무료로 실시간 번역하는 도구",
+    "provider": "Google",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Google",
+      "번역",
+      "일상",
+      "도구",
+      "텍스트"
+    ],
+    "targetUrl": "https://translate.google.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-desmos-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Desmos 그래프 계산기",
+    "summary": "함수 그래프·방정식·통계를 브라우저에서 즉시 시각화하는 무료 계산기",
+    "provider": "Desmos",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Desmos",
+      "그래프",
+      "계산기",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.desmos.com/calculator",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-dillinger-io",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Dillinger (마크다운 편집기)",
+    "summary": "브라우저에서 마크다운 작성·실시간 미리보기·PDF/HTML 내보내기 도구",
+    "provider": "Dillinger",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Dillinger",
+      "마크다운",
+      "편집기",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://dillinger.io/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-online-stopwatch-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Online Stopwatch",
+    "summary": "큰 화면 스톱워치·카운트다운·발표용 타이머를 바로 쓰는 무료 사이트",
+    "provider": "Online-Stopwatch",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Online",
+      "Stopwatch",
+      "일상",
+      "도구",
+      "화면"
+    ],
+    "targetUrl": "https://www.online-stopwatch.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-openstreetmap-org",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "OpenStreetMap (오픈 지도)",
+    "summary": "광고·추적 없이 전 세계 도로·장소 정보를 조회하는 오픈소스 지도",
+    "provider": "OpenStreetMap Foundation",
+    "category": "일상 무료 도구",
+    "tags": [
+      "OpenStreetMap",
+      "오픈",
+      "지도",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.openstreetmap.org/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-pomofocus-io",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Pomofocus (포모도로 타이머)",
+    "summary": "집중 시간·휴식 주기와 할 일을 관리하는 깔끔한 무료 웹 타이머",
+    "provider": "Pomofocus",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Pomofocus",
+      "포모도로",
+      "타이머",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://pomofocus.io/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-privnote-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Privnote (1회용 보안 메모)",
+    "summary": "열람 후 자동 파기되는 1회용 보안 링크 메모 생성 도구",
+    "provider": "Privnote",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Privnote",
+      "1회용",
+      "보안",
+      "메모",
+      "일상"
+    ],
+    "targetUrl": "https://privnote.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-goqr-me",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "QRServer (QR 생성기)",
+    "summary": "URL·텍스트·와이파이 접속용 QR 코드를 즉시 생성·다운로드하는 도구",
+    "provider": "goQR.me",
+    "category": "일상 무료 도구",
+    "tags": [
+      "QRServer",
+      "QR",
+      "생성기",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://goqr.me/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-stackedit-io",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "StackEdit",
+    "summary": "오프라인 지원·실시간 동기화를 제공하는 웹 마크다운 에디터",
+    "provider": "StackEdit",
+    "category": "일상 무료 도구",
+    "tags": [
+      "StackEdit",
+      "일상",
+      "도구",
+      "오프라인",
+      "지원"
+    ],
+    "targetUrl": "https://stackedit.io/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-timeanddate-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Time and Date",
+    "summary": "전 세계 시차·공휴일·달력·D-day·일출/일몰 시간을 조회하는 도구",
+    "provider": "Time and Date AS",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Time",
+      "and",
+      "Date",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.timeanddate.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-wheelofnames-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "Wheel of Names (룰렛 추첨기)",
+    "summary": "팀 추첨·순서 정하기·랜덤 선택에 쓰는 무료 웹 룰렛 도구",
+    "provider": "Wheel of Names",
+    "category": "일상 무료 도구",
+    "tags": [
+      "Wheel",
+      "of",
+      "Names",
+      "룰렛",
+      "추첨기"
+    ],
+    "targetUrl": "https://wheelofnames.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01",
+    "crossZone": true
+  },
+  {
+    "id": "lf-saramin-co-kr",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "글자수세기 (Saramin 무료도구)",
+    "summary": "자기소개서·문서 공백 포함/제외 글자 수 및 바이트 계산 무료 도구",
+    "provider": "사람인",
+    "category": "일상 무료 도구",
+    "tags": [
+      "글자수세기",
+      "Saramin",
+      "무료도구",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://www.saramin.co.kr/zf_user/tools/character-counter",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-map-kakao-com",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "다음 지도 (카카오맵 웹)",
+    "summary": "국내 길찾기·로드뷰·대중교통·장소 검색을 바로 쓰는 공식 지도 서비스",
+    "provider": "카카오",
+    "category": "일상 무료 도구",
+    "tags": [
+      "다음",
+      "지도",
+      "카카오맵",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://map.kakao.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-49d4120b47",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "다음 사전 (한국어·영한)",
+    "summary": "어학·한자·번역 무료 사전",
+    "provider": "카카오",
+    "category": "일상 무료 도구",
+    "tags": [
+      "다음",
+      "사전",
+      "한국어",
+      "영한",
+      "일상"
+    ],
+    "targetUrl": "https://dic.daum.net/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-eb5b4007aa",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "한글과컴퓨터 한컴독스 웹",
+    "summary": "HWP·HWPX 문서 웹 뷰어·변환 공식 서비스",
+    "provider": "한글과컴퓨터",
+    "category": "일상 무료 도구",
+    "tags": [
+      "한글과컴퓨터",
+      "한컴독스",
+      "일상",
+      "도구",
+      "HWP"
+    ],
+    "targetUrl": "https://www.hancomdocs.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "freemium",
+      "freeNote": "기본 기능 무료 (일부 고급 기능 유료)",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-85efa2af41",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "국립국어원 우리말샘",
+    "summary": "개방형 한국어 지식 대사전 공식 무료 서비스",
+    "provider": "국립국어원",
+    "category": "일상 무료 도구",
+    "tags": [
+      "국립국어원",
+      "우리말샘",
+      "일상",
+      "도구",
+      "개방형"
+    ],
+    "targetUrl": "https://opendict.korean.go.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-657aded26e",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "타자연습 (말랑말랑)",
+    "summary": "한글·영문 무료 웹 타자연습 서비스",
+    "provider": "한글과컴퓨터",
+    "category": "일상 무료 도구",
+    "tags": [
+      "타자연습",
+      "말랑말랑",
+      "일상",
+      "도구",
+      "한글"
+    ],
+    "targetUrl": "https://typing.malangmalang.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-654757c640",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "한국천문연구원 음양력 변환",
+    "summary": "음력·양력 변환·절기·월령 공식 천문 달력",
+    "provider": "한국천문연구원",
+    "category": "일상 무료 도구",
+    "tags": [
+      "한국천문연구원",
+      "음양력",
+      "변환",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://astro.kasi.re.kr/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-67b29f040d",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "부동산계산기 (취득세·양도세)",
+    "summary": "양도세·취득세·종부세·중개보수 무료 계산기",
+    "provider": "부동산계산기",
+    "category": "일상 무료 도구",
+    "tags": [
+      "부동산계산기",
+      "취득세",
+      "양도세",
+      "일상",
+      "도구"
+    ],
+    "targetUrl": "https://xn--989a00af8jnslv3dba.com/",
+    "region": "GLOBAL",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-fa358018ce",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "알바몬 주휴수당·시급 계산기",
+    "summary": "시급·주휴수당·월급 무료 계산기",
+    "provider": "알바몬",
+    "category": "일상 무료 도구",
+    "tags": [
+      "알바몬",
+      "주휴수당",
+      "시급",
+      "계산기",
+      "일상"
+    ],
+    "targetUrl": "https://www.albamon.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "lf-kr-0daa9c6afe",
+    "zone": "life",
+    "kind": "life-tool",
+    "name": "인크루트 연봉/퇴직금 계산기",
+    "summary": "연봉·실수령액·퇴직금·학점·글자수 무료 도구",
+    "provider": "인크루트",
+    "category": "일상 무료 도구",
+    "tags": [
+      "인크루트",
+      "연봉",
+      "퇴직금",
+      "계산기",
+      "일상"
+    ],
+    "targetUrl": "https://www.incruit.com/",
+    "region": "KR",
+    "pricing": {
+      "tier": "free",
+      "freeNote": "무가입·온라인 기본 이용 무료",
+      "commercialUse": "allowed"
+    },
+    "access": {
+      "signupRequired": false,
+      "approvalType": "none"
+    },
+    "verifiedAt": "2027-01-01"
   }
 ]

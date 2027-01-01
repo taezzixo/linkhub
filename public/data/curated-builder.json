@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T05:54:01.441Z",
+  "generatedAt": "2027-01-01T13:20:29.226Z",
   "zone": "builder",
-  "count": 64,
+  "count": 179,
   "items": [
     {
       "id": "dg-portal-main",
@@ -2230,6 +2230,3916 @@
       },
       "verifiedAt": "2026-12-30",
       "officialDomain": "transform.tools",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-github",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "GitHub",
+      "summary": "코드 호스팅, 이슈 관리, 무료 Actions 자동화를 제공하는 공식 개발자 플랫폼",
+      "provider": "Source Code Repos (free-for-dev)",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "GitHub",
+        "AI",
+        "개발",
+        "디자인",
+        "도구"
+      ],
+      "targetUrl": "https://github.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "무료 티어 제공 (공식 요금표 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "github.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-clerk",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "Clerk (인증·유저 관리)",
+      "summary": "소셜 로그인·조직·MFA 인증 UI를 빠르게 연동하는 개발자 플랫폼",
+      "provider": "Clerk",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "Clerk",
+        "인증",
+        "유저",
+        "관리",
+        "AI"
+      ],
+      "targetUrl": "https://clerk.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "무료 티어 제공 (공식 요금표 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "clerk.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-docker-hub",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "Docker Hub",
+      "summary": "공식 컨테이너 이미지 탐색·공유 및 Docker 개발자 문서 허브",
+      "provider": "Docker",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "Docker",
+        "Hub",
+        "AI",
+        "개발",
+        "디자인"
+      ],
+      "targetUrl": "https://hub.docker.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "무료 티어 제공 (공식 요금표 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "hub.docker.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-framer",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "Framer",
+      "summary": "코드 없이 반응형 인터랙티브 웹사이트를 디자인·배포하는 플랫폼",
+      "provider": "Framer",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "Framer",
+        "AI",
+        "개발",
+        "디자인",
+        "도구"
+      ],
+      "targetUrl": "https://www.framer.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "무료 티어 제공 (공식 요금표 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.framer.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-google-fonts",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "Google Fonts",
+      "summary": "웹에서 무료로 임베드할 수 있는 글로벌 오픈소스 폰트 라이브러리",
+      "provider": "Google",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "Google",
+        "Fonts",
+        "AI",
+        "개발",
+        "디자인"
+      ],
+      "targetUrl": "https://fonts.google.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무가입 오픈소스 완전 무료",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "fonts.google.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-groq-console",
+      "zone": "builder",
+      "kind": "builder-tool",
+      "name": "Groq Console",
+      "summary": "초고속 LPU 기반 오픈소스 LLM 추론 API 발급·테스트 공식 콘솔",
+      "provider": "Groq",
+      "category": "AI·개발·디자인 도구",
+      "tags": [
+        "Groq",
+        "Console",
+        "AI",
+        "개발",
+        "디자인"
+      ],
+      "targetUrl": "https://console.groq.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "무료 티어 제공 (공식 요금표 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "account-only"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "console.groq.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-bigdata-transportation",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국가교통데이터오픈마켓",
+      "summary": "전국 대중교통·고속도로·물류 데이터셋 및 API 공식 포털",
+      "provider": "한국교통연구원",
+      "category": "공공 API 신청",
+      "tags": [
+        "국가교통데이터오픈마켓",
+        "공공",
+        "API",
+        "신청",
+        "전국"
+      ],
+      "targetUrl": "https://www.bigdata-transportation.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bigdata-transportation.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-open-law-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국가법령정보 공동활용",
+      "summary": "법령·판례·행정규칙·자치법규 OpenAPI 공식 신청 포털",
+      "provider": "법제처",
+      "category": "공공 API 신청",
+      "tags": [
+        "국가법령정보",
+        "공동활용",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://open.law.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "open.law.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-openapi",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국립중앙도서관 OpenAPI",
+      "summary": "국내 도서 서지정보·ISBN·소장자료 OpenAPI 공식 포털",
+      "provider": "국립중앙도서관",
+      "category": "공공 API 신청",
+      "tags": [
+        "국립중앙도서관",
+        "OpenAPI",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.nl.go.kr/NL/contents/N31101030500.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.nl.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-data-kma-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "기상자료개방포털",
+      "summary": "기상청 관측·예보·기후 통계 및 API 신청 공식 포털",
+      "provider": "기상청",
+      "category": "공공 API 신청",
+      "tags": [
+        "기상자료개방포털",
+        "공공",
+        "API",
+        "신청",
+        "기상청"
+      ],
+      "targetUrl": "https://data.kma.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.kma.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-data-daegu-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "대구광역시 공공데이터포털",
+      "summary": "대구시 행정·교통·문화 오픈API 신청 공식 포털",
+      "provider": "대구광역시",
+      "category": "공공 API 신청",
+      "tags": [
+        "대구광역시",
+        "공공데이터포털",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://data.daegu.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.daegu.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-bigdata-culture-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "문화빅데이터플랫폼",
+      "summary": "문화·체육·관광·공연·도서 데이터셋 및 API 공식 포털",
+      "provider": "한국문화정보원",
+      "category": "공공 API 신청",
+      "tags": [
+        "문화빅데이터플랫폼",
+        "공공",
+        "API",
+        "신청",
+        "문화"
+      ],
+      "targetUrl": "https://www.bigdata-culture.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bigdata-culture.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-data-busan-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "부산광역시 공공데이터포털",
+      "summary": "부산시 교통·관광·환경·도시데이터 오픈API 신청 공식 포털",
+      "provider": "부산광역시",
+      "category": "공공 API 신청",
+      "tags": [
+        "부산광역시",
+        "공공데이터포털",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://data.busan.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.busan.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-bigdata-forest-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "산림빅데이터거래소",
+      "summary": "산림·기후·등산로·임산물 데이터 및 API 제공 공식 포털",
+      "provider": "한국임업진흥원",
+      "category": "공공 API 신청",
+      "tags": [
+        "산림빅데이터거래소",
+        "공공",
+        "API",
+        "신청",
+        "산림"
+      ],
+      "targetUrl": "https://www.bigdata-forest.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bigdata-forest.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-jejudatahub-net",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "제주데이터허브",
+      "summary": "제주도 관광·교통·유동인구·환경 데이터 및 API 공식 포털",
+      "provider": "제주특별자치도",
+      "category": "공공 API 신청",
+      "tags": [
+        "제주데이터허브",
+        "공공",
+        "API",
+        "신청",
+        "제주도"
+      ],
+      "targetUrl": "https://www.jejudatahub.net/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.jejudatahub.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-data-ex-co-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "한국도로공사 공공데이터포털",
+      "summary": "고속도로 실시간 소통·CCTV·휴게소·톨게이트 데이터·API 포털",
+      "provider": "한국도로공사",
+      "category": "공공 API 신청",
+      "tags": [
+        "한국도로공사",
+        "공공데이터포털",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://data.ex.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.ex.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-bigdata-environment-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "환경빅데이터플랫폼",
+      "summary": "대기·수질·기후·폐기물 환경 데이터셋 및 API 공식 포털",
+      "provider": "한국수자원공사",
+      "category": "공공 API 신청",
+      "tags": [
+        "환경빅데이터플랫폼",
+        "공공",
+        "API",
+        "신청",
+        "대기"
+      ],
+      "targetUrl": "https://www.bigdata-environment.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bigdata-environment.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-bigdata-gyeongnam-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "경상남도 빅데이터 허브",
+      "summary": "경남 지역 공공데이터·통계·API 안내 공식 포털",
+      "provider": "경상남도",
+      "category": "공공 API 신청",
+      "tags": [
+        "경상남도",
+        "빅데이터",
+        "허브",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://bigdata.gyeongnam.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "bigdata.gyeongnam.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-unipass-customs-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "관세청 유니패스 오픈API 안내",
+      "summary": "통관·화물진행·환율·품목분류 OpenAPI 신청·이용 공식 포털",
+      "provider": "관세청",
+      "category": "공공 API 신청",
+      "tags": [
+        "관세청",
+        "유니패스",
+        "오픈API",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://unipass.customs.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "unipass.customs.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-khoa-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국립해양조사원 바다누리 해양정보",
+      "summary": "조석·조류·수온·해양기상 관측 데이터 및 OpenAPI 신청 포털",
+      "provider": "국립해양조사원",
+      "category": "공공 API 신청",
+      "tags": [
+        "국립해양조사원",
+        "바다누리",
+        "해양정보",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://www.khoa.go.kr/oceangrid/khoa/intro.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.khoa.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-nongsaro-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "농촌진흥청 농사로 오픈API",
+      "summary": "작물·재배·실내식물·병해충·영농기술 OpenAPI 공식 신청 페이지",
+      "provider": "농촌진흥청",
+      "category": "공공 API 신청",
+      "tags": [
+        "농촌진흥청",
+        "농사로",
+        "오픈API",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS00007",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.nongsaro.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "dg-data-jeonnam-go-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "전라남도 공공데이터포털",
+      "summary": "전남 관광·농수산·환경 공공데이터·OpenAPI 공식 포털",
+      "provider": "전라남도",
+      "category": "공공 API 신청",
+      "tags": [
+        "전라남도",
+        "공공데이터포털",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://data.jeonnam.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.jeonnam.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-05e2ad8b45",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "중소기업 빅데이터 플랫폼",
+      "summary": "중소기업·산업·상권 데이터 공식 플랫폼",
+      "provider": "중소벤처기업부",
+      "category": "공공 API 신청",
+      "tags": [
+        "중소기업",
+        "빅데이터",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.bigdata-sme.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bigdata-sme.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-8d0b2a787a",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국립중앙박물관 e뮤지엄 API",
+      "summary": "전국 박물관·미술관 소장품 Open API 신청",
+      "provider": "국립중앙박물관",
+      "category": "공공 API 신청",
+      "tags": [
+        "국립중앙박물관",
+        "e뮤지엄",
+        "API",
+        "공공",
+        "신청"
+      ],
+      "targetUrl": "https://www.emuseum.go.kr/openapi",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.emuseum.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-1e35acf309",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국세청 오픈API 안내",
+      "summary": "사업자등록 상태조회·진위확인 공식 API 신청",
+      "provider": "국세청",
+      "category": "공공 API 신청",
+      "tags": [
+        "국세청",
+        "오픈API",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15081808/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-f5f52f37cd",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "정보나루 (도서관 빅데이터)",
+      "summary": "전국 공공도서관 대출·인기도서 Open API 신청",
+      "provider": "국립중앙도서관",
+      "category": "공공 API 신청",
+      "tags": [
+        "정보나루",
+        "도서관",
+        "빅데이터",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://www.data4library.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data4library.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-3b522a86a9",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "인천광역시 데이터포털",
+      "summary": "인천시 공공데이터·Open API 개방 포털",
+      "provider": "인천광역시",
+      "category": "공공 API 신청",
+      "tags": [
+        "인천광역시",
+        "데이터포털",
+        "공공",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://data.incheon.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.incheon.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-2b06fdf7ce",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "서울교통공사/TOPIS Open API",
+      "summary": "서울 실시간 교통·도로·버스 정보 공식 포털",
+      "provider": "서울특별시",
+      "category": "공공 API 신청",
+      "tags": [
+        "서울교통공사",
+        "TOPIS",
+        "Open",
+        "API",
+        "공공"
+      ],
+      "targetUrl": "https://topis.seoul.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "topis.seoul.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-2c13595bcb",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "한국천문연구원 특일 정보 (data.go.kr)",
+      "summary": "공휴일·국경일·기념일·24절기 공식 Open API 신청",
+      "provider": "한국천문연구원",
+      "category": "공공 API 신청",
+      "tags": [
+        "한국천문연구원",
+        "특일",
+        "정보",
+        "data",
+        "go"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15012690/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-0111de70d3",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "금융위원회 기업기본정보 (data.go.kr)",
+      "summary": "국내 법인·기업 기본개요 공식 Open API 신청",
+      "provider": "금융위원회",
+      "category": "공공 API 신청",
+      "tags": [
+        "금융위원회",
+        "기업기본정보",
+        "data",
+        "go",
+        "kr"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15043184/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-9f4429f633",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "건강보험심사평가원 병원정보서비스 (data.go.kr)",
+      "summary": "전국 병원·의원 위치·진료과목 공식 Open API 신청",
+      "provider": "건강보험심사평가원",
+      "category": "공공 API 신청",
+      "tags": [
+        "건강보험심사평가원",
+        "병원정보서비스",
+        "data",
+        "go",
+        "kr"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15001698/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-b1952e4f5b",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "금융위원회 주식시세정보 (data.go.kr)",
+      "summary": "국내 상장주식 일별 시세 공식 Open API 신청",
+      "provider": "금융위원회",
+      "category": "공공 API 신청",
+      "tags": [
+        "금융위원회",
+        "주식시세정보",
+        "data",
+        "go",
+        "kr"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15094808/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-89954c7561",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국립중앙의료원 전국 약국 정보 (data.go.kr)",
+      "summary": "전국 약국 영업시간·위치 공식 Open API 신청",
+      "provider": "국립중앙의료원",
+      "category": "공공 API 신청",
+      "tags": [
+        "국립중앙의료원",
+        "전국",
+        "약국",
+        "정보",
+        "data"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15000576/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-40c71cc95c",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "한국관광공사 국문 관광정보 서비스 (data.go.kr)",
+      "summary": "전국 관광지·축제·행사·숙박 공식 Open API 신청",
+      "provider": "한국관광공사",
+      "category": "공공 API 신청",
+      "tags": [
+        "한국관광공사",
+        "국문",
+        "관광정보",
+        "data",
+        "go"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15101578/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-8906fa680f",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "행정안전부 법정동코드 조회 (data.go.kr)",
+      "summary": "전국 시도·시군구·읍면동 법정동코드 공식 Open API",
+      "provider": "행정안전부",
+      "category": "공공 API 신청",
+      "tags": [
+        "행정안전부",
+        "법정동코드",
+        "data",
+        "go",
+        "kr"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15077871/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-730cd8e551",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "식품의약품안전처 의약품개요정보 (e약은요)",
+      "summary": "의약품 효능·복용법·주의사항 공식 Open API 신청",
+      "provider": "식품의약품안전처",
+      "category": "공공 API 신청",
+      "tags": [
+        "식품의약품안전처",
+        "의약품개요정보",
+        "e약은요",
+        "공공",
+        "API"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15075057/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-c62f746677",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "국립중앙의료원 응급의료기관 정보 (data.go.kr)",
+      "summary": "실시간 응급실 가용병상·응급의료기관 공식 Open API 신청",
+      "provider": "국립중앙의료원",
+      "category": "공공 API 신청",
+      "tags": [
+        "국립중앙의료원",
+        "응급의료기관",
+        "정보",
+        "data",
+        "go"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15000563/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-87b254b7ec",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "경찰청 전국 무인교통단속카메라 정보 (data.go.kr)",
+      "summary": "전국 무인교통단속카메라 위치·속도제한 공식 Open API",
+      "provider": "경찰청",
+      "category": "공공 API 신청",
+      "tags": [
+        "경찰청",
+        "전국",
+        "무인교통단속카메라",
+        "정보",
+        "data"
+      ],
+      "targetUrl": "https://www.data.go.kr/data/15028200/openapi.do",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "무료 인증키 발급 (공식 포털 신청)",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-nhn-cloud",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "NHN Cloud 개발자센터",
+      "summary": "문자·알림톡·이메일·클라우드·오브젝트스토리지 API 공식 콘솔",
+      "provider": "NHN Cloud",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "NHN",
+        "Cloud",
+        "개발자센터",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://www.nhncloud.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.nhncloud.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-imweb",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "아임웹 개발자센터",
+      "summary": "국내 쇼핑몰·웹빌더 주문·상품·회원 연동 OpenAPI 공식 문서",
+      "provider": "아임웹",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "아임웹",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.imweb.me/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.imweb.me",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-aligo-sms",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "알리고 문자 API",
+      "summary": "국내 대량 문자·카카오 알림톡 발송 API 공식 신청 페이지",
+      "provider": "알리고",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "알리고",
+        "문자",
+        "API",
+        "민간",
+        "신청"
+      ],
+      "targetUrl": "https://smartsms.aligo.in/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "smartsms.aligo.in",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-cafe24",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "카페24 개발자센터",
+      "summary": "국내 이커머스 쇼핑몰 앱·상품·주문·배송 API 공식 포털",
+      "provider": "카페24",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "카페24",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.cafe24.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.cafe24.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developer-kcp-co-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "KCP 개발자센터",
+      "summary": "NHN KCP 결제·본인인증·가상계좌 API 공식 개발자 포털",
+      "provider": "NHN KCP",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "KCP",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developer.kcp.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developer.kcp.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-manual-inicis-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "KG이니시스 개발자센터",
+      "summary": "국내 대표 PG사 KG이니시스 결제 연동 매뉴얼 및 API 문서",
+      "provider": "KG이니시스",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "KG이니시스",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://manual.inicis.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "manual.inicis.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-openapi-sk-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "SK Open API",
+      "summary": "TMAP·유동인구·퍼즐 등 SK텔레콤 공식 OpenAPI 포털",
+      "provider": "SK텔레콤",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "SK",
+        "Open",
+        "API",
+        "민간",
+        "신청"
+      ],
+      "targetUrl": "https://openapi.sk.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "openapi.sk.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-nicepay-co-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "나이스페이 개발자센터",
+      "summary": "나이스페이 카드·계좌·간편결제 API 문서 및 테스트 연동 포털",
+      "provider": "나이스페이먼츠",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "나이스페이",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.nicepay.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.nicepay.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-apicenter-commerce-naver-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "네이버 커머스API센터",
+      "summary": "스마트스토어 상품·주문·정산·문의 연동 공식 커머스 API 신청 포털",
+      "provider": "네이버",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "네이버",
+        "커머스API센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://apicenter.commerce.naver.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "apicenter.commerce.naver.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-danalpay-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "다날 개발자센터",
+      "summary": "휴대폰 결제·본인인증·통합 결제 연동 안내 공식 포털",
+      "provider": "다날",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "다날",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.danalpay.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.danalpay.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-modusign-co-kr",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "모두싸인 개발자센터",
+      "summary": "전자계약·전자서명 자동 발송 및 문서 관리 OpenAPI 공식 문서",
+      "provider": "모두싸인",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "모두싸인",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.modusign.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.modusign.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-sendbird-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "센드버드 개발자 문서",
+      "summary": "채팅·음성·영상·알림 인앱 커뮤니케이션 API 공식 문서",
+      "provider": "센드버드",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "센드버드",
+        "개발자",
+        "문서",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://sendbird.com/docs",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "sendbird.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-stibee-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "스티비 API 문서",
+      "summary": "뉴스레터·이메일 마케팅 자동화 구독자·발송 API 공식 문서",
+      "provider": "스티비",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "스티비",
+        "API",
+        "문서",
+        "민간",
+        "신청"
+      ],
+      "targetUrl": "https://developers.stibee.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.stibee.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-docs-upbit-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "업비트 개발자센터",
+      "summary": "업비트 시세 조회 및 주문 OpenAPI 공식 문서",
+      "provider": "두나무",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "업비트",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://docs.upbit.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "docs.upbit.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-console-upstage-ai",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "업스테이지 콘솔",
+      "summary": "Solar LLM·문서 파싱(Document Parse)·OCR API 공식 신청 콘솔",
+      "provider": "업스테이지",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "업스테이지",
+        "콘솔",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://console.upstage.ai/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "console.upstage.ai",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-channel-io",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "채널톡 개발자 문서",
+      "summary": "고객 상담·CRM·메신저 연동 OpenAPI 공식 개발자 문서",
+      "provider": "채널코퍼레이션",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "채널톡",
+        "개발자",
+        "문서",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://developers.channel.io/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.channel.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-kakaopay-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "카카오페이 개발자센터",
+      "summary": "카카오페이 단건·정기결제 API 문서 및 공식 연동 포털",
+      "provider": "카카오페이",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "카카오페이",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.kakaopay.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.kakaopay.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-coupangcorp-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "쿠팡 오픈API 개발자센터",
+      "summary": "쿠팡 마켓플레이스 상품·주문·배송·정산 연동 OpenAPI 공식 포털",
+      "provider": "쿠팡",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "쿠팡",
+        "오픈API",
+        "개발자센터",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://developers.coupangcorp.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.coupangcorp.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-clovastudio-ncloud-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "클로바 스튜디오",
+      "summary": "HyperCLOVA X 기반 생성형 AI 모델 신청·테스트 공식 콘솔",
+      "provider": "네이버클라우드",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "클로바",
+        "스튜디오",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://clovastudio.ncloud.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "clovastudio.ncloud.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-apps-in-toss-toss-im",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "토스 개발자센터",
+      "summary": "토스 연동·앱인토스·간편인증·결제 공식 개발자 문서",
+      "provider": "비바리퍼블리카",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "토스",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers-apps-in-toss.toss.im/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers-apps-in-toss.toss.im",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-developers-popbill-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "팝빌 개발자센터",
+      "summary": "전자세금계산서·현금영수증·문자·카카오톡 API 공식 개발자 포털",
+      "provider": "링크허브",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "팝빌",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.popbill.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.popbill.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-flitto-com",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "플리토 API",
+      "summary": "다국어 번역 데이터 및 번역 플랫폼 공식 사이트",
+      "provider": "플리토",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "플리토",
+        "API",
+        "민간",
+        "신청",
+        "다국어"
+      ],
+      "targetUrl": "https://www.flitto.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.flitto.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-hyphen-im",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "하이픈 데이터마켓",
+      "summary": "스크래핑·금융·공공·본인확인 API 마켓플레이스 공식 포털",
+      "provider": "하이픈코퍼레이션",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "하이픈",
+        "데이터마켓",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.hyphen.im/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.hyphen.im",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-d174f68bf8",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "당근 비즈니스 개발자",
+      "summary": "지역광고·비즈프로필 연동 공식 안내",
+      "provider": "당근",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "당근",
+        "비즈니스",
+        "개발자",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://business.daangn.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "business.daangn.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-44ce1e3b46",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "카카오모빌리티 개발자센터",
+      "summary": "길찾기·자동차 경로·미래운행정보 공식 API",
+      "provider": "카카오모빌리티",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "카카오모빌리티",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://developers.kakaomobility.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.kakaomobility.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-62079d80d7",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "볼타 (Bolta) API 문서",
+      "summary": "전자세금계산서 발행 자동화 공식 API",
+      "provider": "볼타코퍼레이션",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "볼타",
+        "Bolta",
+        "API",
+        "문서",
+        "민간"
+      ],
+      "targetUrl": "https://docs.bolta.io/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "docs.bolta.io",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-e66891be92",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "스텝페이 (StepPay) API 문서",
+      "summary": "SaaS 구독결제·빌링 공식 API 문서",
+      "provider": "스텝페이",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "스텝페이",
+        "StepPay",
+        "API",
+        "문서",
+        "민간"
+      ],
+      "targetUrl": "https://docs.steppay.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "docs.steppay.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-946f5e8127",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "인포텍코퍼레이션 API",
+      "summary": "전자세금계산서·스크래핑 연동 API",
+      "provider": "인포텍코퍼레이션",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "인포텍코퍼레이션",
+        "API",
+        "민간",
+        "신청",
+        "전자세금계산서"
+      ],
+      "targetUrl": "https://www.infotech.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.infotech.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-dd9e8d79ab",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "틸코블렛 (Tilko) 스크래핑 API",
+      "summary": "홈택스·건강보험·부동산 정보 연동 API",
+      "provider": "틸코블렛",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "틸코블렛",
+        "Tilko",
+        "스크래핑",
+        "API",
+        "민간"
+      ],
+      "targetUrl": "https://tilko.net/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "tilko.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-0fb1362f10",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "헥토파이낸셜 개발자센터",
+      "summary": "간편현금결제·가상계좌·펌뱅킹 공식 API",
+      "provider": "헥토파이낸셜",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "헥토파이낸셜",
+        "개발자센터",
+        "민간",
+        "API",
+        "신청"
+      ],
+      "targetUrl": "https://www.hectofinancial.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.hectofinancial.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-bd16c14f30",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "페이플 (Payple) 개발자센터",
+      "summary": "계좌·카드 간편결제·정기결제 공식 API",
+      "provider": "페이플",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "페이플",
+        "Payple",
+        "개발자센터",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://developer.payple.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developer.payple.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-d96790455d",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "바로빌 API (전자세금계산서)",
+      "summary": "전자세금계산서·현금영수증·팩스·문자 API",
+      "provider": "케이넷",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "바로빌",
+        "API",
+        "전자세금계산서",
+        "민간",
+        "신청"
+      ],
+      "targetUrl": "https://www.barobill.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "paid",
+        "freeNote": "테스트 연동 무료 · 실사용 종량/수수료 과금",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "review"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.barobill.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-2b7fd73b0a",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "잔디 (JANDI) 개발자센터",
+      "summary": "업무용 메신저 웹훅·연동 공식 가이드",
+      "provider": "토스랩",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "잔디",
+        "JANDI",
+        "개발자센터",
+        "민간",
+        "API"
+      ],
+      "targetUrl": "https://support.jandi.com/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "support.jandi.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-efa9d932b8",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "리턴제로 (VITO STT API)",
+      "summary": "한국어 음성인식(STT) 공식 Open API",
+      "provider": "리턴제로",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "리턴제로",
+        "VITO",
+        "STT",
+        "API",
+        "민간"
+      ],
+      "targetUrl": "https://developers.vito.ai/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.vito.ai",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-6eac98b950",
+      "zone": "builder",
+      "kind": "api-apply",
+      "name": "플렉스 (flex) 개발자 문서",
+      "summary": "HR·근태·급여 SaaS 공식 Open API 문서",
+      "provider": "플렉스",
+      "category": "국내 민간 API 신청",
+      "tags": [
+        "플렉스",
+        "flex",
+        "개발자",
+        "문서",
+        "민간"
+      ],
+      "targetUrl": "https://developers.flex.team/",
+      "region": "KR",
+      "pricing": {
+        "tier": "freemium",
+        "freeNote": "개발·기본 구간 무료 제공 (상세 한도 공식 확인)",
+        "commercialUse": "allowed"
+      },
+      "access": {
+        "signupRequired": true,
+        "approvalType": "instant"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "developers.flex.team",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-gov",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Data.gov",
+      "summary": "미국 연방·주정부의 수십만 건 공개 데이터셋을 검색하는 공식 포털",
+      "provider": "U.S. Government",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Data",
+        "gov",
+        "데이터셋",
+        "통계",
+        "미국"
+      ],
+      "targetUrl": "https://data.gov/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.gov",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-eurostat",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Eurostat",
+      "summary": "유럽연합(EU) 회원국 공식 경제·사회·인구·에너지 통계 포털",
+      "provider": "European Commission",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Eurostat",
+        "데이터셋",
+        "통계",
+        "유럽연합",
+        "EU"
+      ],
+      "targetUrl": "https://ec.europa.eu/eurostat",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "ec.europa.eu",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-fred",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "FRED (연준 경제데이터)",
+      "summary": "미국 연방준비은행의 금리·물가·고용·GDP 시계열 경제 데이터 포털",
+      "provider": "St. Louis Fed",
+      "category": "데이터셋·통계",
+      "tags": [
+        "FRED",
+        "연준",
+        "경제데이터",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://fred.stlouisfed.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "fred.stlouisfed.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-google-dataset-search",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Google Dataset Search",
+      "summary": "전 세계 연구·공공·민간 공개 데이터셋을 통합 검색하는 구글 도구",
+      "provider": "Google",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Google",
+        "Dataset",
+        "Search",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://datasetsearch.research.google.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "datasetsearch.research.google.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-oecd-data",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "OECD Data",
+      "summary": "OECD 회원국 경제·노동·교육·보건 비교 통계 공식 포털",
+      "provider": "OECD",
+      "category": "데이터셋·통계",
+      "tags": [
+        "OECD",
+        "Data",
+        "데이터셋",
+        "통계",
+        "회원국"
+      ],
+      "targetUrl": "https://data.oecd.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.oecd.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-uci-machine-learning-repository",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "UCI Machine Learning Repository",
+      "summary": "머신러닝 연구·벤치마크용 클래식 공개 데이터셋 저장소",
+      "provider": "UC Irvine",
+      "category": "데이터셋·통계",
+      "tags": [
+        "UCI",
+        "Machine",
+        "Learning",
+        "Repository",
+        "데이터셋"
+      ],
+      "targetUrl": "https://archive.ics.uci.edu/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "archive.ics.uci.edu",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-un-data",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "UN Data",
+      "summary": "유엔 산하 기관의 글로벌 인구·보건·환경·무역 통계 통합 포털",
+      "provider": "United Nations",
+      "category": "데이터셋·통계",
+      "tags": [
+        "UN",
+        "Data",
+        "데이터셋",
+        "통계",
+        "유엔"
+      ],
+      "targetUrl": "https://data.un.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.un.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-world-bank-open-data",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "World Bank Open Data",
+      "summary": "전 세계 국가별 경제·인구·개발·기후 지표를 CSV/API로 제공하는 포털",
+      "provider": "World Bank",
+      "category": "데이터셋·통계",
+      "tags": [
+        "World",
+        "Bank",
+        "Open",
+        "Data",
+        "데이터셋"
+      ],
+      "targetUrl": "https://data.worldbank.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.worldbank.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-sdc",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "통계데이터센터 (SDC)",
+      "summary": "통계청 인구·주택·사업체 마이크로데이터 이용 공식 포털",
+      "provider": "통계청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "통계데이터센터",
+        "SDC",
+        "데이터셋",
+        "통계",
+        "통계청"
+      ],
+      "targetUrl": "https://data.kostat.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.kostat.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-github-com",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Awesome Public Datasets",
+      "summary": "주제별 고품질 공개 데이터셋 링크 큐레이션 저장소",
+      "provider": "GitHub Community",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Awesome",
+        "Public",
+        "Datasets",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://github.com/awesomedata/awesome-public-datasets",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "github.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-gov-sg",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Data.gov.sg",
+      "summary": "싱가포르 정부의 실시간·정적 공공 데이터셋 오픈 포털",
+      "provider": "Singapore Government",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Data",
+        "gov",
+        "sg",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://data.gov.sg/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.gov.sg",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-europa-eu",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "European Data Portal",
+      "summary": "유럽연합 기관 및 회원국 공공 오픈데이터 통합 카탈로그",
+      "provider": "European Commission",
+      "category": "데이터셋·통계",
+      "tags": [
+        "European",
+        "Data",
+        "Portal",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://data.europa.eu/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.europa.eu",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-fao-org",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "FAOSTAT",
+      "summary": "전 세계 농업·식량·산림·수산 생산 및 무역 통계 데이터베이스",
+      "provider": "UN FAO",
+      "category": "데이터셋·통계",
+      "tags": [
+        "FAOSTAT",
+        "데이터셋",
+        "통계",
+        "세계",
+        "농업"
+      ],
+      "targetUrl": "https://www.fao.org/faostat/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.fao.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-fivethirtyeight-com",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "FiveThirtyEight Data",
+      "summary": "스포츠·정치·경제 데이터 저널리즘 공개 CSV 데이터셋 모음",
+      "provider": "GitHub / ABC News",
+      "category": "데이터셋·통계",
+      "tags": [
+        "FiveThirtyEight",
+        "Data",
+        "데이터셋",
+        "통계",
+        "스포츠"
+      ],
+      "targetUrl": "https://data.fivethirtyeight.com/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.fivethirtyeight.com",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-imf-org",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "IMF Data",
+      "summary": "국제통화기금의 국가별 거시경제·재정·환율·부채 통계 포털",
+      "provider": "IMF",
+      "category": "데이터셋·통계",
+      "tags": [
+        "IMF",
+        "Data",
+        "데이터셋",
+        "통계",
+        "국제통화기금의"
+      ],
+      "targetUrl": "https://www.imf.org/en/Data",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.imf.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-earthdata-nasa-gov",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "NASA Earthdata",
+      "summary": "위성 영상·기후·대기·해양 지구관측 공개 과학 데이터 포털",
+      "provider": "NASA",
+      "category": "데이터셋·통계",
+      "tags": [
+        "NASA",
+        "Earthdata",
+        "데이터셋",
+        "통계",
+        "위성"
+      ],
+      "targetUrl": "https://www.earthdata.nasa.gov/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.earthdata.nasa.gov",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-gov-uk",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "UK Open Data (data.gov.uk)",
+      "summary": "영국 정부·지방자치단체의 공식 공공 오픈데이터 검색 포털",
+      "provider": "UK Government",
+      "category": "데이터셋·통계",
+      "tags": [
+        "UK",
+        "Open",
+        "Data",
+        "data",
+        "gov"
+      ],
+      "targetUrl": "https://www.data.gov.uk/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.data.gov.uk",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-who-int",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "WHO Global Health Observatory",
+      "summary": "세계보건기구의 전 세계 보건·질병·기대수명·의료 공식 통계",
+      "provider": "WHO",
+      "category": "데이터셋·통계",
+      "tags": [
+        "WHO",
+        "Global",
+        "Health",
+        "Observatory",
+        "데이터셋"
+      ],
+      "targetUrl": "https://www.who.int/data/gho",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.who.int",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-zenodo-org",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "Zenodo",
+      "summary": "CERN이 운영하는 무료 오픈 액세스 학술 연구 데이터셋 저장소",
+      "provider": "CERN",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Zenodo",
+        "데이터셋",
+        "통계",
+        "CERN이",
+        "운영하는"
+      ],
+      "targetUrl": "https://zenodo.org/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "zenodo.org",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-e-stat-go-jp",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "e-Stat (일본 정부통계)",
+      "summary": "일본 정부 공식 인구·경제·산업 통계 통합 포털",
+      "provider": "Statistics Bureau of Japan",
+      "category": "데이터셋·통계",
+      "tags": [
+        "Stat",
+        "일본",
+        "정부통계",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://www.e-stat.go.jp/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.e-stat.go.jp",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-index-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "e-나라지표",
+      "summary": "경제·사회·문화·환경 등 대한민국 주요 국가통계 지표 포털",
+      "provider": "통계청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "나라지표",
+        "데이터셋",
+        "통계",
+        "경제",
+        "사회"
+      ],
+      "targetUrl": "https://www.index.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.index.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-laborstat-moel-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "고용노동통계",
+      "summary": "임금·근로시간·고용형태·산업재해 공식 노동 통계 포털",
+      "provider": "고용노동부",
+      "category": "데이터셋·통계",
+      "tags": [
+        "고용노동통계",
+        "데이터셋",
+        "통계",
+        "임금",
+        "근로시간"
+      ],
+      "targetUrl": "https://laborstat.moel.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "laborstat.moel.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-tradedata-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "관세청 수출입무역통계",
+      "summary": "관세청 공식 수출입 실적·품목·지역별 무역 통계 포털",
+      "provider": "관세청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "관세청",
+        "수출입무역통계",
+        "데이터셋",
+        "통계",
+        "수출입"
+      ],
+      "targetUrl": "https://tradedata.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "tradedata.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kess-kedi-re-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "교육통계서비스(KESS)",
+      "summary": "전국 유치원·초중고·대학 학교·학생·교원 공식 통계 포털",
+      "provider": "한국교육개발원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "교육통계서비스",
+        "KESS",
+        "데이터셋",
+        "통계",
+        "전국"
+      ],
+      "targetUrl": "https://kess.kedi.re.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "kess.kedi.re.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kesis-net",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국가에너지통계종합정보시스템(KESIS)",
+      "summary": "전력·가스·신재생에너지 등 국내외 에너지 공식 통계 포털",
+      "provider": "에너지경제연구원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국가에너지통계종합정보시스템",
+        "KESIS",
+        "데이터셋",
+        "통계",
+        "전력"
+      ],
+      "targetUrl": "https://www.kesis.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kesis.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-mdis-kostat-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국가통계포털 마이크로데이터(MDIS)",
+      "summary": "통계 조사 원자료(마이크로데이터) 다운로드·분석 공식 서비스",
+      "provider": "통계청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국가통계포털",
+        "마이크로데이터",
+        "MDIS",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://mdis.kostat.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "mdis.kostat.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kli-korean-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국립국어원 모두의 말뭉치",
+      "summary": "한국어 AI·언어 연구용 공식 말뭉치 데이터셋 배포 포털",
+      "provider": "국립국어원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국립국어원",
+        "모두의",
+        "말뭉치",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://kli.korean.go.kr/corpus/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "kli.korean.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-stat-molit-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국토교통부 통계누리",
+      "summary": "주택·건설·교통·물류·토지 분야 공식 통계 데이터베이스",
+      "provider": "국토교통부",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국토교통부",
+        "통계누리",
+        "데이터셋",
+        "통계",
+        "주택"
+      ],
+      "targetUrl": "https://stat.molit.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "stat.molit.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-bandtrass-or-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "무역통계(TRASS)",
+      "summary": "품목별·국가별 수출입 무역 통계 조회·다운로드 포털",
+      "provider": "한국무역통계진흥원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "무역통계",
+        "TRASS",
+        "데이터셋",
+        "통계",
+        "품목별"
+      ],
+      "targetUrl": "https://www.bandtrass.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.bandtrass.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kostat-go-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "통계청 (KOSTAT)",
+      "summary": "인구주택총조사·소비자물가·고용동향 공식 통계 발표 포털",
+      "provider": "통계청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "통계청",
+        "KOSTAT",
+        "데이터셋",
+        "통계",
+        "인구주택총조사"
+      ],
+      "targetUrl": "https://kostat.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "kostat.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-data-krx-co-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국거래소 정보데이터시스템",
+      "summary": "코스피·코스닥·ETF·채권·파생상품 시세 및 지수 통계 포털",
+      "provider": "한국거래소",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국거래소",
+        "정보데이터시스템",
+        "데이터셋",
+        "통계",
+        "코스피"
+      ],
+      "targetUrl": "https://data.krx.co.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "data.krx.co.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-datalab-visitkorea-or-kr",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국관광데이터랩",
+      "summary": "방문자·소비·이동통신·SNS 기반 국내 관광 빅데이터 포털",
+      "provider": "한국관광공사",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국관광데이터랩",
+        "데이터셋",
+        "통계",
+        "방문자",
+        "소비"
+      ],
+      "targetUrl": "https://datalab.visitkorea.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "datalab.visitkorea.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-494e7d637b",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "데이터스토어 (K-Data)",
+      "summary": "국내 기업·연구 데이터셋 검색·구매 공식 포털",
+      "provider": "한국데이터산업진흥원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "데이터스토어",
+        "Data",
+        "데이터셋",
+        "통계",
+        "기업"
+      ],
+      "targetUrl": "https://www.datastore.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.datastore.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-409ca7efd8",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국개발연구원 (KDI) 경제정보센터",
+      "summary": "국내 경제전망·정책자료·통계 해설 포털",
+      "provider": "한국개발연구원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국개발연구원",
+        "KDI",
+        "경제정보센터",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://eiec.kdi.re.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "eiec.kdi.re.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-76fbc9d698",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국교통연구원 (KOTI) 국가교통DB",
+      "summary": "전국 기종점(O/D)·통행량·교통수단 데이터",
+      "provider": "한국교통연구원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국교통연구원",
+        "KOTI",
+        "국가교통DB",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://www.ktdb.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.ktdb.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-8f1ccea17c",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국학자료센터",
+      "summary": "한국 고문헌·역사·문화 아카이브 데이터",
+      "provider": "한국학중앙연구원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국학자료센터",
+        "데이터셋",
+        "통계",
+        "고문헌",
+        "역사"
+      ],
+      "targetUrl": "https://kostma.aks.ac.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "kostma.aks.ac.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-ee59bf9d5b",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "어린이집정보공개포털",
+      "summary": "전국 어린이집 평가·정원·보육료 공개 데이터",
+      "provider": "한국보육진흥원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "어린이집정보공개포털",
+        "데이터셋",
+        "통계",
+        "전국",
+        "어린이집"
+      ],
+      "targetUrl": "https://info.childcare.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "info.childcare.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-a0fee81344",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국무역협회 무역통계 (K-stat)",
+      "summary": "품목별·국가별 수출입 공식 무역통계 포털",
+      "provider": "한국무역협회",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국무역협회",
+        "무역통계",
+        "stat",
+        "데이터셋",
+        "통계"
+      ],
+      "targetUrl": "https://stat.kita.net/",
+      "region": "GLOBAL",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "stat.kita.net",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-e3afcb37ff",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "질병관리청 국민건강영양조사",
+      "summary": "국민건강·영양·질병 공식 원시자료 데이터셋",
+      "provider": "질병관리청",
+      "category": "데이터셋·통계",
+      "tags": [
+        "질병관리청",
+        "국민건강영양조사",
+        "데이터셋",
+        "통계",
+        "국민건강"
+      ],
+      "targetUrl": "https://knhanes.kdca.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "knhanes.kdca.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-kr-e4604585f8",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "한국에너지공단 에너지통계",
+      "summary": "국내 신재생·에너지 효율·소비 통계",
+      "provider": "한국에너지공단",
+      "category": "데이터셋·통계",
+      "tags": [
+        "한국에너지공단",
+        "에너지통계",
+        "데이터셋",
+        "통계",
+        "신재생"
+      ],
+      "targetUrl": "https://www.energy.or.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.energy.or.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-afda3c3f46",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국가과학기술지식정보서비스 (NTIS)",
+      "summary": "국가 R&D 과제·인력·장비·성과 통합 정보 포털",
+      "provider": "과학기술정보통신부",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국가과학기술지식정보서비스",
+        "NTIS",
+        "데이터셋",
+        "통계",
+        "국가"
+      ],
+      "targetUrl": "https://www.ntis.go.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.ntis.go.kr",
+      "domainVerified": true,
+      "health": {
+        "status": "unchecked",
+        "note": "주간 자동 점검 대기 중"
+      }
+    },
+    {
+      "id": "bd-k2-4e6e0b33da",
+      "zone": "builder",
+      "kind": "dataset",
+      "name": "국가생명연구자원정보센터 (KOBIC)",
+      "summary": "국내 바이오·유전체·생명연구 데이터 포털",
+      "provider": "한국생명공학연구원",
+      "category": "데이터셋·통계",
+      "tags": [
+        "국가생명연구자원정보센터",
+        "KOBIC",
+        "데이터셋",
+        "통계",
+        "바이오"
+      ],
+      "targetUrl": "https://www.kobic.re.kr/",
+      "region": "KR",
+      "pricing": {
+        "tier": "free",
+        "freeNote": "공식 통계·데이터셋 무료 열람·다운로드",
+        "commercialUse": "attribution"
+      },
+      "access": {
+        "signupRequired": false,
+        "approvalType": "none"
+      },
+      "verifiedAt": "2027-01-01",
+      "officialDomain": "www.kobic.re.kr",
       "domainVerified": true,
       "health": {
         "status": "unchecked",
